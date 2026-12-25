@@ -1,0 +1,6 @@
+# local working data (images, BOMHort checkout, generated SBOMs)
+.cache/
+bench/sboms/
+/bomscope
+*.tar
+.DS_Store
