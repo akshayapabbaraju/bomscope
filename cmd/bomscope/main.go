@@ -16,6 +16,7 @@ Usage:
   bomscope generate     [-corpus corpus.json] [-cache .cache] [-only id]
   bomscope stage        [-cache .cache] [-out bench/sboms]
   bomscope collect      [-api http://localhost:8080] [-out results/<date>] [-timeout 60m]
+  bomscope analyze      <results dir>
 
 Run "bomscope <command> -h" for the flags of a command.
 `
@@ -40,6 +41,8 @@ func run(args []string, stdout, stderr io.Writer) int {
 		err = runStage(args[1:], stdout)
 	case "collect":
 		err = runCollect(args[1:], stdout)
+	case "analyze":
+		err = runAnalyze(args[1:], stdout)
 	default:
 		fmt.Fprintf(stderr, "bomscope: unknown command %q\n\n%s", args[0], usage)
 		return 2
