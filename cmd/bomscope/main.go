@@ -14,6 +14,7 @@ Usage:
   bomscope corpus check [-corpus corpus.json] [-pinned]
   bomscope corpus pin   [-corpus corpus.json] [-syft image] [-trivy image]
   bomscope generate     [-corpus corpus.json] [-cache .cache] [-only id]
+  bomscope stage        [-cache .cache] [-out bench/sboms]
 
 Run "bomscope <command> -h" for the flags of a command.
 `
@@ -34,6 +35,8 @@ func run(args []string, stdout, stderr io.Writer) int {
 		err = runCorpus(args[1:], stdout)
 	case "generate":
 		err = runGenerate(args[1:], stdout)
+	case "stage":
+		err = runStage(args[1:], stdout)
 	default:
 		fmt.Fprintf(stderr, "bomscope: unknown command %q\n\n%s", args[0], usage)
 		return 2
