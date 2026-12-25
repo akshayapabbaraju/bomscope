@@ -35,13 +35,40 @@ func svgOpen(b *strings.Builder, w, h int, title string) {
 	fmt.Fprintf(b, `<text x="16" y="24" font-size="15" font-weight="600" fill="%s">%s</text>`, textPrimary, esc(title))
 }
 
-// legend draws swatches and names in one row; it returns the row's height.
-func legend(b *strings.Builder, x, y int, series []Series) {
+// legendRows reports how many rows a legend needs within width w.
+func legendRows(series []Series, w int) int {
+	rows, x := 1, 16
 	for _, s := range series {
+		step := 30 + 7*len(s.Name)
+		if x+step > w && x > 16 {
+			rows, x = rows+1, 16
+		}
+		x += step
+	}
+	return rows
+}
+
+// legend draws swatches and names, wrapping into rows 18px apart within width w.
+func legend(b *strings.Builder, x, y, w int, series []Series) {
+	x0 := x
+	for _, s := range series {
+		step := 30 + 7*len(s.Name)
+		if x+step > w && x > x0 {
+			x, y = x0, y+18
+		}
 		fmt.Fprintf(b, `<rect x="%d" y="%d" width="12" height="12" rx="3" fill="%s"/>`, x, y-10, s.Color)
 		fmt.Fprintf(b, `<text x="%d" y="%d" font-size="12" fill="%s">%s</text>`, x+17, y, textPrimary, esc(s.Name))
-		x += 30 + 7*len(s.Name)
+		x += step
 	}
+}
+
+// ticks returns the number of grid intervals that gives round steps for max.
+func ticks(max float64) int {
+	m := max / math.Pow(10, math.Floor(math.Log10(max)))
+	if m == 2.5 || m == 5 {
+		return 5
+	}
+	return 4
 }
 
 // niceMax rounds v up to 1, 2, 2.5 or 5 times a power of ten.
@@ -74,7 +101,7 @@ func GroupedBars(title, yLabel string, groups []string, series []Series, values 
 	h := top + plotH + 56
 	var b strings.Builder
 	svgOpen(&b, w, h, title)
-	legend(&b, 16, 48, series)
+	legend(&b, 16, 48, w, series)
 	maxV := 0.0
 	for _, row := range values {
 		for _, v := range row {
@@ -83,8 +110,9 @@ func GroupedBars(title, yLabel string, groups []string, series []Series, values 
 	}
 	maxV = niceMax(maxV)
 	y := func(v float64) float64 { return float64(top+plotH) - v/maxV*plotH }
-	for i := 0; i <= 4; i++ {
-		v := maxV * float64(i) / 4
+	n := ticks(maxV)
+	for i := 0; i <= n; i++ {
+		v := maxV * float64(i) / float64(n)
 		fmt.Fprintf(&b, `<line x1="%d" x2="%d" y1="%.1f" y2="%.1f" stroke="%s"/>`, left, w-16, y(v), y(v), gridColor)
 		fmt.Fprintf(&b, `<text x="%d" y="%.1f" font-size="11" text-anchor="end" fill="%s">%s</text>`, left-6, y(v)+4, textSecondary, num(v))
 	}
@@ -109,12 +137,13 @@ func GroupedBars(title, yLabel string, groups []string, series []Series, values 
 // StackedShares draws horizontal 100% bars. shares[i][s] is segment s of bar i
 // as a fraction; segments are separated by a 2px surface gap.
 func StackedShares(title string, bars []string, segs []Series, shares [][]float64) string {
-	const left, top, barH, rowGap, plotW = 130, 70, 20, 10, 520
+	const left, barH, rowGap, plotW = 130, 20, 10, 520
 	w := left + plotW + 24
+	top := 52 + 18*legendRows(segs, w)
 	h := top + len(bars)*(barH+rowGap) + 30
 	var b strings.Builder
 	svgOpen(&b, w, h, title)
-	legend(&b, 16, 48, segs)
+	legend(&b, 16, 48, w, segs)
 	for i := 0; i <= 4; i++ {
 		x := float64(left) + float64(plotW)*float64(i)/4
 		fmt.Fprintf(&b, `<line x1="%.1f" x2="%.1f" y1="%d" y2="%d" stroke="%s"/>`, x, x, top-6, h-26, gridColor)
@@ -190,17 +219,20 @@ func Scatter(title, xLabel, yLabel string, series []Series, shapes [2]string, pt
 	w, h := left+plotW+24, top+plotH+50
 	var b strings.Builder
 	svgOpen(&b, w, h, title)
-	legend(&b, 16, 48, series)
+	legend(&b, 16, 48, w-180, series)
 	fmt.Fprintf(&b, `<circle cx="%d" cy="44" r="5" fill="none" stroke="%s" stroke-width="2"/><text x="%d" y="48" font-size="12" fill="%s">%s</text>`,
 		w-170, textSecondary, w-160, textPrimary, esc(shapes[0]))
 	fmt.Fprintf(&b, `<rect x="%d" y="39" width="10" height="10" fill="none" stroke="%s" stroke-width="2"/><text x="%d" y="48" font-size="12" fill="%s">%s</text>`,
 		w-90, textSecondary, w-75, textPrimary, esc(shapes[1]))
 	px := func(v float64) float64 { return float64(left) + v/xMax*plotW }
 	py := func(v float64) float64 { return float64(top+plotH) - v/yMax*plotH }
-	for i := 0; i <= 4; i++ {
-		fx, fy := xMax*float64(i)/4, yMax*float64(i)/4
+	for i, n := 0, ticks(yMax); i <= n; i++ {
+		fy := yMax * float64(i) / float64(n)
 		fmt.Fprintf(&b, `<line x1="%d" x2="%d" y1="%.1f" y2="%.1f" stroke="%s"/>`, left, left+plotW, py(fy), py(fy), gridColor)
 		fmt.Fprintf(&b, `<text x="%d" y="%.1f" font-size="11" text-anchor="end" fill="%s">%s</text>`, left-6, py(fy)+4, textSecondary, num(fy))
+	}
+	for i, n := 0, ticks(xMax); i <= n; i++ {
+		fx := xMax * float64(i) / float64(n)
 		fmt.Fprintf(&b, `<text x="%.1f" y="%d" font-size="11" text-anchor="middle" fill="%s">%s</text>`, px(fx), top+plotH+16, textSecondary, num(fx))
 	}
 	fmt.Fprintf(&b, `<text x="%d" y="%d" font-size="11" text-anchor="middle" fill="%s">%s</text>`, left+plotW/2, top+plotH+36, textSecondary, esc(xLabel))

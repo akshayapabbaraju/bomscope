@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>bomscope results {{.Meta.RunDate}}</title>
+<title>bomscope results {{date .Meta.RunDate}}</title>
 <style>
 body{margin:0;background:#fff;color:#191919;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:980px;margin:0 auto;padding:32px 20px 64px}
@@ -18,7 +18,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}code{font:13px ui-m
 <h1>Same image, different SBOM</h1>
 <p class="lead">{{.Summary.Images}} container images, each described by syft and trivy in SPDX and CycloneDX, plus a repeated
 syft run as a noise check: {{.Summary.SBOMs}} SBOMs, all ingested into one BOMHort (commit <code>{{short .Meta.BOMHortSHA}}</code>)
-and read back through its REST API on {{.Meta.RunDate}}.</p>
+and read back through its REST API on {{date .Meta.RunDate}}.</p>
 <p class="note">A small case study, not a benchmark of the tools. The limitations are at the end of this page.</p>
 
 <h2>Per condition, all images together</h2>
@@ -30,7 +30,7 @@ and read back through its REST API on {{.Meta.RunDate}}.</p>
 {{end}}
 
 <h2>Why findings differ</h2>
-<p>{{.Summary.Misses}} times, one condition reported a finding that another condition for the same image did not.</p>
+<p>{{.Summary.Misses}} times, one condition reported a finding that another condition for the same image did not (counted once per ordered pair of conditions).</p>
 <table><tr><th>cause</th><th>what it means</th><th class="n">cases</th><th class="n">share</th></tr>
 {{range .Causes}}<tr><td><code>{{.Cause}}</code></td><td>{{.Meaning}}</td><td class="n">{{.Findings}}</td><td class="n">{{pct .Share}}</td></tr>
 {{end}}</table>

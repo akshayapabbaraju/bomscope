@@ -1,4 +1,4 @@
-# bomscope results: {{.Meta.RunDate}}
+# bomscope results: {{date .Meta.RunDate}}
 
 Same image, different SBOM. {{.Summary.Images}} container images, each described by syft and trivy in SPDX and
 CycloneDX, plus a repeated syft run as a noise check: {{.Summary.SBOMs}} SBOMs, all ingested into one
@@ -24,7 +24,7 @@ This is a small case study, not a benchmark of the tools. See *Limitations*.
 
 ## Why findings differ
 
-{{.Summary.Misses}} times, one condition reported a finding that another condition for the same image did not.
+{{.Summary.Misses}} times, one condition reported a finding that another condition for the same image did not (counted once per ordered pair of conditions).
 Each case is attributed to one cause:
 
 | cause | what it means | cases | share |
