@@ -1,0 +1,2305 @@
+{
+ "image": "certbot",
+ "condition": "syft-spdx-r2",
+ "sbom": {
+  "sbom_id": "9d7a2084-93cd-5188-a9dd-8515140f47b5",
+  "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+  "spdx_version": "SPDX-2.3",
+  "document_name": "/in/certbot.tar",
+  "package_count": 79,
+  "vuln_count": 70,
+  "ingested_at": "2026-12-25T18:07:46Z",
+  "project": "certbot.syft-spdx-r2",
+  "quality_score": 85,
+  "quality_flags": [
+   "missing-supplier"
+  ]
+ },
+ "detail": {
+  "sbom_id": "9d7a2084-93cd-5188-a9dd-8515140f47b5",
+  "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+  "spdx_version": "SPDX-2.3",
+  "document_name": "/in/certbot.tar",
+  "package_count": 79,
+  "vuln_count": 70,
+  "ingested_at": "2026-12-25T18:07:46Z",
+  "project": "certbot.syft-spdx-r2",
+  "quality_score": 85,
+  "quality_flags": [
+   "missing-supplier"
+  ],
+  "critical_vulns": 2,
+  "high_vulns": 27,
+  "medium_vulns": 34,
+  "low_vulns": 7,
+  "scope_breakdown": {
+   "direct": {
+    "total": 70,
+    "critical": 2,
+    "high": 27,
+    "medium": 34,
+    "low": 7
+   }
+  }
+ },
+ "dependencies": [
+  {
+   "index": 0,
+   "spdx_id": "SPDXRef-Package-apk-.certbot-deps-13c1be3c3f9bd690",
+   "name": ".certbot-deps",
+   "version": "20230509.194632",
+   "purl": "pkg:apk/alpine/.certbot-deps@20230509.194632?arch=noarch\u0026distro=alpine-3.16.5",
+   "license": "NOASSERTION",
+   "license_source": "unsupported-ecosystem",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 1,
+   "spdx_id": "SPDXRef-Package-apk-.python-rundeps-4d0be9ea334da563",
+   "name": ".python-rundeps",
+   "version": "20230503.095057",
+   "purl": "pkg:apk/alpine/.python-rundeps@20230503.095057?arch=noarch\u0026distro=alpine-3.16.5",
+   "license": "NOASSERTION",
+   "license_source": "unsupported-ecosystem",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 2,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-9817ebf99114642a",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 3,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-c7b4689ff4e4a92c",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 4,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-c7e642755943d357",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 5,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-9ac1bcbd2143b9c2",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 6,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-80256c78c291ed1d",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 7,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-d68d79cd04f7e458",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 8,
+   "spdx_id": "SPDXRef-Package-python-acme-f2ad068ed2cea8cc",
+   "name": "acme",
+   "version": "2.6.0",
+   "purl": "pkg:pypi/acme@2.6.0",
+   "license": "LicenseRef-Apache-License-2.0",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 9,
+   "spdx_id": "SPDXRef-Package-apk-alpine-baselayout-e8b2b6cc9d64ac1a",
+   "name": "alpine-baselayout",
+   "version": "3.2.0-r23",
+   "purl": "pkg:apk/alpine/alpine-baselayout@3.2.0-r23?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "GPL-2.0-only",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 10,
+   "spdx_id": "SPDXRef-Package-apk-alpine-baselayout-data-17af03336d24ab4e",
+   "name": "alpine-baselayout-data",
+   "version": "3.2.0-r23",
+   "purl": "pkg:apk/alpine/alpine-baselayout-data@3.2.0-r23?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=alpine-baselayout",
+   "license": "GPL-2.0-only",
+   "license_source": "declared",
+   "children": [
+    9
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 11,
+   "spdx_id": "SPDXRef-Package-apk-alpine-keys-0b981c38ed702ad7",
+   "name": "alpine-keys",
+   "version": "2.4-r1",
+   "purl": "pkg:apk/alpine/alpine-keys@2.4-r1?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 12,
+   "spdx_id": "SPDXRef-Package-apk-apk-tools-2bea438a80ebc6ef",
+   "name": "apk-tools",
+   "version": "2.12.9-r3",
+   "purl": "pkg:apk/alpine/apk-tools@2.12.9-r3?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "GPL-2.0-only",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 13,
+   "spdx_id": "SPDXRef-Package-apk-binutils-5154e1b9b6dcc7b1",
+   "name": "binutils",
+   "version": "2.38-r3",
+   "purl": "pkg:apk/alpine/binutils@2.38-r3?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "LicenseRef-BSD AND GPL-2.0-only AND GPL-3.0-or-later AND LGPL-2.0-only",
+   "license_source": "declared",
+   "children": [
+    0
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 14,
+   "spdx_id": "SPDXRef-Package-apk-busybox-cab40152dbfc9d5f",
+   "name": "busybox",
+   "version": "1.35.0-r17",
+   "purl": "pkg:apk/alpine/busybox@1.35.0-r17?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "GPL-2.0-only",
+   "license_source": "declared",
+   "children": [
+    15,
+    9
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 15,
+   "spdx_id": "SPDXRef-Package-apk-ca-certificates-c3158545aafd72f6",
+   "name": "ca-certificates",
+   "version": "20220614-r0",
+   "purl": "pkg:apk/alpine/ca-certificates@20220614-r0?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "(MPL-2.0 AND MIT)",
+   "license_source": "declared",
+   "children": [
+    0
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 16,
+   "spdx_id": "SPDXRef-Package-apk-ca-certificates-bundle-e70b6e5f2ae5d2df",
+   "name": "ca-certificates-bundle",
+   "version": "20220614-r0",
+   "purl": "pkg:apk/alpine/ca-certificates-bundle@20220614-r0?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=ca-certificates",
+   "license": "(MPL-2.0 AND MIT)",
+   "license_source": "declared",
+   "children": [
+    12
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 17,
+   "spdx_id": "SPDXRef-Package-python-certbot-8b341314a94cd1d6",
+   "name": "certbot",
+   "version": "2.6.0",
+   "purl": "pkg:pypi/certbot@2.6.0",
+   "license": "LicenseRef-Apache-License-2.0",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 18,
+   "spdx_id": "SPDXRef-Package-python-certifi-4a35f432891b1714",
+   "name": "certifi",
+   "version": "2022.12.7",
+   "purl": "pkg:pypi/certifi@2022.12.7",
+   "license": "MPL-2.0",
+   "license_source": "declared",
+   "children": [
+    67,
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 19,
+   "spdx_id": "SPDXRef-Package-python-cffi-b5e08d49024fe1b1",
+   "name": "cffi",
+   "version": "1.15.1",
+   "purl": "pkg:pypi/cffi@1.15.1",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    27
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 20,
+   "spdx_id": "SPDXRef-Package-python-charset-normalizer-daf7416fa5c8f4ba",
+   "name": "charset-normalizer",
+   "version": "3.1.0",
+   "purl": "pkg:pypi/charset-normalizer@3.1.0",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    67
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 21,
+   "spdx_id": "SPDXRef-Package-binary-cli-b65038fdc369fd67",
+   "name": "cli",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 22,
+   "spdx_id": "SPDXRef-Package-binary-cli-32-04d147c50cc4a15d",
+   "name": "cli-32",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 23,
+   "spdx_id": "SPDXRef-Package-binary-cli-64-fca4ccac707b6770",
+   "name": "cli-64",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 24,
+   "spdx_id": "SPDXRef-Package-binary-cli-arm64-4081ba61fc387999",
+   "name": "cli-arm64",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 25,
+   "spdx_id": "SPDXRef-Package-python-configargparse-35cd2745f1075731",
+   "name": "configargparse",
+   "version": "1.5.3",
+   "purl": "pkg:pypi/configargparse@1.5.3",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 26,
+   "spdx_id": "SPDXRef-Package-python-configobj-472990d26b453674",
+   "name": "configobj",
+   "version": "5.0.8",
+   "purl": "pkg:pypi/configobj@5.0.8",
+   "license": "LicenseRef-BSD--2-clause-",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 27,
+   "spdx_id": "SPDXRef-Package-python-cryptography-995cfa450f619c26",
+   "name": "cryptography",
+   "version": "40.0.1",
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "license": "(Apache-2.0 OR BSD-3-Clause) AND PSF-2.0",
+   "license_source": "declared",
+   "children": [
+    36,
+    62,
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 28,
+   "spdx_id": "SPDXRef-Package-python-distro-508f8ab0a4b78463",
+   "name": "distro",
+   "version": "1.8.0",
+   "purl": "pkg:pypi/distro@1.8.0",
+   "license": "LicenseRef-Apache-License--Version-2.0",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 29,
+   "spdx_id": "SPDXRef-Package-apk-expat-f28573eaec4bbd16",
+   "name": "expat",
+   "version": "2.5.0-r0",
+   "purl": "pkg:apk/alpine/expat@2.5.0-r0?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    1
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 30,
+   "spdx_id": "SPDXRef-Package-apk-gdbm-46ef88bddbba08e9",
+   "name": "gdbm",
+   "version": "1.23-r0",
+   "purl": "pkg:apk/alpine/gdbm@1.23-r0?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "GPL-3.0-or-later",
+   "license_source": "declared",
+   "children": [
+    1
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 31,
+   "spdx_id": "SPDXRef-Package-binary-gui-146578cc1ff109d1",
+   "name": "gui",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 32,
+   "spdx_id": "SPDXRef-Package-binary-gui-32-8405ad0de3b06e82",
+   "name": "gui-32",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 33,
+   "spdx_id": "SPDXRef-Package-binary-gui-64-9610040430fade18",
+   "name": "gui-64",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 34,
+   "spdx_id": "SPDXRef-Package-binary-gui-arm64-53a6554740645626",
+   "name": "gui-arm64",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 35,
+   "spdx_id": "SPDXRef-Package-python-idna-a1b758897f8d5e10",
+   "name": "idna",
+   "version": "3.4",
+   "purl": "pkg:pypi/idna@3.4",
+   "license": "BSD-3-Clause",
+   "license_source": "declared",
+   "children": [
+    67,
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 36,
+   "spdx_id": "SPDXRef-Package-python-josepy-606d253326386131",
+   "name": "josepy",
+   "version": "1.13.0",
+   "purl": "pkg:pypi/josepy@1.13.0",
+   "license": "LicenseRef-Apache-License-2.0",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 37,
+   "spdx_id": "SPDXRef-Package-apk-keyutils-libs-be24645e44886633",
+   "name": "keyutils-libs",
+   "version": "1.6.3-r1",
+   "purl": "pkg:apk/alpine/keyutils-libs@1.6.3-r1?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=keyutils",
+   "license": "GPL-2.0-or-later AND LGPL-2.0-or-later",
+   "license_source": "declared",
+   "children": [
+    39
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 38,
+   "spdx_id": "SPDXRef-Package-apk-krb5-conf-b1d883f86928f719",
+   "name": "krb5-conf",
+   "version": "1.0-r2",
+   "purl": "pkg:apk/alpine/krb5-conf@1.0-r2?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    39
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 39,
+   "spdx_id": "SPDXRef-Package-apk-krb5-libs-542baa7a664b27de",
+   "name": "krb5-libs",
+   "version": "1.19.4-r0",
+   "purl": "pkg:apk/alpine/krb5-libs@1.19.4-r0?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=krb5",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    50
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 40,
+   "spdx_id": "SPDXRef-Package-apk-libbz2-411f6f3c478f88f8",
+   "name": "libbz2",
+   "version": "1.0.8-r1",
+   "purl": "pkg:apk/alpine/libbz2@1.0.8-r1?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=bzip2",
+   "license": "bzip2-1.0.6",
+   "license_source": "declared",
+   "children": [
+    1
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 41,
+   "spdx_id": "SPDXRef-Package-apk-libc-utils-0a6e69b712d626b8",
+   "name": "libc-utils",
+   "version": "0.7.2-r3",
+   "purl": "pkg:apk/alpine/libc-utils@0.7.2-r3?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=libc-dev",
+   "license": "(BSD-2-Clause AND BSD-3-Clause)",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 42,
+   "spdx_id": "SPDXRef-Package-apk-libcom-err-980957bef66dbf63",
+   "name": "libcom_err",
+   "version": "1.46.6-r0",
+   "purl": "pkg:apk/alpine/libcom_err@1.46.6-r0?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=e2fsprogs",
+   "license": "(GPL-2.0-or-later AND LGPL-2.0-or-later AND BSD-3-Clause AND MIT)",
+   "license_source": "declared",
+   "children": [
+    39
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 43,
+   "spdx_id": "SPDXRef-Package-apk-libcrypto1.1-e06f220a03e2035d",
+   "name": "libcrypto1.1",
+   "version": "1.1.1t-r2",
+   "purl": "pkg:apk/alpine/libcrypto1.1@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=openssl",
+   "license": "OpenSSL",
+   "license_source": "declared",
+   "children": [
+    12,
+    72,
+    1,
+    39,
+    58,
+    15,
+    48
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 44,
+   "spdx_id": "SPDXRef-Package-apk-libffi-3e4d3ab3391cfb15",
+   "name": "libffi",
+   "version": "3.4.2-r1",
+   "purl": "pkg:apk/alpine/libffi@3.4.2-r1?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    0,
+    1
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 45,
+   "spdx_id": "SPDXRef-Package-apk-libgcc-a1ce22a64314d73e",
+   "name": "libgcc",
+   "version": "11.2.1_git20220219-r2",
+   "purl": "pkg:apk/alpine/libgcc@11.2.1_git20220219-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=gcc",
+   "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+   "license_source": "declared",
+   "children": [
+    13,
+    49
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 46,
+   "spdx_id": "SPDXRef-Package-apk-libintl-ac4a5979ad795b97",
+   "name": "libintl",
+   "version": "0.21-r2",
+   "purl": "pkg:apk/alpine/libintl@0.21-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=gettext",
+   "license": "LGPL-2.1-or-later",
+   "license_source": "declared",
+   "children": [
+    47
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 47,
+   "spdx_id": "SPDXRef-Package-apk-libnsl-757337bfc9a72761",
+   "name": "libnsl",
+   "version": "2.0.0-r0",
+   "purl": "pkg:apk/alpine/libnsl@2.0.0-r0?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "LGPL-2.0-or-later",
+   "license_source": "declared",
+   "children": [
+    1
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 48,
+   "spdx_id": "SPDXRef-Package-apk-libssl1.1-d55ee28e5c16ef4f",
+   "name": "libssl1.1",
+   "version": "1.1.1t-r2",
+   "purl": "pkg:apk/alpine/libssl1.1@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=openssl",
+   "license": "OpenSSL",
+   "license_source": "declared",
+   "children": [
+    0,
+    12,
+    72,
+    1,
+    39,
+    58
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 49,
+   "spdx_id": "SPDXRef-Package-apk-libstdc---bb109b55618bd709",
+   "name": "libstdc++",
+   "version": "11.2.1_git20220219-r2",
+   "purl": "pkg:apk/alpine/libstdc%2B%2B@11.2.1_git20220219-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=gcc",
+   "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+   "license_source": "declared",
+   "children": [
+    13
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 50,
+   "spdx_id": "SPDXRef-Package-apk-libtirpc-5c82cc16cca676ef",
+   "name": "libtirpc",
+   "version": "1.3.2-r1",
+   "purl": "pkg:apk/alpine/libtirpc@1.3.2-r1?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "BSD-3-Clause",
+   "license_source": "declared",
+   "children": [
+    1,
+    47
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 51,
+   "spdx_id": "SPDXRef-Package-apk-libtirpc-conf-374e8b33ff32a785",
+   "name": "libtirpc-conf",
+   "version": "1.3.2-r1",
+   "purl": "pkg:apk/alpine/libtirpc-conf@1.3.2-r1?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=libtirpc",
+   "license": "BSD-3-Clause",
+   "license_source": "declared",
+   "children": [
+    50
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 52,
+   "spdx_id": "SPDXRef-Package-apk-libuuid-865692f67dbe6edb",
+   "name": "libuuid",
+   "version": "2.38-r1",
+   "purl": "pkg:apk/alpine/libuuid@2.38-r1?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=util-linux",
+   "license": "LicenseRef-AND AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later",
+   "license_source": "declared",
+   "children": [
+    1
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 53,
+   "spdx_id": "SPDXRef-Package-apk-libverto-1908f16ce84a64e6",
+   "name": "libverto",
+   "version": "0.3.2-r0",
+   "purl": "pkg:apk/alpine/libverto@0.3.2-r0?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    39
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 54,
+   "spdx_id": "SPDXRef-Package-apk-musl-eb8374b1cff4673d",
+   "name": "musl",
+   "version": "1.2.3-r2",
+   "purl": "pkg:apk/alpine/musl@1.2.3-r2?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    53,
+    12,
+    72,
+    44,
+    40,
+    30,
+    1,
+    13,
+    66,
+    39,
+    50,
+    47,
+    56,
+    52,
+    58,
+    42,
+    71,
+    45,
+    76,
+    46,
+    49,
+    37,
+    15,
+    73,
+    14,
+    77,
+    48,
+    43,
+    9,
+    68,
+    55,
+    29
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 55,
+   "spdx_id": "SPDXRef-Package-apk-musl-utils-f22a0af5a0b24427",
+   "name": "musl-utils",
+   "version": "1.2.3-r2",
+   "purl": "pkg:apk/alpine/musl-utils@1.2.3-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=musl",
+   "license": "LicenseRef-BSD AND GPL-2.0-or-later AND MIT",
+   "license_source": "declared",
+   "children": [
+    41
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 56,
+   "spdx_id": "SPDXRef-Package-apk-ncurses-libs-7d63b7273d146863",
+   "name": "ncurses-libs",
+   "version": "6.3_p20220521-r0",
+   "purl": "pkg:apk/alpine/ncurses-libs@6.3_p20220521-r0?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=ncurses",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    1,
+    66
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 57,
+   "spdx_id": "SPDXRef-Package-apk-ncurses-terminfo-base-eb1596ccf0e27b1b",
+   "name": "ncurses-terminfo-base",
+   "version": "6.3_p20220521-r0",
+   "purl": "pkg:apk/alpine/ncurses-terminfo-base@6.3_p20220521-r0?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=ncurses",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    56
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 58,
+   "spdx_id": "SPDXRef-Package-apk-openssl-9247168c16bc15c3",
+   "name": "openssl",
+   "version": "1.1.1t-r2",
+   "purl": "pkg:apk/alpine/openssl@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "OpenSSL",
+   "license_source": "declared",
+   "children": [
+    0
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 59,
+   "spdx_id": "SPDXRef-Package-python-parsedatetime-37fe54b3a4957264",
+   "name": "parsedatetime",
+   "version": "2.6",
+   "purl": "pkg:pypi/parsedatetime@2.6",
+   "license": "LicenseRef-Apache-License-2.0",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 60,
+   "spdx_id": "SPDXRef-Package-python-pip-8febdbfc05d71f29",
+   "name": "pip",
+   "version": "23.0.1",
+   "purl": "pkg:pypi/pip@23.0.1",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 61,
+   "spdx_id": "SPDXRef-Package-python-pycparser-9e4417604f11c230",
+   "name": "pycparser",
+   "version": "2.21",
+   "purl": "pkg:pypi/pycparser@2.21",
+   "license": "LicenseRef-BSD",
+   "license_source": "declared",
+   "children": [
+    19
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 62,
+   "spdx_id": "SPDXRef-Package-python-pyopenssl-8ed5a7cfe0b86f5a",
+   "name": "pyopenssl",
+   "version": "23.1.1",
+   "purl": "pkg:pypi/pyopenssl@23.1.1",
+   "license": "LicenseRef-Apache-License--Version-2.0",
+   "license_source": "declared",
+   "children": [
+    36,
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 63,
+   "spdx_id": "SPDXRef-Package-python-pyrfc3339-5fdb99c45e2129d0",
+   "name": "pyrfc3339",
+   "version": "1.1",
+   "purl": "pkg:pypi/pyrfc3339@1.1",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 64,
+   "spdx_id": "SPDXRef-Package-binary-python-dbb1d2fad9e744de",
+   "name": "python",
+   "version": "3.10.11",
+   "purl": "pkg:generic/python@3.10.11",
+   "license": "NOASSERTION",
+   "license_source": "unsupported-ecosystem",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 65,
+   "spdx_id": "SPDXRef-Package-python-pytz-d59d7c9ae5f29360",
+   "name": "pytz",
+   "version": "2023.3",
+   "purl": "pkg:pypi/pytz@2023.3",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    63
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 66,
+   "spdx_id": "SPDXRef-Package-apk-readline-52e8bea7aff4bada",
+   "name": "readline",
+   "version": "8.1.2-r0",
+   "purl": "pkg:apk/alpine/readline@8.1.2-r0?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "GPL-2.0-or-later",
+   "license_source": "declared",
+   "children": [
+    1
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 67,
+   "spdx_id": "SPDXRef-Package-python-requests-600f84a8ee5638ab",
+   "name": "requests",
+   "version": "2.28.2",
+   "purl": "pkg:pypi/requests@2.28.2",
+   "license": "LicenseRef-Apache-2.0",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 68,
+   "spdx_id": "SPDXRef-Package-apk-scanelf-f09c6ca934dc0ac2",
+   "name": "scanelf",
+   "version": "1.3.4-r0",
+   "purl": "pkg:apk/alpine/scanelf@1.3.4-r0?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=pax-utils",
+   "license": "GPL-2.0-only",
+   "license_source": "declared",
+   "children": [
+    55
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 69,
+   "spdx_id": "SPDXRef-Package-python-setuptools-9f29252d798a9bfd",
+   "name": "setuptools",
+   "version": "67.4.0",
+   "purl": "pkg:pypi/setuptools@67.4.0",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    36
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 70,
+   "spdx_id": "SPDXRef-Package-python-six-f2f0e7a44c799e69",
+   "name": "six",
+   "version": "1.16.0",
+   "purl": "pkg:pypi/six@1.16.0",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    26
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 71,
+   "spdx_id": "SPDXRef-Package-apk-sqlite-libs-9a3f5e379a858dd6",
+   "name": "sqlite-libs",
+   "version": "3.40.1-r0",
+   "purl": "pkg:apk/alpine/sqlite-libs@3.40.1-r0?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=sqlite",
+   "license": "blessing",
+   "license_source": "declared",
+   "children": [
+    1
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 72,
+   "spdx_id": "SPDXRef-Package-apk-ssl-client-32ce50bc8da2c8ca",
+   "name": "ssl_client",
+   "version": "1.35.0-r17",
+   "purl": "pkg:apk/alpine/ssl_client@1.35.0-r17?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=busybox",
+   "license": "GPL-2.0-only",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 73,
+   "spdx_id": "SPDXRef-Package-apk-tzdata-c5bfffea3addacf4",
+   "name": "tzdata",
+   "version": "2023c-r0",
+   "purl": "pkg:apk/alpine/tzdata@2023c-r0?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "LicenseRef-Public-Domain",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 74,
+   "spdx_id": "SPDXRef-Package-python-urllib3-e9c65fcecb3eae10",
+   "name": "urllib3",
+   "version": "1.26.15",
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    67
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 75,
+   "spdx_id": "SPDXRef-Package-python-wheel-10a59faed0ca137a",
+   "name": "wheel",
+   "version": "0.40.0",
+   "purl": "pkg:pypi/wheel@0.40.0",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 76,
+   "spdx_id": "SPDXRef-Package-apk-xz-libs-a584db89b46cc0da",
+   "name": "xz-libs",
+   "version": "5.2.5-r1",
+   "purl": "pkg:apk/alpine/xz-libs@5.2.5-r1?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=xz",
+   "license": "LicenseRef-AND AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LicenseRef-Public-Domain",
+   "license_source": "declared",
+   "children": [
+    1
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 77,
+   "spdx_id": "SPDXRef-Package-apk-zlib-d11e74ed20dadd26",
+   "name": "zlib",
+   "version": "1.2.12-r3",
+   "purl": "pkg:apk/alpine/zlib@1.2.12-r3?arch=x86_64\u0026distro=alpine-3.16.5",
+   "license": "Zlib",
+   "license_source": "declared",
+   "children": [
+    12,
+    1,
+    13
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 78,
+   "spdx_id": "SPDXRef-DocumentRoot-Image--in-certbot.tar",
+   "name": "/in/certbot.tar",
+   "version": "sha256:06486488d3ac74a71f288abe5ad3724efe2808f50f2858fa3a0bf1892993f961",
+   "purl": "pkg:oci/%2Fin%2Fcertbot.tar@sha256%3A06486488d3ac74a71f288abe5ad3724efe2808f50f2858fa3a0bf1892993f961?arch=amd64",
+   "license": "NOASSERTION",
+   "license_source": "first-party",
+   "children": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77
+   ],
+   "dependency_scope": "root",
+   "dependency_depth": 0
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "vuln_id": "PYSEC-2026-2269",
+   "cve_id": "CVE-2026-27459",
+   "aliases": [
+    "CVE-2026-27459",
+    "GHSA-5pwr-322w-8jr4"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.8,
+   "purl": "pkg:pypi/pyopenssl@23.1.1",
+   "fixed_version": "26.0.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-6q48-6c7w-9gw2",
+   "cve_id": "CVE-2026-144304",
+   "aliases": [
+    "CVE-2026-144304",
+    "PYSEC-2026-4320"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.1,
+   "purl": "pkg:pypi/certifi@2022.12.7",
+   "fixed_version": "2026.10.18",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-gm62-xv2j-4w53",
+   "cve_id": "CVE-2025-66418",
+   "aliases": [
+    "CVE-2025-66418",
+    "PYSEC-2026-1998"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.9,
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "fixed_version": "2.6.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-qccp-gfcp-xxvc",
+   "cve_id": "CVE-2026-44431",
+   "aliases": [
+    "CVE-2026-44431",
+    "PYSEC-2026-141"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.2,
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "fixed_version": "2.7.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-cx63-2mw6-8hw5",
+   "cve_id": "CVE-2024-6345",
+   "aliases": [
+    "BIT-setuptools-2024-6345",
+    "CVE-2024-6345",
+    "PYSEC-2026-1918"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/setuptools@67.4.0",
+   "fixed_version": "70.0.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2023-192",
+   "cve_id": "CVE-2023-43804",
+   "aliases": [
+    "CVE-2023-43804",
+    "GHSA-v845-jxx5-vc9f"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.1,
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "fixed_version": "644124ecd0b6e417c527191f866daa05a5a2056d",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-r6ph-v2qm-q3c2",
+   "cve_id": "CVE-2026-26007",
+   "aliases": [
+    "CVE-2026-26007",
+    "PYSEC-2026-2141"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.2,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "46.0.5",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-3553",
+   "cve_id": "CVE-2026-69249",
+   "aliases": [
+    "CVE-2026-69249",
+    "GHSA-jwv3-5hgf-82ww"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.7,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "49.0.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-2xpw-w6gg-jr37",
+   "cve_id": "CVE-2025-66471",
+   "aliases": [
+    "CVE-2025-66471",
+    "PYSEC-2026-1994"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.9,
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "fixed_version": "2.6.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2024-230",
+   "cve_id": "CVE-2024-39689",
+   "aliases": [
+    "CVE-2024-39689",
+    "GHSA-248v-346w-9cwc"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/certifi@2022.12.7",
+   "fixed_version": "bd8153872e9c6fc98f4023df9c2deaffea2fa463",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-7104",
+   "cve_id": "CVE-2023-7104",
+   "aliases": [
+    "CVE-2023-7104"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.3,
+   "purl": "pkg:apk/alpine/sqlite-libs@3.40.1-r0?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=sqlite",
+   "fixed_version": "3.40.1-r1",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-xqr8-7jwr-rhp7",
+   "cve_id": "CVE-2023-37920",
+   "aliases": [
+    "CVE-2023-37920",
+    "PYSEC-2023-135"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/certifi@2022.12.7",
+   "fixed_version": "2023.7.22",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-6vqw-3v5j-54x4",
+   "cve_id": "CVE-2024-26130",
+   "aliases": [
+    "CVE-2024-26130",
+    "PYSEC-2024-225"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "42.0.4",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-537c-gmf6-5ccf",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "48.0.1",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-52425",
+   "cve_id": "CVE-2023-52425",
+   "aliases": [
+    "CVE-2023-52425"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:apk/alpine/expat@2.5.0-r0?arch=x86_64\u0026distro=alpine-3.16.5",
+   "fixed_version": "2.6.0-r0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2025-26519",
+   "cve_id": "CVE-2025-26519",
+   "aliases": [
+    "CVE-2025-26519"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7,
+   "purl": "pkg:apk/alpine/musl@1.2.3-r2?arch=x86_64\u0026distro=alpine-3.16.5",
+   "fixed_version": "1.2.3-r4",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-3ww4-gg4f-jr7f",
+   "cve_id": "CVE-2023-50782",
+   "aliases": [
+    "CVE-2023-50782",
+    "PYSEC-2026-1283"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.7,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "42.0.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-29491",
+   "cve_id": "CVE-2023-29491",
+   "aliases": [
+    "CVE-2023-29491"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.8,
+   "purl": "pkg:apk/alpine/ncurses-terminfo-base@6.3_p20220521-r0?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=ncurses",
+   "fixed_version": "6.3_p20220521-r1",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2024-28757",
+   "cve_id": "CVE-2024-28757",
+   "aliases": [
+    "CVE-2024-28757"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:apk/alpine/expat@2.5.0-r0?arch=x86_64\u0026distro=alpine-3.16.5",
+   "fixed_version": "2.6.2-r0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-cf7p-gm2m-833m",
+   "cve_id": "CVE-2023-38325",
+   "aliases": [
+    "CVE-2023-38325",
+    "PYSEC-2023-112"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.7,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "41.0.2",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-vxq7-64xx-v4gw",
+   "cve_id": "CVE-2026-97689",
+   "aliases": [
+    "CVE-2026-97689",
+    "PYSEC-2026-4177"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.9,
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "fixed_version": "2.8.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2024-60",
+   "cve_id": "CVE-2024-3651",
+   "aliases": [
+    "CVE-2024-3651",
+    "GHSA-jjg7-2v4v-x38h"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/idna@3.4",
+   "fixed_version": "1d365e17e10d72d0b7876316fc7b9ca0eebdd38d",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-8988-9cw3-xx77",
+   "cve_id": "CVE-2026-97687",
+   "aliases": [
+    "CVE-2026-97687",
+    "PYSEC-2026-4175"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.6,
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "fixed_version": "2.8.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2025-26519",
+   "cve_id": "CVE-2025-26519",
+   "aliases": [
+    "CVE-2025-26519"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7,
+   "purl": "pkg:apk/alpine/musl-utils@1.2.3-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=musl",
+   "fixed_version": "1.2.3-r4",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-29491",
+   "cve_id": "CVE-2023-29491",
+   "aliases": [
+    "CVE-2023-29491"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.8,
+   "purl": "pkg:apk/alpine/ncurses-libs@6.3_p20220521-r0?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=ncurses",
+   "fixed_version": "6.3_p20220521-r1",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-8rrh-rw8j-w5fx",
+   "cve_id": "CVE-2026-24049",
+   "aliases": [
+    "CVE-2026-24049",
+    "PYSEC-2026-2047"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.1,
+   "purl": "pkg:pypi/wheel@0.40.0",
+   "fixed_version": "0.46.2",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-38jv-5279-wg99",
+   "cve_id": "CVE-2026-21441",
+   "aliases": [
+    "CVE-2026-21441",
+    "PYSEC-2026-1996"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.9,
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "fixed_version": "2.6.3",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2023-254",
+   "cve_id": "CVE-2023-49083",
+   "aliases": [
+    "CVE-2023-49083",
+    "GHSA-jfhm-5ghh-2f97"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "f09c261ca10a31fe41b1262306db7f8f1da0e48a",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2025-49",
+   "cve_id": "CVE-2025-47273",
+   "aliases": [
+    "BIT-setuptools-2025-47273",
+    "CVE-2025-47273",
+    "GHSA-5rjg-fvgr-3xxf"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.8,
+   "purl": "pkg:pypi/setuptools@67.4.0",
+   "fixed_version": "250a6d17978f9f6ac3ac887091f2d32886fbbb0b",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-v8gr-m533-ghj9",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "41.0.4",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-6vgw-5pg2-w6jp",
+   "cve_id": "CVE-2026-1703",
+   "aliases": [
+    "CVE-2026-1703",
+    "PYSEC-2026-1796"
+   ],
+   "severity": "LOW",
+   "cvss_score": 2,
+   "purl": "pkg:pypi/pip@23.0.1",
+   "fixed_version": "26.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-5cpq-8wj7-hf2v",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "41.0.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-c33w-24p9-8m24",
+   "cve_id": "CVE-2023-26112",
+   "aliases": [
+    "CVE-2023-26112",
+    "PYSEC-2026-1270"
+   ],
+   "severity": "LOW",
+   "cvss_score": 3.7,
+   "purl": "pkg:pypi/configobj@5.0.8",
+   "fixed_version": "5.0.9",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-jm77-qphf-c4w8",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "41.0.3",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-xmj3-9gf7-h52w",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 1,
+   "purl": "pkg:pypi/setuptools@67.4.0",
+   "fixed_version": "84.1.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-h4gh-qq45-vh27",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "43.0.1",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-42366",
+   "cve_id": "CVE-2023-42366",
+   "aliases": [
+    "CVE-2023-42366"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.5,
+   "purl": "pkg:apk/alpine/busybox@1.35.0-r17?arch=x86_64\u0026distro=alpine-3.16.5",
+   "fixed_version": "1.35.0-r18",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-9hjg-9r4m-mvj7",
+   "cve_id": "CVE-2024-47081",
+   "aliases": [
+    "CVE-2024-47081",
+    "PYSEC-2026-1872"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/requests@2.28.2",
+   "fixed_version": "2.32.4",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-4xh5-x5gv-qwph",
+   "cve_id": "CVE-2025-8869",
+   "aliases": [
+    "CVE-2025-8869",
+    "PYSEC-2026-1795"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.9,
+   "purl": "pkg:pypi/pip@23.0.1",
+   "fixed_version": "25.3",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-42366",
+   "cve_id": "CVE-2023-42366",
+   "aliases": [
+    "CVE-2023-42366"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.5,
+   "purl": "pkg:apk/alpine/ssl_client@1.35.0-r17?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=busybox",
+   "fixed_version": "1.35.0-r18",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-196",
+   "cve_id": "CVE-2026-8643",
+   "aliases": [
+    "CVE-2026-8643",
+    "GHSA-wf93-45jw-7689"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.5,
+   "purl": "pkg:pypi/pip@23.0.1",
+   "fixed_version": "26.1.2",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-2650",
+   "cve_id": "CVE-2023-2650",
+   "aliases": [
+    "CVE-2023-2650"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.5,
+   "purl": "pkg:apk/alpine/libssl1.1@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1u-r0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-h35f-9h28-mq5c",
+   "cve_id": "CVE-2026-59890",
+   "aliases": [
+    "BIT-setuptools-2026-59890",
+    "CVE-2026-59890",
+    "PYSEC-2026-3447"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.1,
+   "purl": "pkg:pypi/setuptools@67.4.0",
+   "fixed_version": "83.0.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-pq67-6m6q-mj2v",
+   "cve_id": "CVE-2025-50181",
+   "aliases": [
+    "CVE-2025-50181",
+    "PYSEC-2026-1999"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "fixed_version": "2.5.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-3554",
+   "cve_id": "CVE-2026-69248",
+   "aliases": [
+    "CVE-2026-69248",
+    "GHSA-m2h6-j472-rp4c"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.9,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "49.0.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-35",
+   "cve_id": "CVE-2026-34073",
+   "aliases": [
+    "CVE-2026-34073",
+    "GHSA-m959-cc7f-wv43"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "46.0.6",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-5678",
+   "cve_id": "CVE-2023-5678",
+   "aliases": [
+    "CVE-2023-5678"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:apk/alpine/openssl@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5",
+   "fixed_version": "1.1.1w-r1",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-5678",
+   "cve_id": "CVE-2023-5678",
+   "aliases": [
+    "CVE-2023-5678"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:apk/alpine/libssl1.1@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1w-r1",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-2275",
+   "cve_id": "CVE-2026-25645",
+   "aliases": [
+    "CVE-2026-25645",
+    "GHSA-gc5v-m9x4-r6x2"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.5,
+   "purl": "pkg:pypi/requests@2.28.2",
+   "fixed_version": "2.33.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-3817",
+   "cve_id": "CVE-2023-3817",
+   "aliases": [
+    "CVE-2023-3817"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:apk/alpine/libcrypto1.1@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1v-r0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-52426",
+   "cve_id": "CVE-2023-52426",
+   "aliases": [
+    "CVE-2023-52426"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.5,
+   "purl": "pkg:apk/alpine/expat@2.5.0-r0?arch=x86_64\u0026distro=alpine-3.16.5",
+   "fixed_version": "2.6.0-r0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-3817",
+   "cve_id": "CVE-2023-3817",
+   "aliases": [
+    "CVE-2023-3817"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:apk/alpine/openssl@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5",
+   "fixed_version": "1.1.1v-r0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-3446",
+   "cve_id": "CVE-2023-3446",
+   "aliases": [
+    "CVE-2023-3446"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:apk/alpine/libcrypto1.1@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1u-r2",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-3721",
+   "cve_id": "CVE-2026-13346",
+   "aliases": [
+    "CVE-2026-13346",
+    "GHSA-qwm4-qh6w-59xr"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.5,
+   "purl": "pkg:pypi/pip@23.0.1",
+   "fixed_version": "26.2",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-2650",
+   "cve_id": "CVE-2023-2650",
+   "aliases": [
+    "CVE-2023-2650"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.5,
+   "purl": "pkg:apk/alpine/openssl@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5",
+   "fixed_version": "1.1.1u-r0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-9wx4-h78v-vm56",
+   "cve_id": "CVE-2024-35195",
+   "aliases": [
+    "CVE-2024-35195",
+    "PYSEC-2026-1873"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.6,
+   "purl": "pkg:pypi/requests@2.28.2",
+   "fixed_version": "2.32.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-65pc-fj4g-8rjx",
+   "cve_id": "CVE-2026-45409",
+   "aliases": [
+    "CVE-2026-45409",
+    "PYSEC-2026-215"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.9,
+   "purl": "pkg:pypi/idna@3.4",
+   "fixed_version": "3.15",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-58qw-9mgm-455v",
+   "cve_id": "CVE-2026-3219",
+   "aliases": [
+    "CVE-2026-3219",
+    "PYSEC-2026-2875"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 4.6,
+   "purl": "pkg:pypi/pip@23.0.1",
+   "fixed_version": "26.1",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-2650",
+   "cve_id": "CVE-2023-2650",
+   "aliases": [
+    "CVE-2023-2650"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.5,
+   "purl": "pkg:apk/alpine/libcrypto1.1@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1u-r0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-3446",
+   "cve_id": "CVE-2023-3446",
+   "aliases": [
+    "CVE-2023-3446"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:apk/alpine/libssl1.1@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1u-r2",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-2268",
+   "cve_id": "CVE-2026-27448",
+   "aliases": [
+    "CVE-2026-27448",
+    "GHSA-vp96-hxj8-p424"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/pyopenssl@23.1.1",
+   "fixed_version": "26.0.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-3817",
+   "cve_id": "CVE-2023-3817",
+   "aliases": [
+    "CVE-2023-3817"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:apk/alpine/libssl1.1@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1v-r0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-3446",
+   "cve_id": "CVE-2023-3446",
+   "aliases": [
+    "CVE-2023-3446"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:apk/alpine/openssl@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5",
+   "fixed_version": "1.1.1u-r2",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-jp4c-xjxw-mgf9",
+   "cve_id": "CVE-2026-6357",
+   "aliases": [
+    "CVE-2026-6357",
+    "PYSEC-2026-2876"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/pip@23.0.1",
+   "fixed_version": "26.1",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-34jh-p97f-mpxf",
+   "cve_id": "CVE-2024-37891",
+   "aliases": [
+    "CVE-2024-37891",
+    "PYSEC-2026-1995"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 4.4,
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "fixed_version": "1.26.19",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-g4mx-q9vg-27p4",
+   "cve_id": "CVE-2023-45803",
+   "aliases": [
+    "CVE-2023-45803",
+    "PYSEC-2023-212"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.7,
+   "purl": "pkg:pypi/urllib3@1.26.15",
+   "fixed_version": "2.0.7",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "ALPINE-CVE-2023-5678",
+   "cve_id": "CVE-2023-5678",
+   "aliases": [
+    "CVE-2023-5678"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:apk/alpine/libcrypto1.1@1.1.1t-r2?arch=x86_64\u0026distro=alpine-3.16.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1w-r1",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-9v9h-cgj8-h64p",
+   "cve_id": "CVE-2024-0727",
+   "aliases": [
+    "CVE-2024-0727",
+    "PYSEC-2026-1285"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.5,
+   "purl": "pkg:pypi/cryptography@40.0.1",
+   "fixed_version": "42.0.2",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-j8r2-6x86-q33q",
+   "cve_id": "CVE-2023-32681",
+   "aliases": [
+    "CVE-2023-32681",
+    "PYSEC-2023-74"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.1,
+   "purl": "pkg:pypi/requests@2.28.2",
+   "fixed_version": "2.31.0",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-mq26-g339-26xf",
+   "cve_id": "CVE-2023-5752",
+   "aliases": [
+    "CVE-2023-5752",
+    "PYSEC-2023-228"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.8,
+   "purl": "pkg:pypi/pip@23.0.1",
+   "fixed_version": "23.3",
+   "source_file": "certbot/syft-spdx-r2/certbot.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  }
+ ]
+}

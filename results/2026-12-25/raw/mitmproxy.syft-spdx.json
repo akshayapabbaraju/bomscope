@@ -1,0 +1,5470 @@
+{
+ "image": "mitmproxy",
+ "condition": "syft-spdx",
+ "sbom": {
+  "sbom_id": "5e9b098d-43e8-5bc8-9c5a-415788e0c608",
+  "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+  "spdx_version": "SPDX-2.3",
+  "document_name": "/in/mitmproxy.tar",
+  "package_count": 159,
+  "vuln_count": 195,
+  "ingested_at": "2026-12-25T18:07:33Z",
+  "project": "mitmproxy.syft-spdx",
+  "quality_score": 90,
+  "quality_flags": [
+   "missing-supplier"
+  ]
+ },
+ "detail": {
+  "sbom_id": "5e9b098d-43e8-5bc8-9c5a-415788e0c608",
+  "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+  "spdx_version": "SPDX-2.3",
+  "document_name": "/in/mitmproxy.tar",
+  "package_count": 159,
+  "vuln_count": 195,
+  "ingested_at": "2026-12-25T18:07:33Z",
+  "project": "mitmproxy.syft-spdx",
+  "quality_score": 90,
+  "quality_flags": [
+   "missing-supplier"
+  ],
+  "critical_vulns": 4,
+  "high_vulns": 42,
+  "medium_vulns": 40,
+  "low_vulns": 109,
+  "scope_breakdown": {
+   "direct": {
+    "total": 195,
+    "critical": 4,
+    "high": 42,
+    "medium": 40,
+    "low": 109
+   }
+  }
+ },
+ "dependencies": [
+  {
+   "index": 0,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-d60858f6579e7bb1",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 1,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-38d0dd1c94dbae71",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 2,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-e81ff998e0afb1a5",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 3,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-a89df4ac9761725d",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 4,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-6f1865d2548ef57b",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 5,
+   "spdx_id": "SPDXRef-Package-binary-Simple-Launcher-af225f8cfb1b25a9",
+   "name": "Simple Launcher",
+   "version": "1.1.0.14",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 6,
+   "spdx_id": "SPDXRef-Package-deb-adduser-a9f63cd5635d46d6",
+   "name": "adduser",
+   "version": "3.118",
+   "purl": "pkg:deb/debian/adduser@3.118?arch=all\u0026distro=debian-11.5",
+   "license": "LicenseRef-3e67668ed552fe3a0684e77282325d07fa8847f2575ea1e1906000de571b5c1e",
+   "license_source": "declared",
+   "children": [
+    7
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 7,
+   "spdx_id": "SPDXRef-Package-deb-apt-54f2795489abaa23",
+   "name": "apt",
+   "version": "2.2.4",
+   "purl": "pkg:deb/debian/apt@2.2.4?arch=amd64\u0026distro=debian-11.5",
+   "license": "GPL-2.0-or-later",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 8,
+   "spdx_id": "SPDXRef-Package-python-asgiref-034905b02ffa6beb",
+   "name": "asgiref",
+   "version": "3.5.2",
+   "purl": "pkg:pypi/asgiref@3.5.2",
+   "license": "LicenseRef-BSD",
+   "license_source": "declared",
+   "children": [
+    32,
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 9,
+   "spdx_id": "SPDXRef-Package-deb-base-files-37816654b740cf27",
+   "name": "base-files",
+   "version": "11.1+deb11u5",
+   "purl": "pkg:deb/debian/base-files@11.1%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-cdb5461d8515002d0fe3babb764eec3877458b20f4e4bb16219f62ea953afeea",
+   "license_source": "declared",
+   "children": [
+    11
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 10,
+   "spdx_id": "SPDXRef-Package-deb-base-passwd-81459be7d7f5fb7a",
+   "name": "base-passwd",
+   "version": "3.5.51",
+   "purl": "pkg:deb/debian/base-passwd@3.5.51?arch=amd64\u0026distro=debian-11.5",
+   "license": "GPL-2.0-only AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 11,
+   "spdx_id": "SPDXRef-Package-deb-bash-11eb06b36cb27786",
+   "name": "bash",
+   "version": "5.1-2+deb11u1",
+   "purl": "pkg:deb/debian/bash@5.1-2%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-da7a8d93abf1eccdeaf326642c8ce9ed760f3a973ca46f3f69b3cf755bb81ade",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 12,
+   "spdx_id": "SPDXRef-Package-python-brotli-7495a1c9c3fc4bff",
+   "name": "brotli",
+   "version": "1.0.9",
+   "purl": "pkg:pypi/brotli@1.0.9",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 13,
+   "spdx_id": "SPDXRef-Package-deb-bsdutils-c7ce262e92fd9b87",
+   "name": "bsdutils",
+   "version": "1:2.36.1-8+deb11u1",
+   "purl": "pkg:deb/debian/bsdutils@1%3A2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux%402.36.1-8%2Bdeb11u1",
+   "license": "BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND LicenseRef-LGPL AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-3.0-only AND LGPL-3.0-or-later AND MIT AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 14,
+   "spdx_id": "SPDXRef-Package-deb-ca-certificates-cc52e346f562824b",
+   "name": "ca-certificates",
+   "version": "20210119",
+   "purl": "pkg:deb/debian/ca-certificates@20210119?arch=all\u0026distro=debian-11.5",
+   "license": "GPL-2.0-only AND GPL-2.0-or-later AND MPL-2.0",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 15,
+   "spdx_id": "SPDXRef-Package-python-certifi-47462ccbc1daced2",
+   "name": "certifi",
+   "version": "2022.9.24",
+   "purl": "pkg:pypi/certifi@2022.9.24",
+   "license": "MPL-2.0",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 16,
+   "spdx_id": "SPDXRef-Package-python-cffi-f9ee48ba36465a63",
+   "name": "cffi",
+   "version": "1.15.1",
+   "purl": "pkg:pypi/cffi@1.15.1",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    157,
+    23
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 17,
+   "spdx_id": "SPDXRef-Package-binary-cli-ad2e4aeb13857067",
+   "name": "cli",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 18,
+   "spdx_id": "SPDXRef-Package-binary-cli-32-0a4207c84675ea0d",
+   "name": "cli-32",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 19,
+   "spdx_id": "SPDXRef-Package-binary-cli-64-9f806a1f5d75c703",
+   "name": "cli-64",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 20,
+   "spdx_id": "SPDXRef-Package-binary-cli-arm64-ff53af1a04eb5f8b",
+   "name": "cli-arm64",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 21,
+   "spdx_id": "SPDXRef-Package-python-click-21c0ddbe48acdb48",
+   "name": "click",
+   "version": "8.1.3",
+   "purl": "pkg:pypi/click@8.1.3",
+   "license": "BSD-3-Clause",
+   "license_source": "declared",
+   "children": [
+    32,
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 22,
+   "spdx_id": "SPDXRef-Package-deb-coreutils-63353d4a6d3060c7",
+   "name": "coreutils",
+   "version": "8.32-4+b1",
+   "purl": "pkg:deb/debian/coreutils@8.32-4%2Bb1?arch=amd64\u0026distro=debian-11.5\u0026upstream=coreutils%408.32-4",
+   "license": "BSD-3-Clause AND GFDL-1.2-no-invariants-or-later AND GPL-3.0-or-later AND ISC",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 23,
+   "spdx_id": "SPDXRef-Package-python-cryptography-414df1553785b07a",
+   "name": "cryptography",
+   "version": "38.0.3",
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "license": "(BSD-3-Clause OR Apache-2.0)",
+   "license_source": "declared",
+   "children": [
+    130,
+    138,
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 24,
+   "spdx_id": "SPDXRef-Package-deb-dash-7cb078d40558c06f",
+   "name": "dash",
+   "version": "0.5.11+git20200708+dd9ef66-5",
+   "purl": "pkg:deb/debian/dash@0.5.11%2Bgit20200708%2Bdd9ef66-5?arch=amd64\u0026distro=debian-11.5",
+   "license": "BSD-3-Clause AND BSD-3-Clause AND LicenseRef-Expat AND FSFUL AND FSFULLR AND GPL-2.0-only AND GPL-2.0-or-later AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 25,
+   "spdx_id": "SPDXRef-Package-deb-debconf-ab63f06560e7654a",
+   "name": "debconf",
+   "version": "1.5.77",
+   "purl": "pkg:deb/debian/debconf@1.5.77?arch=all\u0026distro=debian-11.5",
+   "license": "BSD-2-Clause",
+   "license_source": "declared",
+   "children": [
+    150,
+    105,
+    90,
+    24,
+    6,
+    14,
+    92,
+    93
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 26,
+   "spdx_id": "SPDXRef-Package-deb-debian-archive-keyring-e4aa7338bae8375c",
+   "name": "debian-archive-keyring",
+   "version": "2021.1.1",
+   "purl": "pkg:deb/debian/debian-archive-keyring@2021.1.1?arch=all\u0026distro=debian-11.5",
+   "license": "LicenseRef-b32aecaae84643700a33bc9ee83fa9b36938d35aa7b61b5042092eca77ddb732",
+   "license_source": "declared",
+   "children": [
+    7
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 27,
+   "spdx_id": "SPDXRef-Package-deb-debianutils-a6f4b219612666db",
+   "name": "debianutils",
+   "version": "4.11.2",
+   "purl": "pkg:deb/debian/debianutils@4.11.2?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-3c8b5112cb8f74ba959233291908d73f527afa6f1d96f93649aeb912b5884567",
+   "license_source": "declared",
+   "children": [
+    11,
+    24
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 28,
+   "spdx_id": "SPDXRef-Package-deb-diffutils-47b3dd5e3793bb2e",
+   "name": "diffutils",
+   "version": "1:3.7-5",
+   "purl": "pkg:deb/debian/diffutils@1%3A3.7-5?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-217cf1b67ce79cfc930dfb4a8bdaccfa4c263226131e650f13cd2b342d9171d8",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 29,
+   "spdx_id": "SPDXRef-Package-deb-dpkg-6e72c600e29b7048",
+   "name": "dpkg",
+   "version": "1.20.12",
+   "purl": "pkg:deb/debian/dpkg@1.20.12?arch=amd64\u0026distro=debian-11.5",
+   "license": "BSD-2-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LicenseRef-public-domain-md5 AND LicenseRef-public-domain-s-s-d",
+   "license_source": "declared",
+   "children": [
+    132,
+    24,
+    37,
+    42,
+    142
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 30,
+   "spdx_id": "SPDXRef-Package-deb-e2fsprogs-69d810ec217871e5",
+   "name": "e2fsprogs",
+   "version": "1.46.2-2",
+   "purl": "pkg:deb/debian/e2fsprogs@1.46.2-2?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-b7b391571e7253d4cf607e33e3b463895768fad264471e7774882974f834faa1",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 31,
+   "spdx_id": "SPDXRef-Package-deb-findutils-42e51ffd00ca5cc4",
+   "name": "findutils",
+   "version": "4.8.0-1",
+   "purl": "pkg:deb/debian/findutils@4.8.0-1?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-e4ad5b1bb6aa6e7aa93d7e2b516e1ae8de6e75b20cfb4c18934d111d3e918ae4",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 32,
+   "spdx_id": "SPDXRef-Package-python-flask-dd0a82715b2937bc",
+   "name": "flask",
+   "version": "2.2.2",
+   "purl": "pkg:pypi/flask@2.2.2",
+   "license": "BSD-3-Clause",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 33,
+   "spdx_id": "SPDXRef-Package-deb-gcc-10-base-ef1541e0051ca49a",
+   "name": "gcc-10-base",
+   "version": "10.2.1-6",
+   "purl": "pkg:deb/debian/gcc-10-base@10.2.1-6?arch=amd64\u0026distro=debian-11.5\u0026upstream=gcc-10",
+   "license": "LicenseRef-719dd73912334e65a64c63fb1f7ccdacf70c27258570de0fb123b33d490eddf5",
+   "license_source": "declared",
+   "children": [
+    106,
+    70
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 34,
+   "spdx_id": "SPDXRef-Package-deb-gcc-9-base-9f0cae6faa2625cd",
+   "name": "gcc-9-base",
+   "version": "9.3.0-22",
+   "purl": "pkg:deb/debian/gcc-9-base@9.3.0-22?arch=amd64\u0026distro=debian-11.5\u0026upstream=gcc-9",
+   "license": "LicenseRef-0122839ddca455eb169542587ae16197e41ed70618bb7f0f6a5dd9b16fa27035",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 35,
+   "spdx_id": "SPDXRef-Package-deb-gosu-080a59706b926f61",
+   "name": "gosu",
+   "version": "1.12-1+b6",
+   "purl": "pkg:deb/debian/gosu@1.12-1%2Bb6?arch=amd64\u0026distro=debian-11.5\u0026upstream=gosu%401.12-1",
+   "license": "GPL-3.0-only AND GPL-3.0-or-later",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 36,
+   "spdx_id": "SPDXRef-Package-deb-gpgv-b3614ec915ecd9ef",
+   "name": "gpgv",
+   "version": "2.2.27-2+deb11u2",
+   "purl": "pkg:deb/debian/gpgv@2.2.27-2%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=gnupg2",
+   "license": "BSD-3-Clause AND CC0-1.0 AND LicenseRef-Expat AND GPL-3.0-only AND GPL-3.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-3.0-only AND LGPL-3.0-or-later AND LicenseRef-RFC-Reference AND LicenseRef-TinySCHEME AND LicenseRef-permissive",
+   "license_source": "declared",
+   "children": [
+    7
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 37,
+   "spdx_id": "SPDXRef-Package-deb-grep-96ca557d65a307b0",
+   "name": "grep",
+   "version": "3.6-1",
+   "purl": "pkg:deb/debian/grep@3.6-1?arch=amd64\u0026distro=debian-11.5",
+   "license": "GPL-3.0-only AND GPL-3.0-or-later",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 38,
+   "spdx_id": "SPDXRef-Package-binary-gui-0e6af39669b88385",
+   "name": "gui",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 39,
+   "spdx_id": "SPDXRef-Package-binary-gui-32-13cbb88f4fe9217c",
+   "name": "gui-32",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 40,
+   "spdx_id": "SPDXRef-Package-binary-gui-64-0483cf951113312d",
+   "name": "gui-64",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 41,
+   "spdx_id": "SPDXRef-Package-binary-gui-arm64-2499b6da5d358450",
+   "name": "gui-arm64",
+   "version": "UNKNOWN",
+   "purl": "",
+   "license": "NOASSERTION",
+   "license_source": "no-purl",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 42,
+   "spdx_id": "SPDXRef-Package-deb-gzip-c783a0ec3aca496d",
+   "name": "gzip",
+   "version": "1.10-4+deb11u1",
+   "purl": "pkg:deb/debian/gzip@1.10-4%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-FSF-manpages AND LicenseRef-GFDL-1.3--no-invariant AND LicenseRef-GFDL-3 AND GPL-3.0-only AND GPL-3.0-or-later",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 43,
+   "spdx_id": "SPDXRef-Package-python-h11-9a1753b67cfc91c0",
+   "name": "h11",
+   "version": "0.14.0",
+   "purl": "pkg:pypi/h11@0.14.0",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    155,
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 44,
+   "spdx_id": "SPDXRef-Package-python-h2-f30c25b6ae202a50",
+   "name": "h2",
+   "version": "4.1.0",
+   "purl": "pkg:pypi/h2@4.1.0",
+   "license": "LicenseRef-MIT-License",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 45,
+   "spdx_id": "SPDXRef-Package-deb-hostname-8ced64abc6ab592e",
+   "name": "hostname",
+   "version": "3.23",
+   "purl": "pkg:deb/debian/hostname@3.23?arch=amd64\u0026distro=debian-11.5",
+   "license": "GPL-2.0-only",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 46,
+   "spdx_id": "SPDXRef-Package-python-hpack-8709221ceb8348be",
+   "name": "hpack",
+   "version": "4.0.0",
+   "purl": "pkg:pypi/hpack@4.0.0",
+   "license": "LicenseRef-MIT-License",
+   "license_source": "declared",
+   "children": [
+    44
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 47,
+   "spdx_id": "SPDXRef-Package-python-hyperframe-59cb2d3902ccbc31",
+   "name": "hyperframe",
+   "version": "6.0.1",
+   "purl": "pkg:pypi/hyperframe@6.0.1",
+   "license": "LicenseRef-MIT-License",
+   "license_source": "declared",
+   "children": [
+    44,
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 48,
+   "spdx_id": "SPDXRef-Package-deb-init-system-helpers-8cf74afcf3da650c",
+   "name": "init-system-helpers",
+   "version": "1.60",
+   "purl": "pkg:deb/debian/init-system-helpers@1.60?arch=all\u0026distro=debian-11.5",
+   "license": "BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 49,
+   "spdx_id": "SPDXRef-Package-python-itsdangerous-df2e0157dace381b",
+   "name": "itsdangerous",
+   "version": "2.1.2",
+   "purl": "pkg:pypi/itsdangerous@2.1.2",
+   "license": "BSD-3-Clause",
+   "license_source": "declared",
+   "children": [
+    32
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 50,
+   "spdx_id": "SPDXRef-Package-python-jinja2-2a9efca16149cab3",
+   "name": "jinja2",
+   "version": "3.1.2",
+   "purl": "pkg:pypi/jinja2@3.1.2",
+   "license": "BSD-3-Clause",
+   "license_source": "declared",
+   "children": [
+    139,
+    32
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 51,
+   "spdx_id": "SPDXRef-Package-python-kaitaistruct-61f94afefe70e1cc",
+   "name": "kaitaistruct",
+   "version": "0.10",
+   "purl": "pkg:pypi/kaitaistruct@0.10",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 52,
+   "spdx_id": "SPDXRef-Package-python-ldap3-2a736ff8dbbc73d6",
+   "name": "ldap3",
+   "version": "2.9.1",
+   "purl": "pkg:pypi/ldap3@2.9.1",
+   "license": "LicenseRef-LGPL-v3",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 53,
+   "spdx_id": "SPDXRef-Package-deb-libacl1-8f51fd28dbb4213f",
+   "name": "libacl1",
+   "version": "2.2.53-10",
+   "purl": "pkg:deb/debian/libacl1@2.2.53-10?arch=amd64\u0026distro=debian-11.5\u0026upstream=acl",
+   "license": "GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-only",
+   "license_source": "declared",
+   "children": [
+    148,
+    22,
+    144
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 54,
+   "spdx_id": "SPDXRef-Package-deb-libapt-pkg6.0-691935eb0dc09e17",
+   "name": "libapt-pkg6.0",
+   "version": "2.2.4",
+   "purl": "pkg:deb/debian/libapt-pkg6.0@2.2.4?arch=amd64\u0026distro=debian-11.5\u0026upstream=apt",
+   "license": "GPL-2.0-or-later",
+   "license_source": "declared",
+   "children": [
+    7
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 55,
+   "spdx_id": "SPDXRef-Package-deb-libattr1-e90edc9323f56397",
+   "name": "libattr1",
+   "version": "1:2.4.48-6",
+   "purl": "pkg:deb/debian/libattr1@1%3A2.4.48-6?arch=amd64\u0026distro=debian-11.5\u0026upstream=attr",
+   "license": "GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-only",
+   "license_source": "declared",
+   "children": [
+    22
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 56,
+   "spdx_id": "SPDXRef-Package-deb-libaudit-common-14695db0f6bfdb2e",
+   "name": "libaudit-common",
+   "version": "1:3.0-2",
+   "purl": "pkg:deb/debian/libaudit-common@1%3A3.0-2?arch=all\u0026distro=debian-11.5\u0026upstream=audit",
+   "license": "GPL-1.0-only AND GPL-2.0-only AND LGPL-2.1-only",
+   "license_source": "declared",
+   "children": [
+    57
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 57,
+   "spdx_id": "SPDXRef-Package-deb-libaudit1-1510c4c72b233aa8",
+   "name": "libaudit1",
+   "version": "1:3.0-2",
+   "purl": "pkg:deb/debian/libaudit1@1%3A3.0-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=audit",
+   "license": "GPL-1.0-only AND GPL-2.0-only AND LGPL-2.1-only",
+   "license_source": "declared",
+   "children": [
+    117,
+    152,
+    90,
+    131,
+    100,
+    91,
+    93
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 58,
+   "spdx_id": "SPDXRef-Package-deb-libblkid1-401183ca577ef8ff",
+   "name": "libblkid1",
+   "version": "2.36.1-8+deb11u1",
+   "purl": "pkg:deb/debian/libblkid1@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux",
+   "license": "BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND LicenseRef-LGPL AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-3.0-only AND LGPL-3.0-or-later AND MIT AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [
+    124,
+    152,
+    30,
+    85
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 59,
+   "spdx_id": "SPDXRef-Package-deb-libbz2-1.0-21ac6bf211aad3ef",
+   "name": "libbz2-1.0",
+   "version": "1.0.8-4",
+   "purl": "pkg:deb/debian/libbz2-1.0@1.0.8-4?arch=amd64\u0026distro=debian-11.5\u0026upstream=bzip2",
+   "license": "LicenseRef-BSD-variant AND GPL-2.0-only",
+   "license_source": "declared",
+   "children": [
+    54,
+    29,
+    100,
+    36
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 60,
+   "spdx_id": "SPDXRef-Package-deb-libc-bin-98470713b635edd3",
+   "name": "libc-bin",
+   "version": "2.31-13+deb11u5",
+   "purl": "pkg:deb/debian/libc-bin@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "license": "LicenseRef-40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 61,
+   "spdx_id": "SPDXRef-Package-deb-libc6-0c56bf7c8c3f6131",
+   "name": "libc6",
+   "version": "2.31-13+deb11u5",
+   "purl": "pkg:deb/debian/libc6@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "license": "LicenseRef-40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987",
+   "license_source": "declared",
+   "children": [
+    132,
+    117,
+    35,
+    97,
+    62,
+    11,
+    57,
+    124,
+    106,
+    65,
+    152,
+    115,
+    59,
+    103,
+    81,
+    71,
+    82,
+    95,
+    88,
+    105,
+    83,
+    118,
+    58,
+    31,
+    94,
+    28,
+    90,
+    109,
+    148,
+    131,
+    127,
+    7,
+    114,
+    64,
+    78,
+    22,
+    147,
+    54,
+    30,
+    80,
+    85,
+    29,
+    113,
+    100,
+    68,
+    72,
+    24,
+    69,
+    73,
+    98,
+    10,
+    129,
+    108,
+    91,
+    45,
+    53,
+    156,
+    89,
+    37,
+    60,
+    86,
+    27,
+    111,
+    75,
+    112,
+    84,
+    79,
+    104,
+    36,
+    102,
+    76,
+    107,
+    42,
+    13,
+    70,
+    77,
+    116,
+    87,
+    144,
+    101,
+    55,
+    66,
+    96,
+    74,
+    121,
+    63,
+    93,
+    67
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 62,
+   "spdx_id": "SPDXRef-Package-deb-libcap-ng0-1097f2815bdb069e",
+   "name": "libcap-ng0",
+   "version": "0.7.9-2.2+b1",
+   "purl": "pkg:deb/debian/libcap-ng0@0.7.9-2.2%2Bb1?arch=amd64\u0026distro=debian-11.5\u0026upstream=libcap-ng%400.7.9-2.2",
+   "license": "LicenseRef-8cdc2d0eeeb4ed84963c58be27389b148e830ce5ec42c2598cf194721d0430ec",
+   "license_source": "declared",
+   "children": [
+    57,
+    152
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 63,
+   "spdx_id": "SPDXRef-Package-deb-libcom-err2-f85ea9b245f2d495",
+   "name": "libcom-err2",
+   "version": "1.46.2-2",
+   "purl": "pkg:deb/debian/libcom-err2@1.46.2-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=e2fsprogs",
+   "license": "LicenseRef-9e3a4384b6d8d2358d44103f62bcd948328b3f8a63a1a6baa66abeb43302d581",
+   "license_source": "declared",
+   "children": [
+    81,
+    30,
+    104,
+    76
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 64,
+   "spdx_id": "SPDXRef-Package-deb-libcrypt1-583f70ba50fdf038",
+   "name": "libcrypt1",
+   "version": "1:4.4.18-4",
+   "purl": "pkg:deb/debian/libcrypt1@1%3A4.4.18-4?arch=amd64\u0026distro=debian-11.5\u0026upstream=libxcrypt",
+   "license": "LicenseRef-5b0071d92fec4640942cea6af421f561698dbde02c9c4c62d563fb254c34f644",
+   "license_source": "declared",
+   "children": [
+    132,
+    117,
+    61,
+    152,
+    90,
+    131,
+    91
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 65,
+   "spdx_id": "SPDXRef-Package-deb-libdb5.3-1dc1db38c4328638",
+   "name": "libdb5.3",
+   "version": "5.3.28+dfsg1-0.8",
+   "purl": "pkg:deb/debian/libdb5.3@5.3.28%2Bdfsg1-0.8?arch=amd64\u0026distro=debian-11.5\u0026upstream=db5.3",
+   "license": "LicenseRef-b3bbc6fbb3f2a0e6a487e953eb8c3cc4bdb6f4150f7f51d20b1e9a3c8ef92d3d",
+   "license_source": "declared",
+   "children": [
+    90
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 66,
+   "spdx_id": "SPDXRef-Package-deb-libdebconfclient0-ed404f399c19b009",
+   "name": "libdebconfclient0",
+   "version": "0.260",
+   "purl": "pkg:deb/debian/libdebconfclient0@0.260?arch=amd64\u0026distro=debian-11.5\u0026upstream=cdebconf",
+   "license": "BSD-2-Clause",
+   "license_source": "declared",
+   "children": [
+    10
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 67,
+   "spdx_id": "SPDXRef-Package-deb-libexpat1-fba55efab159bdd2",
+   "name": "libexpat1",
+   "version": "2.2.10-2+deb11u4",
+   "purl": "pkg:deb/debian/libexpat1@2.2.10-2%2Bdeb11u4?arch=amd64\u0026distro=debian-11.5\u0026upstream=expat",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 68,
+   "spdx_id": "SPDXRef-Package-deb-libext2fs2-7b8df9250227bf38",
+   "name": "libext2fs2",
+   "version": "1.46.2-2",
+   "purl": "pkg:deb/debian/libext2fs2@1.46.2-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=e2fsprogs",
+   "license": "LicenseRef-b7b391571e7253d4cf607e33e3b463895768fad264471e7774882974f834faa1",
+   "license_source": "declared",
+   "children": [
+    30
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 69,
+   "spdx_id": "SPDXRef-Package-deb-libffi7-7e381e9d9d8c1afd",
+   "name": "libffi7",
+   "version": "3.3-6",
+   "purl": "pkg:deb/debian/libffi7@3.3-6?arch=amd64\u0026distro=debian-11.5\u0026upstream=libffi",
+   "license": "LicenseRef-7258c8acc378030d8dbe1fcdf394e915769fa31dcbaf3d2991d9a79891f3bcdc",
+   "license_source": "declared",
+   "children": [
+    89
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 70,
+   "spdx_id": "SPDXRef-Package-deb-libgcc-s1-cd58fb42137b8832",
+   "name": "libgcc-s1",
+   "version": "10.2.1-6",
+   "purl": "pkg:deb/debian/libgcc-s1@10.2.1-6?arch=amd64\u0026distro=debian-11.5\u0026upstream=gcc-10",
+   "license": "LicenseRef-719dd73912334e65a64c63fb1f7ccdacf70c27258570de0fb123b33d490eddf5",
+   "license_source": "declared",
+   "children": [
+    61,
+    106,
+    7,
+    54
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 71,
+   "spdx_id": "SPDXRef-Package-deb-libgcrypt20-27fad96c0f70601c",
+   "name": "libgcrypt20",
+   "version": "1.8.7-6",
+   "purl": "pkg:deb/debian/libgcrypt20@1.8.7-6?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-8f11910ef604ead72fbdc0c0caa641e3f955f66c4868175310ed7290e32b0f37",
+   "license_source": "declared",
+   "children": [
+    54,
+    36,
+    107
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 72,
+   "spdx_id": "SPDXRef-Package-deb-libgdbm6-7cacad66d2bcb16a",
+   "name": "libgdbm6",
+   "version": "1.19-2",
+   "purl": "pkg:deb/debian/libgdbm6@1.19-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=gdbm",
+   "license": "LicenseRef-GFDL-NIV-1.3- AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 73,
+   "spdx_id": "SPDXRef-Package-deb-libgmp10-7feb332af265fd97",
+   "name": "libgmp10",
+   "version": "2:6.2.1+dfsg-1+deb11u1",
+   "purl": "pkg:deb/debian/libgmp10@2%3A6.2.1%2Bdfsg-1%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=gmp",
+   "license": "LicenseRef-f73f781beb9f85b3f921f9bf540fc89d6eff9e20689ef9323ce510d077a30878",
+   "license_source": "declared",
+   "children": [
+    22,
+    77,
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 74,
+   "spdx_id": "SPDXRef-Package-deb-libgnutls30-ef19551a070c49ac",
+   "name": "libgnutls30",
+   "version": "3.7.1-5+deb11u2",
+   "purl": "pkg:deb/debian/libgnutls30@3.7.1-5%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=gnutls28",
+   "license": "LicenseRef-1934ff9a4bb0ed9238392c228e8c9cca0858b22d8528c2ac6b9ea45129d55330",
+   "license_source": "declared",
+   "children": [
+    7
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 75,
+   "spdx_id": "SPDXRef-Package-deb-libgpg-error0-a95070db2277aaf8",
+   "name": "libgpg-error0",
+   "version": "1.38-2",
+   "purl": "pkg:deb/debian/libgpg-error0@1.38-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=libgpg-error",
+   "license": "BSD-3-Clause AND GPL-3.0-only AND GPL-3.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LicenseRef-g10-permissive",
+   "license_source": "declared",
+   "children": [
+    71,
+    36
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 76,
+   "spdx_id": "SPDXRef-Package-deb-libgssapi-krb5-2-c22f751ec0c0073b",
+   "name": "libgssapi-krb5-2",
+   "version": "1.18.3-6+deb11u2",
+   "purl": "pkg:deb/debian/libgssapi-krb5-2@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "license": "LicenseRef-4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9",
+   "license_source": "declared",
+   "children": [
+    111
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 77,
+   "spdx_id": "SPDXRef-Package-deb-libhogweed6-d1e0eab7243dd746",
+   "name": "libhogweed6",
+   "version": "3.7.3-1",
+   "purl": "pkg:deb/debian/libhogweed6@3.7.3-1?arch=amd64\u0026distro=debian-11.5\u0026upstream=nettle",
+   "license": "LicenseRef-Expat AND LicenseRef-GAP AND LicenseRef-GPL AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND LicenseRef-LGPL AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-3.0-or-later AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 78,
+   "spdx_id": "SPDXRef-Package-deb-libidn2-0-60f0809bd9e802b4",
+   "name": "libidn2-0",
+   "version": "2.3.0-5",
+   "purl": "pkg:deb/debian/libidn2-0@2.3.0-5?arch=amd64\u0026distro=debian-11.5\u0026upstream=libidn2",
+   "license": "GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND LGPL-3.0-only AND LGPL-3.0-or-later AND LicenseRef-Unicode",
+   "license_source": "declared",
+   "children": [
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 79,
+   "spdx_id": "SPDXRef-Package-deb-libk5crypto3-afe73fa86d515a1a",
+   "name": "libk5crypto3",
+   "version": "1.18.3-6+deb11u2",
+   "purl": "pkg:deb/debian/libk5crypto3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "license": "LicenseRef-4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9",
+   "license_source": "declared",
+   "children": [
+    81,
+    76
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 80,
+   "spdx_id": "SPDXRef-Package-deb-libkeyutils1-6a6c9222d41a6604",
+   "name": "libkeyutils1",
+   "version": "1.6.1-2",
+   "purl": "pkg:deb/debian/libkeyutils1@1.6.1-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=keyutils",
+   "license": "GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.0-only AND LGPL-2.0-or-later",
+   "license_source": "declared",
+   "children": [
+    81
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 81,
+   "spdx_id": "SPDXRef-Package-deb-libkrb5-3-2650ffcf742a1c76",
+   "name": "libkrb5-3",
+   "version": "1.18.3-6+deb11u2",
+   "purl": "pkg:deb/debian/libkrb5-3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "license": "LicenseRef-4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9",
+   "license_source": "declared",
+   "children": [
+    76
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 82,
+   "spdx_id": "SPDXRef-Package-deb-libkrb5support0-2970160511b462da",
+   "name": "libkrb5support0",
+   "version": "1.18.3-6+deb11u2",
+   "purl": "pkg:deb/debian/libkrb5support0@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "license": "LicenseRef-4a2d321ab57260e8de4b67bde8cff76c07d28be69c2d8b22dfc2bfa42f5c41b9",
+   "license_source": "declared",
+   "children": [
+    81,
+    79,
+    76
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 83,
+   "spdx_id": "SPDXRef-Package-deb-liblz4-1-38daed011b86464b",
+   "name": "liblz4-1",
+   "version": "1.9.3-2",
+   "purl": "pkg:deb/debian/liblz4-1@1.9.3-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=lz4",
+   "license": "BSD-2-Clause AND GPL-2.0-only AND GPL-2.0-or-later",
+   "license_source": "declared",
+   "children": [
+    54,
+    107
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 84,
+   "spdx_id": "SPDXRef-Package-deb-liblzma5-aca82b3dcbe617af",
+   "name": "liblzma5",
+   "version": "5.2.5-2.1~deb11u1",
+   "purl": "pkg:deb/debian/liblzma5@5.2.5-2.1~deb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=xz-utils",
+   "license": "LicenseRef-Autoconf AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND LGPL-2.0-only AND LGPL-2.1-only AND LGPL-2.1-or-later AND LicenseRef-PD AND LicenseRef-PD-debian AND LicenseRef-config-h AND LicenseRef-noderivs AND LicenseRef-permissive-fsf AND LicenseRef-permissive-nowarranty AND LicenseRef-probably-PD",
+   "license_source": "declared",
+   "children": [
+    54,
+    29,
+    107
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 85,
+   "spdx_id": "SPDXRef-Package-deb-libmount1-6cda43429b5a8cc2",
+   "name": "libmount1",
+   "version": "2.36.1-8+deb11u1",
+   "purl": "pkg:deb/debian/libmount1@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux",
+   "license": "BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND LicenseRef-LGPL AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-3.0-only AND LGPL-3.0-or-later AND MIT AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [
+    124,
+    152
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 86,
+   "spdx_id": "SPDXRef-Package-deb-libncursesw6-a3b66920b5be09e4",
+   "name": "libncursesw6",
+   "version": "6.2+20201114-2",
+   "purl": "pkg:deb/debian/libncursesw6@6.2%2B20201114-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=ncurses",
+   "license": "BSD-3-Clause AND LicenseRef-MIT-X11 AND X11",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 87,
+   "spdx_id": "SPDXRef-Package-deb-libnettle8-db38cc7b647ccf6b",
+   "name": "libnettle8",
+   "version": "3.7.3-1",
+   "purl": "pkg:deb/debian/libnettle8@3.7.3-1?arch=amd64\u0026distro=debian-11.5\u0026upstream=nettle",
+   "license": "LicenseRef-Expat AND LicenseRef-GAP AND LicenseRef-GPL AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND LicenseRef-LGPL AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-3.0-or-later AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [
+    77,
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 88,
+   "spdx_id": "SPDXRef-Package-deb-libnsl2-2c4166f70097c6d7",
+   "name": "libnsl2",
+   "version": "1.3.0-2",
+   "purl": "pkg:deb/debian/libnsl2@1.3.0-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=libnsl",
+   "license": "BSD-3-Clause AND GPL-2.0-only AND LicenseRef-GPL-2--autoconf-exception AND LicenseRef-GPL-2--libtool-exception AND GPL-3.0-only AND LicenseRef-GPL-3--autoconf-exception AND LGPL-2.1-only AND LGPL-2.1-or-later AND MIT AND LicenseRef-permissive-autoconf-m4 AND LicenseRef-permissive-autoconf-m4-no-warranty AND LicenseRef-permissive-configure AND LicenseRef-permissive-fsf AND LicenseRef-permissive-makefile-in",
+   "license_source": "declared",
+   "children": [
+    90
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 89,
+   "spdx_id": "SPDXRef-Package-deb-libp11-kit0-937b70ac28bbe922",
+   "name": "libp11-kit0",
+   "version": "0.23.22-1",
+   "purl": "pkg:deb/debian/libp11-kit0@0.23.22-1?arch=amd64\u0026distro=debian-11.5\u0026upstream=p11-kit",
+   "license": "BSD-3-Clause AND ISC AND LicenseRef-ISC-IBM AND LicenseRef-permissive-like-automake-output AND LicenseRef-same-as-rest-of-p11kit",
+   "license_source": "declared",
+   "children": [
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 90,
+   "spdx_id": "SPDXRef-Package-deb-libpam-modules-4b57135a5c604f47",
+   "name": "libpam-modules",
+   "version": "1.4.0-9+deb11u1",
+   "purl": "pkg:deb/debian/libpam-modules@1.4.0-9%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=pam",
+   "license": "LicenseRef-7c584b7b1f37b612da7fdf3b076eb2b2c1bae72865f0699d745ae2ac7d40d13e",
+   "license_source": "declared",
+   "children": [
+    117,
+    131,
+    92
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 91,
+   "spdx_id": "SPDXRef-Package-deb-libpam-modules-bin-8cc1a1b79643f74b",
+   "name": "libpam-modules-bin",
+   "version": "1.4.0-9+deb11u1",
+   "purl": "pkg:deb/debian/libpam-modules-bin@1.4.0-9%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=pam",
+   "license": "LicenseRef-7c584b7b1f37b612da7fdf3b076eb2b2c1bae72865f0699d745ae2ac7d40d13e",
+   "license_source": "declared",
+   "children": [
+    90
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 92,
+   "spdx_id": "SPDXRef-Package-deb-libpam-runtime-f24e1c58729d2736",
+   "name": "libpam-runtime",
+   "version": "1.4.0-9+deb11u1",
+   "purl": "pkg:deb/debian/libpam-runtime@1.4.0-9%2Bdeb11u1?arch=all\u0026distro=debian-11.5\u0026upstream=pam",
+   "license": "LicenseRef-7c584b7b1f37b612da7fdf3b076eb2b2c1bae72865f0699d745ae2ac7d40d13e",
+   "license_source": "declared",
+   "children": [
+    117
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 93,
+   "spdx_id": "SPDXRef-Package-deb-libpam0g-fb4a6ef77b2704b5",
+   "name": "libpam0g",
+   "version": "1.4.0-9+deb11u1",
+   "purl": "pkg:deb/debian/libpam0g@1.4.0-9%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=pam",
+   "license": "LicenseRef-7c584b7b1f37b612da7fdf3b076eb2b2c1bae72865f0699d745ae2ac7d40d13e",
+   "license_source": "declared",
+   "children": [
+    117,
+    152,
+    90,
+    131,
+    91
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 94,
+   "spdx_id": "SPDXRef-Package-deb-libpcre2-8-0-472938b5b7b66d6b",
+   "name": "libpcre2-8-0",
+   "version": "10.36-2+deb11u1",
+   "purl": "pkg:deb/debian/libpcre2-8-0@10.36-2%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=pcre2",
+   "license": "LicenseRef-f65dae37239e4d61a1bdeaf2ded76b8569d012a054aa042233b78615e7a83210",
+   "license_source": "declared",
+   "children": [
+    98
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 95,
+   "spdx_id": "SPDXRef-Package-deb-libpcre3-2b8a09e1b92bc183",
+   "name": "libpcre3",
+   "version": "2:8.39-13",
+   "purl": "pkg:deb/debian/libpcre3@2%3A8.39-13?arch=amd64\u0026distro=debian-11.5\u0026upstream=pcre3",
+   "license": "LicenseRef-ac9276490d2fa167442ae1aae33926514ad10c8886baa40046c5e367fccc5938",
+   "license_source": "declared",
+   "children": [
+    37
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 96,
+   "spdx_id": "SPDXRef-Package-deb-libreadline8-ed9f262faa612c7f",
+   "name": "libreadline8",
+   "version": "8.1-1",
+   "purl": "pkg:deb/debian/libreadline8@8.1-1?arch=amd64\u0026distro=debian-11.5\u0026upstream=readline",
+   "license": "LicenseRef-3a3174c995a17c797069650c273120b145bc26157eed25ad6bd1be18a25d1096",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 97,
+   "spdx_id": "SPDXRef-Package-deb-libseccomp2-081a748f9180a8ae",
+   "name": "libseccomp2",
+   "version": "2.5.1-1+deb11u1",
+   "purl": "pkg:deb/debian/libseccomp2@2.5.1-1%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=libseccomp",
+   "license": "LGPL-2.1-only",
+   "license_source": "declared",
+   "children": [
+    7
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 98,
+   "spdx_id": "SPDXRef-Package-deb-libselinux1-80361be598967556",
+   "name": "libselinux1",
+   "version": "3.1-3",
+   "purl": "pkg:deb/debian/libselinux1@3.1-3?arch=amd64\u0026distro=debian-11.5\u0026upstream=libselinux",
+   "license": "LicenseRef-641806738b0c6a3d03168c2649e6b94205198bb66cd557e6bae3a20b71c9bb0b",
+   "license_source": "declared",
+   "children": [
+    152,
+    31,
+    90,
+    148,
+    131,
+    22,
+    85,
+    29,
+    100,
+    91,
+    144
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 99,
+   "spdx_id": "SPDXRef-Package-deb-libsemanage-common-3e429e3203fda550",
+   "name": "libsemanage-common",
+   "version": "3.1-1",
+   "purl": "pkg:deb/debian/libsemanage-common@3.1-1?arch=all\u0026distro=debian-11.5\u0026upstream=libsemanage",
+   "license": "LicenseRef-e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51",
+   "license_source": "declared",
+   "children": [
+    100
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 100,
+   "spdx_id": "SPDXRef-Package-deb-libsemanage1-75475d7c468ce471",
+   "name": "libsemanage1",
+   "version": "3.1-1+b2",
+   "purl": "pkg:deb/debian/libsemanage1@3.1-1%2Bb2?arch=amd64\u0026distro=debian-11.5\u0026upstream=libsemanage%403.1-1",
+   "license": "LicenseRef-e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51",
+   "license_source": "declared",
+   "children": [
+    131
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 101,
+   "spdx_id": "SPDXRef-Package-deb-libsepol1-e578bbab9688563c",
+   "name": "libsepol1",
+   "version": "3.1-1",
+   "purl": "pkg:deb/debian/libsepol1@3.1-1?arch=amd64\u0026distro=debian-11.5\u0026upstream=libsepol",
+   "license": "LicenseRef-34414ad829fcea0064729c14f1f900632bfa7d38061b13a9797eec320c372d9e",
+   "license_source": "declared",
+   "children": [
+    100
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 102,
+   "spdx_id": "SPDXRef-Package-deb-libsmartcols1-b40453ffcc53109f",
+   "name": "libsmartcols1",
+   "version": "2.36.1-8+deb11u1",
+   "purl": "pkg:deb/debian/libsmartcols1@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux",
+   "license": "BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND LicenseRef-LGPL AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-3.0-only AND LGPL-3.0-or-later AND MIT AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [
+    124,
+    152
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 103,
+   "spdx_id": "SPDXRef-Package-deb-libsqlite3-0-255a953ed0498414",
+   "name": "libsqlite3-0",
+   "version": "3.34.1-3",
+   "purl": "pkg:deb/debian/libsqlite3-0@3.34.1-3?arch=amd64\u0026distro=debian-11.5\u0026upstream=sqlite3",
+   "license": "GPL-2.0-only AND GPL-2.0-or-later AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 104,
+   "spdx_id": "SPDXRef-Package-deb-libss2-b0bb56f9514216a3",
+   "name": "libss2",
+   "version": "1.46.2-2",
+   "purl": "pkg:deb/debian/libss2@1.46.2-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=e2fsprogs",
+   "license": "LicenseRef-6f717a1464301a641ac17e7301f1a1b221da802e8edf8cf4bc963721d487b146",
+   "license_source": "declared",
+   "children": [
+    30
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 105,
+   "spdx_id": "SPDXRef-Package-deb-libssl1.1-376993f95330fe29",
+   "name": "libssl1.1",
+   "version": "1.1.1n-0+deb11u3",
+   "purl": "pkg:deb/debian/libssl1.1@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5\u0026upstream=openssl",
+   "license": "OpenSSL",
+   "license_source": "declared",
+   "children": [
+    81,
+    129
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 106,
+   "spdx_id": "SPDXRef-Package-deb-libstdc--6-1cfe945c85d41cc7",
+   "name": "libstdc++6",
+   "version": "10.2.1-6",
+   "purl": "pkg:deb/debian/libstdc%2B%2B6@10.2.1-6?arch=amd64\u0026distro=debian-11.5\u0026upstream=gcc-10",
+   "license": "LicenseRef-719dd73912334e65a64c63fb1f7ccdacf70c27258570de0fb123b33d490eddf5",
+   "license_source": "declared",
+   "children": [
+    7,
+    54
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 107,
+   "spdx_id": "SPDXRef-Package-deb-libsystemd0-c34204f0d580496d",
+   "name": "libsystemd0",
+   "version": "247.3-7+deb11u1",
+   "purl": "pkg:deb/debian/libsystemd0@247.3-7%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=systemd",
+   "license": "CC0-1.0 AND LicenseRef-Expat AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [
+    152,
+    7,
+    54,
+    13
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 108,
+   "spdx_id": "SPDXRef-Package-deb-libtasn1-6-8a3521f6c1a9873e",
+   "name": "libtasn1-6",
+   "version": "4.16.0-2",
+   "purl": "pkg:deb/debian/libtasn1-6@4.16.0-2?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-ab2f3532a1bf45d90643e92c1dfb985982698ecbf63f12595acfd9598d36350d",
+   "license_source": "declared",
+   "children": [
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 109,
+   "spdx_id": "SPDXRef-Package-deb-libtinfo6-4f2fc35da8604af1",
+   "name": "libtinfo6",
+   "version": "6.2+20201114-2",
+   "purl": "pkg:deb/debian/libtinfo6@6.2%2B20201114-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=ncurses",
+   "license": "BSD-3-Clause AND LicenseRef-MIT-X11 AND X11",
+   "license_source": "declared",
+   "children": [
+    11,
+    152,
+    127,
+    86,
+    96
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 110,
+   "spdx_id": "SPDXRef-Package-deb-libtirpc-common-84476359f567f6a0",
+   "name": "libtirpc-common",
+   "version": "1.3.1-1+deb11u1",
+   "purl": "pkg:deb/debian/libtirpc-common@1.3.1-1%2Bdeb11u1?arch=all\u0026distro=debian-11.5\u0026upstream=libtirpc",
+   "license": "BSD-3-Clause AND GPL-2.0-only AND LGPL-2.1-only",
+   "license_source": "declared",
+   "children": [
+    111
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 111,
+   "spdx_id": "SPDXRef-Package-deb-libtirpc3-a79e4a12615b3c28",
+   "name": "libtirpc3",
+   "version": "1.3.1-1+deb11u1",
+   "purl": "pkg:deb/debian/libtirpc3@1.3.1-1%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=libtirpc",
+   "license": "BSD-3-Clause AND GPL-2.0-only AND LGPL-2.1-only",
+   "license_source": "declared",
+   "children": [
+    88,
+    90
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 112,
+   "spdx_id": "SPDXRef-Package-deb-libudev1-a9d3737ab367b326",
+   "name": "libudev1",
+   "version": "247.3-7+deb11u1",
+   "purl": "pkg:deb/debian/libudev1@247.3-7%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=systemd",
+   "license": "CC0-1.0 AND LicenseRef-Expat AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [
+    152,
+    54
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 113,
+   "spdx_id": "SPDXRef-Package-deb-libunistring2-74f1d584b7e5cb5c",
+   "name": "libunistring2",
+   "version": "0.9.10-4",
+   "purl": "pkg:deb/debian/libunistring2@0.9.10-4?arch=amd64\u0026distro=debian-11.5\u0026upstream=libunistring",
+   "license": "LicenseRef-5b188ea82b86a3136a7480600b2e244df542c702effe7aedf04951c9d9559eb3",
+   "license_source": "declared",
+   "children": [
+    78,
+    74
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 114,
+   "spdx_id": "SPDXRef-Package-deb-libuuid1-57c5a6def9fc5d4a",
+   "name": "libuuid1",
+   "version": "2.36.1-8+deb11u1",
+   "purl": "pkg:deb/debian/libuuid1@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux",
+   "license": "BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND LicenseRef-LGPL AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-3.0-only AND LGPL-3.0-or-later AND MIT AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [
+    152,
+    30
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 115,
+   "spdx_id": "SPDXRef-Package-deb-libxxhash0-1f213f2948a4f9bf",
+   "name": "libxxhash0",
+   "version": "0.8.0-2",
+   "purl": "pkg:deb/debian/libxxhash0@0.8.0-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=xxhash",
+   "license": "BSD-2-Clause AND GPL-2.0-only",
+   "license_source": "declared",
+   "children": [
+    54
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 116,
+   "spdx_id": "SPDXRef-Package-deb-libzstd1-d633cd24e9d2cb32",
+   "name": "libzstd1",
+   "version": "1.4.8+dfsg-2.1",
+   "purl": "pkg:deb/debian/libzstd1@1.4.8%2Bdfsg-2.1?arch=amd64\u0026distro=debian-11.5\u0026upstream=libzstd",
+   "license": "BSD-3-Clause AND LicenseRef-Expat AND GPL-2.0-only AND Zlib",
+   "license_source": "declared",
+   "children": [
+    54,
+    107
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 117,
+   "spdx_id": "SPDXRef-Package-deb-login-02379ecf2d046837",
+   "name": "login",
+   "version": "1:4.8.1-1",
+   "purl": "pkg:deb/debian/login@1%3A4.8.1-1?arch=amd64\u0026distro=debian-11.5\u0026upstream=shadow",
+   "license": "LicenseRef-56ca9c00cdef4d69b35d2013465c539eb9e09a80fec538d0f6dc91423dbaa1d3",
+   "license_source": "declared",
+   "children": [
+    152
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 118,
+   "spdx_id": "SPDXRef-Package-deb-logsave-3aaf280b7ff4618a",
+   "name": "logsave",
+   "version": "1.46.2-2",
+   "purl": "pkg:deb/debian/logsave@1.46.2-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=e2fsprogs",
+   "license": "LicenseRef-b7b391571e7253d4cf607e33e3b463895768fad264471e7774882974f834faa1",
+   "license_source": "declared",
+   "children": [
+    30
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 119,
+   "spdx_id": "SPDXRef-Package-deb-lsb-base-094a642c4a8c5c25",
+   "name": "lsb-base",
+   "version": "11.1.0",
+   "purl": "pkg:deb/debian/lsb-base@11.1.0?arch=all\u0026distro=debian-11.5\u0026upstream=lsb",
+   "license": "BSD-3-Clause AND GPL-2.0-only",
+   "license_source": "declared",
+   "children": [
+    147
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 120,
+   "spdx_id": "SPDXRef-Package-python-markupsafe-59e0091bf7745471",
+   "name": "markupsafe",
+   "version": "2.1.1",
+   "purl": "pkg:pypi/markupsafe@2.1.1",
+   "license": "BSD-3-Clause",
+   "license_source": "declared",
+   "children": [
+    50,
+    153
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 121,
+   "spdx_id": "SPDXRef-Package-deb-mawk-f21b52532f63e2cf",
+   "name": "mawk",
+   "version": "1.3.4.20200120-2",
+   "purl": "pkg:deb/debian/mawk@1.3.4.20200120-2?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-74a10b02e3422fe1be9a5ae06568ea587592123505284dea9df65ab72d94d183",
+   "license_source": "declared",
+   "children": [
+    9
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 122,
+   "spdx_id": "SPDXRef-Package-python-mitmproxy-f99975b279dc7b1a",
+   "name": "mitmproxy",
+   "version": "9.0.1",
+   "purl": "pkg:pypi/mitmproxy@9.0.1",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 123,
+   "spdx_id": "SPDXRef-Package-python-mitmproxy-wireguard-b6110fa84d334650",
+   "name": "mitmproxy-wireguard",
+   "version": "0.1.17",
+   "purl": "pkg:pypi/mitmproxy-wireguard@0.1.17",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 124,
+   "spdx_id": "SPDXRef-Package-deb-mount-194a146e10c169d3",
+   "name": "mount",
+   "version": "2.36.1-8+deb11u1",
+   "purl": "pkg:deb/debian/mount@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux",
+   "license": "BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND LicenseRef-LGPL AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-3.0-only AND LGPL-3.0-or-later AND MIT AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 125,
+   "spdx_id": "SPDXRef-Package-python-msgpack-6d9deeb55e318acf",
+   "name": "msgpack",
+   "version": "1.0.4",
+   "purl": "pkg:pypi/msgpack@1.0.4",
+   "license": "LicenseRef-Apache-2.0",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 126,
+   "spdx_id": "SPDXRef-Package-deb-ncurses-base-7ec22636dae338be",
+   "name": "ncurses-base",
+   "version": "6.2+20201114-2",
+   "purl": "pkg:deb/debian/ncurses-base@6.2%2B20201114-2?arch=all\u0026distro=debian-11.5\u0026upstream=ncurses",
+   "license": "BSD-3-Clause AND LicenseRef-MIT-X11 AND X11",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 127,
+   "spdx_id": "SPDXRef-Package-deb-ncurses-bin-54684c6454efdfb9",
+   "name": "ncurses-bin",
+   "version": "6.2+20201114-2",
+   "purl": "pkg:deb/debian/ncurses-bin@6.2%2B20201114-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=ncurses",
+   "license": "BSD-3-Clause AND LicenseRef-MIT-X11 AND X11",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 128,
+   "spdx_id": "SPDXRef-Package-deb-netbase-d334e3bdd6512613",
+   "name": "netbase",
+   "version": "6.3",
+   "purl": "pkg:deb/debian/netbase@6.3?arch=all\u0026distro=debian-11.5",
+   "license": "LicenseRef-c72606efed09f6bf6e17e38541d34a1d21caf4d7c9ca190c19b84a26da4b85d3",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 129,
+   "spdx_id": "SPDXRef-Package-deb-openssl-8170614b75c9eae6",
+   "name": "openssl",
+   "version": "1.1.1n-0+deb11u3",
+   "purl": "pkg:deb/debian/openssl@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5",
+   "license": "OpenSSL",
+   "license_source": "declared",
+   "children": [
+    14
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 130,
+   "spdx_id": "SPDXRef-Package-python-passlib-159a35986079364f",
+   "name": "passlib",
+   "version": "1.7.4",
+   "purl": "pkg:pypi/passlib@1.7.4",
+   "license": "LicenseRef-BSD",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 131,
+   "spdx_id": "SPDXRef-Package-deb-passwd-535651b5c5de935d",
+   "name": "passwd",
+   "version": "1:4.8.1-1",
+   "purl": "pkg:deb/debian/passwd@1%3A4.8.1-1?arch=amd64\u0026distro=debian-11.5\u0026upstream=shadow",
+   "license": "LicenseRef-56ca9c00cdef4d69b35d2013465c539eb9e09a80fec538d0f6dc91423dbaa1d3",
+   "license_source": "declared",
+   "children": [
+    6
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 132,
+   "spdx_id": "SPDXRef-Package-deb-perl-base-0132d68bd1bdb220",
+   "name": "perl-base",
+   "version": "5.32.1-4+deb11u2",
+   "purl": "pkg:deb/debian/perl-base@5.32.1-4%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=perl",
+   "license": "LicenseRef-Artistic AND Artistic-2.0 AND Artistic-dist AND BSD-3-Clause AND LicenseRef-BSD-3-clause-GENERIC AND LicenseRef-BSD-3-clause-with-weird-numbering AND LicenseRef-BSD-4-clause-POWERDOG AND LicenseRef-BZIP AND LicenseRef-DONT-CHANGE-THE-GPL AND LicenseRef-Expat AND GPL-1.0-only AND GPL-1.0-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND LicenseRef-GPL-3--WITH-BISON-EXCEPTION AND LicenseRef-HSIEH-BSD AND LicenseRef-HSIEH-DERIVATIVE AND LGPL-2.1-only AND LicenseRef-REGCOMP AND LicenseRef-REGCOMP- AND LicenseRef-RRA-KEEP-THIS-NOTICE AND LicenseRef-SDBM-PUBLIC-DOMAIN AND LicenseRef-TEXT-TABS AND LicenseRef-Unicode AND Zlib",
+   "license_source": "declared",
+   "children": [
+    48,
+    25
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 133,
+   "spdx_id": "SPDXRef-Package-python-pip-a1766ef6f7479b1c",
+   "name": "pip",
+   "version": "22.3",
+   "purl": "pkg:pypi/pip@22.3",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    145
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 134,
+   "spdx_id": "SPDXRef-Package-python-protobuf-9f0800afcd12d1f3",
+   "name": "protobuf",
+   "version": "4.21.9",
+   "purl": "pkg:pypi/protobuf@4.21.9",
+   "license": "LicenseRef-3-Clause-BSD-License",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 135,
+   "spdx_id": "SPDXRef-Package-python-publicsuffix2-42cb3eb855d72806",
+   "name": "publicsuffix2",
+   "version": "2.20191221",
+   "purl": "pkg:pypi/publicsuffix2@2.20191221",
+   "license": "LicenseRef-MIT-and-MPL-2.0",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 136,
+   "spdx_id": "SPDXRef-Package-python-pyasn1-506f0385cba4635c",
+   "name": "pyasn1",
+   "version": "0.4.8",
+   "purl": "pkg:pypi/pyasn1@0.4.8",
+   "license": "LicenseRef-BSD",
+   "license_source": "declared",
+   "children": [
+    52
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 137,
+   "spdx_id": "SPDXRef-Package-python-pycparser-118bb5066a02bd07",
+   "name": "pycparser",
+   "version": "2.21",
+   "purl": "pkg:pypi/pycparser@2.21",
+   "license": "LicenseRef-BSD",
+   "license_source": "declared",
+   "children": [
+    16
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 138,
+   "spdx_id": "SPDXRef-Package-python-pyopenssl-a038cb1d089e6afc",
+   "name": "pyopenssl",
+   "version": "22.1.0",
+   "purl": "pkg:pypi/pyopenssl@22.1.0",
+   "license": "LicenseRef-Apache-License--Version-2.0",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 139,
+   "spdx_id": "SPDXRef-Package-python-pyparsing-77af4de48d8a6e3c",
+   "name": "pyparsing",
+   "version": "3.0.9",
+   "purl": "pkg:pypi/pyparsing@3.0.9",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 140,
+   "spdx_id": "SPDXRef-Package-python-pyperclip-7ef2afbbeb2744ff",
+   "name": "pyperclip",
+   "version": "1.8.2",
+   "purl": "pkg:pypi/pyperclip@1.8.2",
+   "license": "LicenseRef-BSD",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 141,
+   "spdx_id": "SPDXRef-Package-binary-python-d86f19650aa11144",
+   "name": "python",
+   "version": "3.11.0",
+   "purl": "pkg:generic/python@3.11.0",
+   "license": "NOASSERTION",
+   "license_source": "unsupported-ecosystem",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 142,
+   "spdx_id": "SPDXRef-Package-deb-readline-common-ff78949765096922",
+   "name": "readline-common",
+   "version": "8.1-1",
+   "purl": "pkg:deb/debian/readline-common@8.1-1?arch=all\u0026distro=debian-11.5\u0026upstream=readline",
+   "license": "LicenseRef-3a3174c995a17c797069650c273120b145bc26157eed25ad6bd1be18a25d1096",
+   "license_source": "declared",
+   "children": [
+    96
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 143,
+   "spdx_id": "SPDXRef-Package-python-ruamel-yaml-2017d91ebd7c698b",
+   "name": "ruamel-yaml",
+   "version": "0.17.21",
+   "purl": "pkg:pypi/ruamel-yaml@0.17.21",
+   "license": "LicenseRef-MIT-license",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 144,
+   "spdx_id": "SPDXRef-Package-deb-sed-e4a86bcd43cf2679",
+   "name": "sed",
+   "version": "4.7-1",
+   "purl": "pkg:deb/debian/sed@4.7-1?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-60886b6264e9531565ccf1e31a63cd9b23f0bf4bbd7053b46aa9e6ae7622d31d",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 145,
+   "spdx_id": "SPDXRef-Package-python-setuptools-5de2434fa3664a26",
+   "name": "setuptools",
+   "version": "65.5.0",
+   "purl": "pkg:pypi/setuptools@65.5.0",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 146,
+   "spdx_id": "SPDXRef-Package-python-sortedcontainers-7bdb107cc890686c",
+   "name": "sortedcontainers",
+   "version": "2.4.0",
+   "purl": "pkg:pypi/sortedcontainers@2.4.0",
+   "license": "LicenseRef-Apache-2.0",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 147,
+   "spdx_id": "SPDXRef-Package-deb-sysvinit-utils-63b071d8284668b5",
+   "name": "sysvinit-utils",
+   "version": "2.96-7+deb11u1",
+   "purl": "pkg:deb/debian/sysvinit-utils@2.96-7%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=sysvinit",
+   "license": "GPL-2.0-only AND GPL-2.0-or-later",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 148,
+   "spdx_id": "SPDXRef-Package-deb-tar-52801fdd7327cc2a",
+   "name": "tar",
+   "version": "1.34+dfsg-1",
+   "purl": "pkg:deb/debian/tar@1.34%2Bdfsg-1?arch=amd64\u0026distro=debian-11.5",
+   "license": "LicenseRef-5e07fa97dc98e502dc15d09d4c14647ec77509f949267a30d1341cadf84d629f",
+   "license_source": "declared",
+   "children": [
+    29
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 149,
+   "spdx_id": "SPDXRef-Package-python-tornado-05b4c9122027ddb6",
+   "name": "tornado",
+   "version": "6.2",
+   "purl": "pkg:pypi/tornado@6.2",
+   "license": "Apache-2.0",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 150,
+   "spdx_id": "SPDXRef-Package-deb-tzdata-19eb4952d1642540",
+   "name": "tzdata",
+   "version": "2021a-1+deb11u7",
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u7?arch=all\u0026distro=debian-11.5",
+   "license": "LicenseRef-75b41b8de75b1596a239f6fa8e4caa409de4cf985cee2943d2a94b4e96a5197d",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 151,
+   "spdx_id": "SPDXRef-Package-python-urwid-0d671edd8ea52972",
+   "name": "urwid",
+   "version": "2.1.2",
+   "purl": "pkg:pypi/urwid@2.1.2",
+   "license": "LicenseRef-LGPL",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 152,
+   "spdx_id": "SPDXRef-Package-deb-util-linux-1e52aa5dfec990a1",
+   "name": "util-linux",
+   "version": "2.36.1-8+deb11u1",
+   "purl": "pkg:deb/debian/util-linux@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5",
+   "license": "BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND GPL-3.0-or-later AND LicenseRef-LGPL AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-3.0-only AND LGPL-3.0-or-later AND MIT AND LicenseRef-public-domain",
+   "license_source": "declared",
+   "children": [
+    124
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 153,
+   "spdx_id": "SPDXRef-Package-python-werkzeug-82edcaf8326587dc",
+   "name": "werkzeug",
+   "version": "2.2.2",
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "license": "BSD-3-Clause",
+   "license_source": "declared",
+   "children": [
+    32
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 154,
+   "spdx_id": "SPDXRef-Package-python-wheel-5921d1960a5a2d00",
+   "name": "wheel",
+   "version": "0.37.1",
+   "purl": "pkg:pypi/wheel@0.37.1",
+   "license": "MIT",
+   "license_source": "declared",
+   "children": [
+    145,
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 155,
+   "spdx_id": "SPDXRef-Package-python-wsproto-8c4160dc279ed0f4",
+   "name": "wsproto",
+   "version": "1.2.0",
+   "purl": "pkg:pypi/wsproto@1.2.0",
+   "license": "LicenseRef-MIT-License",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 156,
+   "spdx_id": "SPDXRef-Package-deb-zlib1g-91e3d18a4225be4a",
+   "name": "zlib1g",
+   "version": "1:1.2.11.dfsg-2+deb11u2",
+   "purl": "pkg:deb/debian/zlib1g@1%3A1.2.11.dfsg-2%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=zlib",
+   "license": "Zlib",
+   "license_source": "declared",
+   "children": [
+    152,
+    54,
+    29,
+    36
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 157,
+   "spdx_id": "SPDXRef-Package-python-zstandard-35e97af9c33e0582",
+   "name": "zstandard",
+   "version": "0.19.0",
+   "purl": "pkg:pypi/zstandard@0.19.0",
+   "license": "LicenseRef-BSD",
+   "license_source": "declared",
+   "children": [
+    122
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 158,
+   "spdx_id": "SPDXRef-DocumentRoot-Image--in-mitmproxy.tar",
+   "name": "/in/mitmproxy.tar",
+   "version": "sha256:aa8fb8700cb78c0b7747dd693e087c0ffbc0889ee3838901a03c26be6735d68c",
+   "purl": "pkg:oci/%2Fin%2Fmitmproxy.tar@sha256%3Aaa8fb8700cb78c0b7747dd693e087c0ffbc0889ee3838901a03c26be6735d68c?arch=amd64",
+   "license": "NOASSERTION",
+   "license_source": "first-party",
+   "children": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+   ],
+   "dependency_scope": "root",
+   "dependency_depth": 0
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "vuln_id": "GHSA-6q48-6c7w-9gw2",
+   "cve_id": "CVE-2026-144304",
+   "aliases": [
+    "CVE-2026-144304",
+    "PYSEC-2026-4320"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.1,
+   "purl": "pkg:pypi/certifi@2022.9.24",
+   "fixed_version": "2026.10.18",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-2269",
+   "cve_id": "CVE-2026-27459",
+   "aliases": [
+    "CVE-2026-27459",
+    "GHSA-5pwr-322w-8jr4"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.8,
+   "purl": "pkg:pypi/pyopenssl@22.1.0",
+   "fixed_version": "26.0.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-vqfr-h8mv-ghfj",
+   "cve_id": "CVE-2025-43859",
+   "aliases": [
+    "CVE-2025-43859",
+    "PYSEC-2026-348"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.1,
+   "purl": "pkg:pypi/h11@0.14.0",
+   "fixed_version": "0.16.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-9v8h-qqgm-4m35",
+   "cve_id": "CVE-2026-111497",
+   "aliases": [
+    "BIT-brotli-2026-111497",
+    "BIT-dotnet-2026-111497",
+    "BIT-dotnet-sdk-2026-111497",
+    "BIT-node-2026-111497",
+    "BIT-node-min-2026-111497",
+    "BIT-powershell-2026-111497",
+    "CVE-2026-111497",
+    "GHSA-c9gr-gmg4-2vqv",
+    "GO-2026-6888",
+    "PYSEC-2026-4322",
+    "PYSEC-2026-4323"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.2,
+   "purl": "pkg:pypi/brotli@1.0.9",
+   "fixed_version": "1.2.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-chx6-46f5-w4vp",
+   "cve_id": "CVE-2026-103262",
+   "aliases": [
+    "CVE-2026-103262"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.9",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2025-49",
+   "cve_id": "CVE-2025-47273",
+   "aliases": [
+    "BIT-setuptools-2025-47273",
+    "CVE-2025-47273",
+    "GHSA-5rjg-fvgr-3xxf"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.8,
+   "purl": "pkg:pypi/setuptools@65.5.0",
+   "fixed_version": "250a6d17978f9f6ac3ac887091f2d32886fbbb0b",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-mgf9-4vpg-hj56",
+   "cve_id": "CVE-2026-49855",
+   "aliases": [
+    "CVE-2026-49855",
+    "PYSEC-2026-3389"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-8w49-h785-mj3c",
+   "cve_id": "CVE-2024-52804",
+   "aliases": [
+    "CVE-2024-52804",
+    "PYSEC-2026-1975"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.4.2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-c98p-7wgm-6p64",
+   "cve_id": "CVE-2025-67725",
+   "aliases": [
+    "CVE-2025-67725",
+    "PYSEC-2025-266"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-mm57-4v3p-rchx",
+   "cve_id": "CVE-2026-119197",
+   "aliases": [
+    "CVE-2026-119197"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/pyasn1@0.4.8",
+   "fixed_version": "0.6.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-8qvm-5x2c-j2w7",
+   "cve_id": "CVE-2025-4565",
+   "aliases": [
+    "CVE-2025-4565",
+    "PYSEC-2026-1806"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.2,
+   "purl": "pkg:pypi/protobuf@4.21.9",
+   "fixed_version": "4.25.8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-r6ph-v2qm-q3c2",
+   "cve_id": "CVE-2026-26007",
+   "aliases": [
+    "CVE-2026-26007",
+    "PYSEC-2026-2141"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.2,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "46.0.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-6vqw-3v5j-54x4",
+   "cve_id": "CVE-2024-26130",
+   "aliases": [
+    "CVE-2024-26130",
+    "PYSEC-2024-225"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "42.0.4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2023-254",
+   "cve_id": "CVE-2023-49083",
+   "aliases": [
+    "CVE-2023-49083",
+    "GHSA-jfhm-5ghh-2f97"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "f09c261ca10a31fe41b1262306db7f8f1da0e48a",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-r9hx-vwmv-q579",
+   "cve_id": "CVE-2022-40897",
+   "aliases": [
+    "BIT-setuptools-2022-40897",
+    "CVE-2022-40897",
+    "PYSEC-2022-43012"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.7,
+   "purl": "pkg:pypi/setuptools@65.5.0",
+   "fixed_version": "65.5.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-wg33-5h85-7q5p",
+   "cve_id": "CVE-2025-23217",
+   "aliases": [
+    "CVE-2025-23217",
+    "PYSEC-2026-1630"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.2,
+   "purl": "pkg:pypi/mitmproxy@9.0.1",
+   "fixed_version": "11.1.2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-c2m8-h5v5-343r",
+   "cve_id": "CVE-2026-103263",
+   "aliases": [
+    "CVE-2026-103263"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.2,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.9",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-7gcm-g887-7qv7",
+   "cve_id": "CVE-2026-0994",
+   "aliases": [
+    "CVE-2026-0994",
+    "PYSEC-2026-1805"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.2,
+   "purl": "pkg:pypi/protobuf@4.21.9",
+   "fixed_version": "6.33.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-7cx3-6m66-7c5m",
+   "cve_id": "CVE-2025-47287",
+   "aliases": [
+    "CVE-2025-47287",
+    "PYSEC-2026-1974"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-3553",
+   "cve_id": "CVE-2026-69249",
+   "aliases": [
+    "CVE-2026-69249",
+    "GHSA-jwv3-5hgf-82ww"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.7,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "49.0.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-2qm8-x737-gmw5",
+   "cve_id": "CVE-2026-119196",
+   "aliases": [
+    "CVE-2026-119196"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/pyasn1@0.4.8",
+   "fixed_version": "0.6.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-3ww4-gg4f-jr7f",
+   "cve_id": "CVE-2023-50782",
+   "aliases": [
+    "CVE-2023-50782",
+    "PYSEC-2026-1283"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.7,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "42.0.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-537c-gmf6-5ccf",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "48.0.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-hm4w-wwcw-mr6r",
+   "cve_id": "CVE-2026-59886",
+   "aliases": [
+    "CVE-2026-59886",
+    "PYSEC-2026-3457"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/pyasn1@0.4.8",
+   "fixed_version": "0.6.4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2023-221",
+   "cve_id": "CVE-2023-46136",
+   "aliases": [
+    "CVE-2023-46136",
+    "GHSA-hrfv-mqp8-q5rw"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "fixed_version": "f3c803b3ade485a45f12b6d6617595350c0f03e2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-xg9f-g7g7-2323",
+   "cve_id": "CVE-2023-25577",
+   "aliases": [
+    "CVE-2023-25577",
+    "PYSEC-2023-58"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "fixed_version": "2.2.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-jr27-m4p2-rc6r",
+   "cve_id": "CVE-2026-30922",
+   "aliases": [
+    "CVE-2026-30922",
+    "PYSEC-2026-2263"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/pyasn1@0.4.8",
+   "fixed_version": "0.6.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-9m75-vc3g-4x39",
+   "cve_id": "CVE-2026-119195",
+   "aliases": [
+    "CVE-2026-119195"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/pyasn1@0.4.8",
+   "fixed_version": "0.6.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-fqwm-6jpj-5wxc",
+   "cve_id": "CVE-2026-35536",
+   "aliases": [
+    "CVE-2026-35536",
+    "GHSA-78cv-mqj4-43f7",
+    "PYSEC-2026-2287"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.2,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-x4qr-2fvf-3mr5",
+   "cve_id": "CVE-2023-0286",
+   "aliases": [
+    "CVE-2023-0286",
+    "PYSEC-2026-800",
+    "RUSTSEC-2023-0006"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.4,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "39.0.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-j586-36cw-2gc2",
+   "cve_id": "CVE-2026-114613",
+   "aliases": [
+    "CVE-2026-114613"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/msgpack@1.0.4",
+   "fixed_version": "1.2.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-m2qf-hxjv-5gpq",
+   "cve_id": "CVE-2023-30861",
+   "aliases": [
+    "CVE-2023-30861",
+    "PYSEC-2023-62"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.7,
+   "purl": "pkg:pypi/flask@2.2.2",
+   "fixed_version": "2.3.2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-8ppf-4f7h-5ppj",
+   "cve_id": "CVE-2026-59885",
+   "aliases": [
+    "CVE-2026-59885",
+    "PYSEC-2026-3456"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/pyasn1@0.4.8",
+   "fixed_version": "0.6.4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-3x9g-8vmp-wqvf",
+   "cve_id": "CVE-2026-49853",
+   "aliases": [
+    "CVE-2026-49853",
+    "PYSEC-2026-3387"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.7,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-jhmp-mqwm-3gq8",
+   "cve_id": "CVE-2025-67726",
+   "aliases": [
+    "CVE-2025-67726",
+    "PYSEC-2025-267"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-cx63-2mw6-8hw5",
+   "cve_id": "CVE-2024-6345",
+   "aliases": [
+    "BIT-setuptools-2024-6345",
+    "CVE-2024-6345",
+    "PYSEC-2026-1918"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/setuptools@65.5.0",
+   "fixed_version": "70.0.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-m4p7-r5rc-7g4j",
+   "cve_id": "CVE-2026-59884",
+   "aliases": [
+    "CVE-2026-59884",
+    "PYSEC-2026-3455"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/pyasn1@0.4.8",
+   "fixed_version": "0.6.4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-xqr8-7jwr-rhp7",
+   "cve_id": "CVE-2023-37920",
+   "aliases": [
+    "CVE-2023-37920",
+    "PYSEC-2023-135"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/certifi@2022.9.24",
+   "fixed_version": "2023.7.22",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2024-230",
+   "cve_id": "CVE-2024-39689",
+   "aliases": [
+    "CVE-2024-39689",
+    "GHSA-248v-346w-9cwc"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/certifi@2022.9.24",
+   "fixed_version": "bd8153872e9c6fc98f4023df9c2deaffea2fa463",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-mpf4-983q-p7j4",
+   "cve_id": "CVE-2026-82397",
+   "aliases": [
+    "CVE-2026-82397",
+    "PYSEC-2026-3928"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-qwmp-2cf2-g9g6",
+   "cve_id": "CVE-2022-40898",
+   "aliases": [
+    "CVE-2022-40898",
+    "PYSEC-2022-43017"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/wheel@0.37.1",
+   "fixed_version": "0.38.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-fm9c-5rcf-2q5p",
+   "cve_id": "CVE-2026-119194",
+   "aliases": [
+    "CVE-2026-119194"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/pyasn1@0.4.8",
+   "fixed_version": "0.6.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-qjxf-f2mg-c6mc",
+   "cve_id": "CVE-2026-31958",
+   "aliases": [
+    "CVE-2026-31958",
+    "PYSEC-2026-140"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 8.7,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-2qfp-q593-8484",
+   "cve_id": "CVE-2025-6176",
+   "aliases": [
+    "CVE-2025-6176",
+    "PYSEC-2026-1906",
+    "PYSEC-2026-2401"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/brotli@1.0.9",
+   "fixed_version": "1.2.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-2g68-c3qc-8985",
+   "cve_id": "CVE-2024-34069",
+   "aliases": [
+    "CVE-2024-34069",
+    "PYSEC-2026-2043"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "fixed_version": "3.0.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-6v7p-g79w-8964",
+   "cve_id": "CVE-2026-57585",
+   "aliases": [
+    "CVE-2026-57585",
+    "PYSEC-2026-3625"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:pypi/msgpack@1.0.4",
+   "fixed_version": "1.2.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4621-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc-bin@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u14",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4063-1",
+   "cve_id": "CVE-2024-12243",
+   "aliases": [
+    "CVE-2024-12243",
+    "DEBIAN-CVE-2024-12243"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgnutls30@3.7.1-5%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=gnutls28",
+   "fixed_version": "3.7.1-5+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3910-1",
+   "cve_id": "CVE-2022-1304",
+   "aliases": [
+    "CVE-2022-1304",
+    "DEBIAN-CVE-2022-1304"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/e2fsprogs@1.46.2-2?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.46.2-2+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4176-1",
+   "cve_id": "CVE-2024-13176",
+   "aliases": [
+    "CVE-2024-13176",
+    "DEBIAN-CVE-2024-13176"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libssl1.1@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1w-0+deb11u3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4569-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u7?arch=all\u0026distro=debian-11.5",
+   "fixed_version": "2026b-0+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4624-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libssl1.1@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1w-0+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4538-1",
+   "cve_id": "CVE-2025-40909",
+   "aliases": [
+    "CVE-2025-40909",
+    "DEBIAN-CVE-2025-40909"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/perl-base@5.32.1-4%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=perl",
+   "fixed_version": "5.32.1-4+deb11u5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-6vgw-5pg2-w6jp",
+   "cve_id": "CVE-2026-1703",
+   "aliases": [
+    "CVE-2026-1703",
+    "PYSEC-2026-1796"
+   ],
+   "severity": "LOW",
+   "cvss_score": 2,
+   "purl": "pkg:pypi/pip@22.3",
+   "fixed_version": "26.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-5cjw-f85j-cv6r",
+   "cve_id": "CVE-2026-126347",
+   "aliases": [
+    "CVE-2026-126347"
+   ],
+   "severity": "LOW",
+   "cvss_score": 3.1,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.6.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-pw9p-v7r6-gx4p",
+   "cve_id": "CVE-2026-116578",
+   "aliases": [
+    "CVE-2026-116578"
+   ],
+   "severity": "LOW",
+   "cvss_score": 2.1,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4490-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/openssl@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.1.1w-0+deb11u5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5343-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/openssl@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.1.1n-0+deb11u4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5514-1",
+   "cve_id": "CVE-2023-4911",
+   "aliases": [
+    "CVE-2023-4911",
+    "DEBIAN-CVE-2023-4911"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc6@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5650-1",
+   "cve_id": "CVE-2024-28085",
+   "aliases": [
+    "CVE-2024-28085",
+    "DEBIAN-CVE-2024-28085"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libuuid1@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux",
+   "fixed_version": "2.36.1-8+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5417-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libssl1.1@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1n-0+deb11u5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5650-1",
+   "cve_id": "CVE-2024-28085",
+   "aliases": [
+    "CVE-2024-28085",
+    "DEBIAN-CVE-2024-28085"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/util-linux@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "2.36.1-8+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-xmj3-9gf7-h52w",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 1,
+   "purl": "pkg:pypi/setuptools@65.5.0",
+   "fixed_version": "84.1.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5726-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgssapi-krb5-2@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5650-1",
+   "cve_id": "CVE-2024-28085",
+   "aliases": [
+    "CVE-2024-28085",
+    "DEBIAN-CVE-2024-28085"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libmount1@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux",
+   "fixed_version": "2.36.1-8+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4306-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libpam-modules-bin@1.4.0-9%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=pam",
+   "fixed_version": "1.4.0-9+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5286-1",
+   "cve_id": "CVE-2022-42898",
+   "aliases": [
+    "CVE-2022-42898",
+    "DEBIAN-CVE-2022-42898"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libkrb5-3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4621-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc6@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u14",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4195-1",
+   "cve_id": "CVE-2025-3576",
+   "aliases": [
+    "CVE-2025-3576",
+    "DEBIAN-CVE-2025-3576"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libkrb5support0@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4259-1",
+   "cve_id": "CVE-2025-4598",
+   "aliases": [
+    "CVE-2025-4598",
+    "DEBIAN-CVE-2025-4598"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libudev1@247.3-7%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=systemd",
+   "fixed_version": "247.3-7+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5266-1",
+   "cve_id": "CVE-2022-43680",
+   "aliases": [
+    "CVE-2022-43680",
+    "DEBIAN-CVE-2022-43680"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libexpat1@2.2.10-2%2Bdeb11u4?arch=amd64\u0026distro=debian-11.5\u0026upstream=expat",
+   "fixed_version": "2.2.10-2+deb11u5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5650-1",
+   "cve_id": "CVE-2024-28085",
+   "aliases": [
+    "CVE-2024-28085",
+    "DEBIAN-CVE-2024-28085"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/bsdutils@1%3A2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux%402.36.1-8%2Bdeb11u1",
+   "fixed_version": "2.36.1-8+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4181-1",
+   "cve_id": "CVE-2025-4802",
+   "aliases": [
+    "CVE-2025-4802",
+    "DEBIAN-CVE-2025-4802"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc6@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u13",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-h4gh-qq45-vh27",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "43.0.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5286-1",
+   "cve_id": "CVE-2022-42898",
+   "aliases": [
+    "CVE-2022-42898",
+    "DEBIAN-CVE-2022-42898"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgssapi-krb5-2@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3910-1",
+   "cve_id": "CVE-2022-1304",
+   "aliases": [
+    "CVE-2022-1304",
+    "DEBIAN-CVE-2022-1304"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libcom-err2@1.46.2-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=e2fsprogs",
+   "fixed_version": "1.46.2-2+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3972-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u7?arch=all\u0026distro=debian-11.5",
+   "fixed_version": "2024b-0+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4321-1",
+   "cve_id": "CVE-2025-9230",
+   "aliases": [
+    "CVE-2025-9230",
+    "DEBIAN-CVE-2025-9230"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/openssl@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.1.1w-0+deb11u4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5650-1",
+   "cve_id": "CVE-2024-28085",
+   "aliases": [
+    "CVE-2024-28085",
+    "DEBIAN-CVE-2024-28085"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libsmartcols1@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux",
+   "fixed_version": "2.36.1-8+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4306-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libpam-modules@1.4.0-9%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=pam",
+   "fixed_version": "1.4.0-9+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4143-1",
+   "cve_id": "CVE-2025-0395",
+   "aliases": [
+    "CVE-2025-0395",
+    "DEBIAN-CVE-2025-0395"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc6@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u12",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3893-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libexpat1@2.2.10-2%2Bdeb11u4?arch=amd64\u0026distro=debian-11.5\u0026upstream=expat",
+   "fixed_version": "2.2.10-2+deb11u6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3875-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgnutls30@3.7.1-5%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=gnutls28",
+   "fixed_version": "3.7.1-5+deb11u6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3859-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libsystemd0@247.3-7%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=systemd",
+   "fixed_version": "247.3-7+deb11u6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-v8gr-m533-ghj9",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "41.0.4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3910-1",
+   "cve_id": "CVE-2022-1304",
+   "aliases": [
+    "CVE-2022-1304",
+    "DEBIAN-CVE-2022-1304"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libext2fs2@1.46.2-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=e2fsprogs",
+   "fixed_version": "1.46.2-2+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3942-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libssl1.1@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1n-0+deb11u6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4065-1",
+   "cve_id": "CVE-2025-24528",
+   "aliases": [
+    "CVE-2025-24528",
+    "DEBIAN-CVE-2025-24528"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgssapi-krb5-2@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4065-1",
+   "cve_id": "CVE-2025-24528",
+   "aliases": [
+    "CVE-2025-24528",
+    "DEBIAN-CVE-2025-24528"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libkrb5support0@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4195-1",
+   "cve_id": "CVE-2025-3576",
+   "aliases": [
+    "CVE-2025-3576",
+    "DEBIAN-CVE-2025-3576"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libkrb5-3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4321-1",
+   "cve_id": "CVE-2025-9230",
+   "aliases": [
+    "CVE-2025-9230",
+    "DEBIAN-CVE-2025-9230"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libssl1.1@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1w-0+deb11u4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5726-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libk5crypto3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5726-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libkrb5support0@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3910-1",
+   "cve_id": "CVE-2022-1304",
+   "aliases": [
+    "CVE-2022-1304",
+    "DEBIAN-CVE-2022-1304"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/logsave@1.46.2-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=e2fsprogs",
+   "fixed_version": "1.46.2-2+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-5cpq-8wj7-hf2v",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "41.0.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-cx3h-4qpv-8hc9",
+   "cve_id": "CVE-2026-49854",
+   "aliases": [
+    "CVE-2026-49854",
+    "PYSEC-2026-3388"
+   ],
+   "severity": "LOW",
+   "cvss_score": 3.7,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3942-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/openssl@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.1.1n-0+deb11u6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4085-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u7?arch=all\u0026distro=debian-11.5",
+   "fixed_version": "2025a-0+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3930-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libsepol1@3.1-1?arch=amd64\u0026distro=debian-11.5\u0026upstream=libsepol",
+   "fixed_version": "3.1-1+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5673-1",
+   "cve_id": "CVE-2024-2961",
+   "aliases": [
+    "CVE-2024-2961",
+    "DEBIAN-CVE-2024-2961"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc6@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u9",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5343-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libssl1.1@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1n-0+deb11u4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-qppv-j76h-2rpx",
+   "cve_id": "CVE-2023-54397",
+   "aliases": [
+    "CVE-2023-54397"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.3.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4306-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libpam0g@1.4.0-9%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=pam",
+   "fixed_version": "1.4.0-9+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3942-2",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/openssl@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.1.1w-0+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4130-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/passwd@1%3A4.8.1-1?arch=amd64\u0026distro=debian-11.5\u0026upstream=shadow",
+   "fixed_version": "1:4.8.1-1+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4181-1",
+   "cve_id": "CVE-2025-4802",
+   "aliases": [
+    "CVE-2025-4802",
+    "DEBIAN-CVE-2025-4802"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc-bin@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u13",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4267-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgnutls30@3.7.1-5%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=gnutls28",
+   "fixed_version": "3.7.1-5+deb11u8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4306-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libpam-runtime@1.4.0-9%2Bdeb11u1?arch=all\u0026distro=debian-11.5\u0026upstream=pam",
+   "fixed_version": "1.4.0-9+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4403-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u7?arch=all\u0026distro=debian-11.5",
+   "fixed_version": "2025b-0+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4603-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libk5crypto3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4603-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libkrb5support0@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4726-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/ca-certificates@20210119?arch=all\u0026distro=debian-11.5",
+   "fixed_version": "20250419~deb12u1~deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5673-1",
+   "cve_id": "CVE-2024-2961",
+   "aliases": [
+    "CVE-2024-2961",
+    "DEBIAN-CVE-2024-2961"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc-bin@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u9",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5726-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libkrb5-3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5678-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc-bin@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u10",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4673-1",
+   "cve_id": "CVE-2025-6297",
+   "aliases": [
+    "CVE-2025-6297",
+    "DEBIAN-CVE-2025-6297"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/dpkg@1.20.12?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.20.14",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4603-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libkrb5-3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4492-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgnutls30@3.7.1-5%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=gnutls28",
+   "fixed_version": "3.7.1-5+deb11u9",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5650-1",
+   "cve_id": "CVE-2024-28085",
+   "aliases": [
+    "CVE-2024-28085",
+    "DEBIAN-CVE-2024-28085"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/mount@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux",
+   "fixed_version": "2.36.1-8+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5514-1",
+   "cve_id": "CVE-2023-4911",
+   "aliases": [
+    "CVE-2023-4911",
+    "DEBIAN-CVE-2023-4911"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc-bin@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4595-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgnutls30@3.7.1-5%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=gnutls28",
+   "fixed_version": "3.7.1-5+deb11u10",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4485-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/ca-certificates@20210119?arch=all\u0026distro=debian-11.5",
+   "fixed_version": "20230311+deb12u1~deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4437-1",
+   "cve_id": "CVE-2025-68973",
+   "aliases": [
+    "CVE-2025-68973",
+    "DEBIAN-CVE-2025-68973"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/gpgv@2.2.27-2%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=gnupg2",
+   "fixed_version": "2.2.27-2+deb11u3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4065-1",
+   "cve_id": "CVE-2025-24528",
+   "aliases": [
+    "CVE-2025-24528",
+    "DEBIAN-CVE-2025-24528"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libk5crypto3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-jm77-qphf-c4w8",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "41.0.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5650-1",
+   "cve_id": "CVE-2024-28085",
+   "aliases": [
+    "CVE-2024-28085",
+    "DEBIAN-CVE-2024-28085"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libblkid1@2.36.1-8%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=util-linux",
+   "fixed_version": "2.36.1-8+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5286-1",
+   "cve_id": "CVE-2022-42898",
+   "aliases": [
+    "CVE-2022-42898",
+    "DEBIAN-CVE-2022-42898"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libkrb5support0@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-px8h-6qxv-m22q",
+   "cve_id": "CVE-2023-23934",
+   "aliases": [
+    "CVE-2023-23934",
+    "PYSEC-2023-57"
+   ],
+   "severity": "LOW",
+   "cvss_score": 2.6,
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "fixed_version": "2.2.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4603-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgssapi-krb5-2@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4533-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libsystemd0@247.3-7%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=systemd",
+   "fixed_version": "247.3-7+deb11u8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3859-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libudev1@247.3-7%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=systemd",
+   "fixed_version": "247.3-7+deb11u6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3942-2",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libssl1.1@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1w-0+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4061-1",
+   "cve_id": "CVE-2024-12133",
+   "aliases": [
+    "CVE-2024-12133",
+    "DEBIAN-CVE-2024-12133"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libtasn1-6@4.16.0-2?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "4.16.0-2+deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4143-1",
+   "cve_id": "CVE-2025-0395",
+   "aliases": [
+    "CVE-2025-0395",
+    "DEBIAN-CVE-2025-0395"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc-bin@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u12",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4195-1",
+   "cve_id": "CVE-2025-3576",
+   "aliases": [
+    "CVE-2025-3576",
+    "DEBIAN-CVE-2025-3576"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libk5crypto3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4624-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/openssl@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.1.1w-0+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4690-1",
+   "cve_id": "CVE-2026-34743",
+   "aliases": [
+    "CVE-2026-34743",
+    "DEBIAN-CVE-2026-34743"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/liblzma5@5.2.5-2.1~deb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=xz-utils",
+   "fixed_version": "5.2.5-2.1~deb11u2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5286-1",
+   "cve_id": "CVE-2022-42898",
+   "aliases": [
+    "CVE-2022-42898",
+    "DEBIAN-CVE-2022-42898"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libk5crypto3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4630-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/openssl@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.1.1w-0+deb11u8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4195-1",
+   "cve_id": "CVE-2025-3576",
+   "aliases": [
+    "CVE-2025-3576",
+    "DEBIAN-CVE-2025-3576"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgssapi-krb5-2@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4259-1",
+   "cve_id": "CVE-2025-4598",
+   "aliases": [
+    "CVE-2025-4598",
+    "DEBIAN-CVE-2025-4598"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libsystemd0@247.3-7%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=systemd",
+   "fixed_version": "247.3-7+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4130-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/login@1%3A4.8.1-1?arch=amd64\u0026distro=debian-11.5\u0026upstream=shadow",
+   "fixed_version": "1:4.8.1-1+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3907-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libsqlite3-0@3.34.1-3?arch=amd64\u0026distro=debian-11.5\u0026upstream=sqlite3",
+   "fixed_version": "3.34.1-3+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3926-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/perl-base@5.32.1-4%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=perl",
+   "fixed_version": "5.32.1-4+deb11u4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4490-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libssl1.1@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1w-0+deb11u5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4533-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libudev1@247.3-7%2Bdeb11u1?arch=amd64\u0026distro=debian-11.5\u0026upstream=systemd",
+   "fixed_version": "247.3-7+deb11u8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4176-1",
+   "cve_id": "CVE-2024-13176",
+   "aliases": [
+    "CVE-2024-13176",
+    "DEBIAN-CVE-2024-13176"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/openssl@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.1.1w-0+deb11u3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4145-1",
+   "cve_id": "CVE-2024-50602",
+   "aliases": [
+    "CVE-2024-50602",
+    "DEBIAN-CVE-2024-50602"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libexpat1@2.2.10-2%2Bdeb11u4?arch=amd64\u0026distro=debian-11.5\u0026upstream=expat",
+   "fixed_version": "2.2.10-2+deb11u7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5417-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/openssl@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5",
+   "fixed_version": "1.1.1n-0+deb11u5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4630-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libssl1.1@1.1.1n-0%2Bdeb11u3?arch=amd64\u0026distro=debian-11.5\u0026upstream=openssl",
+   "fixed_version": "1.1.1w-0+deb11u8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5349-1",
+   "cve_id": "CVE-2023-0361",
+   "aliases": [
+    "CVE-2023-0361",
+    "DEBIAN-CVE-2023-0361"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libgnutls30@3.7.1-5%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=gnutls28",
+   "fixed_version": "3.7.1-5+deb11u3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DSA-5678-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libc6@2.31-13%2Bdeb11u5?arch=amd64\u0026distro=debian-11.5\u0026upstream=glibc",
+   "fixed_version": "2.31-13+deb11u10",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3910-1",
+   "cve_id": "CVE-2022-1304",
+   "aliases": [
+    "CVE-2022-1304",
+    "DEBIAN-CVE-2022-1304"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libss2@1.46.2-2?arch=amd64\u0026distro=debian-11.5\u0026upstream=e2fsprogs",
+   "fixed_version": "1.46.2-2+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4105-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u7?arch=all\u0026distro=debian-11.5",
+   "fixed_version": "2025b-0+deb11u1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4065-1",
+   "cve_id": "CVE-2025-24528",
+   "aliases": [
+    "CVE-2025-24528",
+    "DEBIAN-CVE-2025-24528"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/libkrb5-3@1.18.3-6%2Bdeb11u2?arch=amd64\u0026distro=debian-11.5\u0026upstream=krb5",
+   "fixed_version": "1.18.3-6+deb11u6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-cp25-j9x5-p5xm",
+   "cve_id": "CVE-2026-103022",
+   "aliases": [
+    "CVE-2026-103022"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/urwid@2.1.2",
+   "fixed_version": "4.0.7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2025-265",
+   "cve_id": "CVE-2025-67724",
+   "aliases": [
+    "CVE-2025-67724",
+    "GHSA-pr2v-jx2c-wg9f"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.1,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-2268",
+   "cve_id": "CVE-2026-27448",
+   "aliases": [
+    "CVE-2026-27448",
+    "GHSA-vp96-hxj8-p424"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/pyopenssl@22.1.0",
+   "fixed_version": "26.0.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-h35f-9h28-mq5c",
+   "cve_id": "CVE-2026-59890",
+   "aliases": [
+    "BIT-setuptools-2026-59890",
+    "CVE-2026-59890",
+    "PYSEC-2026-3447"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.1,
+   "purl": "pkg:pypi/setuptools@65.5.0",
+   "fixed_version": "83.0.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-847f-9342-265h",
+   "cve_id": "CVE-2025-57804",
+   "aliases": [
+    "CVE-2025-57804",
+    "PYSEC-2026-1435"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.9,
+   "purl": "pkg:pypi/h2@4.1.0",
+   "fixed_version": "4.3.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-w235-7p84-xx57",
+   "cve_id": "CVE-2024-58384",
+   "aliases": [
+    "CVE-2024-58384"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.5,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.4.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-hj3f-6gcp-jg8j",
+   "cve_id": "CVE-2023-28370",
+   "aliases": [
+    "CVE-2023-28370",
+    "PYSEC-2023-75"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.3.2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-43fp-rhv2-5gv8",
+   "cve_id": "CVE-2022-23491",
+   "aliases": [
+    "CVE-2022-23491",
+    "PYSEC-2022-42986"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.9,
+   "purl": "pkg:pypi/certifi@2022.9.24",
+   "fixed_version": "2022.12.07",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-9v9h-cgj8-h64p",
+   "cve_id": "CVE-2024-0727",
+   "aliases": [
+    "CVE-2024-0727",
+    "PYSEC-2026-1285"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.5,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "42.0.2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-3554",
+   "cve_id": "CVE-2026-69248",
+   "aliases": [
+    "CVE-2026-69248",
+    "GHSA-m2h6-j472-rp4c"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.9,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "49.0.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-mq26-g339-26xf",
+   "cve_id": "CVE-2023-5752",
+   "aliases": [
+    "CVE-2023-5752",
+    "PYSEC-2023-228"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.8,
+   "purl": "pkg:pypi/pip@22.3",
+   "fixed_version": "23.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-87hc-h4r5-73f7",
+   "cve_id": "CVE-2026-21860",
+   "aliases": [
+    "CVE-2026-21860",
+    "PYSEC-2026-2044"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.3,
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "fixed_version": "3.1.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-6hr6-w5qg-qmwg",
+   "cve_id": "CVE-2026-71554",
+   "aliases": [
+    "CVE-2026-71554",
+    "PYSEC-2026-3628"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/h2@4.1.0",
+   "fixed_version": "4.4.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-58qw-9mgm-455v",
+   "cve_id": "CVE-2026-3219",
+   "aliases": [
+    "CVE-2026-3219",
+    "PYSEC-2026-2875"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 4.6,
+   "purl": "pkg:pypi/pip@22.3",
+   "fixed_version": "26.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-f9vj-2wh5-fj8j",
+   "cve_id": "CVE-2024-49766",
+   "aliases": [
+    "CVE-2024-49766",
+    "PYSEC-2026-2045"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.3,
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "fixed_version": "3.0.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-527g-3w9m-29hv",
+   "cve_id": "CVE-2026-40606",
+   "aliases": [
+    "CVE-2026-40606",
+    "PYSEC-2026-92"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 4.8,
+   "purl": "pkg:pypi/mitmproxy@9.0.1",
+   "fixed_version": "12.2.2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-35",
+   "cve_id": "CVE-2026-34073",
+   "aliases": [
+    "CVE-2026-34073",
+    "GHSA-m959-cc7f-wv43"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "46.0.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-pcg2-g6cj-q92c",
+   "cve_id": "CVE-2026-116577",
+   "aliases": [
+    "CVE-2026-116577"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-2151",
+   "cve_id": "CVE-2026-27205",
+   "aliases": [
+    "CVE-2026-27205",
+    "GHSA-68rp-wp8r-4726"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 4.3,
+   "purl": "pkg:pypi/flask@2.2.2",
+   "fixed_version": "3.1.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-753j-mpmx-qq6g",
+   "cve_id": "CVE-2024-14029",
+   "aliases": [
+    "CVE-2024-14029"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.4.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-g6x2-hccm-hh4m",
+   "cve_id": "CVE-2026-102598",
+   "aliases": [
+    "CVE-2026-102598",
+    "PYSEC-2026-4312"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.3,
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "fixed_version": "3.1.9",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-3hv7-mjh2-fv65",
+   "cve_id": "CVE-2026-103261",
+   "aliases": [
+    "CVE-2026-103261"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.9",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-pw6j-qg29-8w7f",
+   "cve_id": "CVE-2026-91992",
+   "aliases": [
+    "CVE-2026-91992"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.9,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.7",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-q2x7-8rv6-6q7h",
+   "cve_id": "CVE-2024-56326",
+   "aliases": [
+    "CVE-2024-56326",
+    "PYSEC-2026-1475"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.4,
+   "purl": "pkg:pypi/jinja2@3.1.2",
+   "fixed_version": "3.1.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-gmj6-6f8f-6699",
+   "cve_id": "CVE-2024-56201",
+   "aliases": [
+    "CVE-2024-56201",
+    "PYSEC-2026-1472"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.4,
+   "purl": "pkg:pypi/jinja2@3.1.2",
+   "fixed_version": "3.1.5",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-cpwx-vrp4-4pq7",
+   "cve_id": "CVE-2025-27516",
+   "aliases": [
+    "CVE-2025-27516",
+    "PYSEC-2026-1471"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.4,
+   "purl": "pkg:pypi/jinja2@3.1.2",
+   "fixed_version": "3.1.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-8423-8fgw-73vq",
+   "cve_id": "CVE-2026-91990",
+   "aliases": [
+    "CVE-2026-91990"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.9,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.5.8",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-63cx-g855-hvv4",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "MEDIUM",
+   "cvss_score": 6.9,
+   "purl": "pkg:pypi/mitmproxy@9.0.1",
+   "fixed_version": "12.1.2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-q34m-jh98-gwm2",
+   "cve_id": "CVE-2024-49767",
+   "aliases": [
+    "CVE-2024-49767",
+    "PYSEC-2026-1860",
+    "PYSEC-2026-3417"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.9,
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "fixed_version": "3.0.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-3721",
+   "cve_id": "CVE-2026-13346",
+   "aliases": [
+    "CVE-2026-13346",
+    "GHSA-qwm4-qh6w-59xr"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.5,
+   "purl": "pkg:pypi/pip@22.3",
+   "fixed_version": "26.2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "PYSEC-2026-196",
+   "cve_id": "CVE-2026-8643",
+   "aliases": [
+    "CVE-2026-8643",
+    "GHSA-wf93-45jw-7689"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.5,
+   "purl": "pkg:pypi/pip@22.3",
+   "fixed_version": "26.1.2",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-r4j5-9xpp-3985",
+   "cve_id": "CVE-2026-115927",
+   "aliases": [
+    "CVE-2026-115927"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/tornado@6.2",
+   "fixed_version": "6.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-hgf8-39gv-g3f2",
+   "cve_id": "CVE-2025-66221",
+   "aliases": [
+    "CVE-2025-66221",
+    "PYSEC-2026-2046"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.3,
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "fixed_version": "3.1.4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-h5c8-rqwp-cp95",
+   "cve_id": "CVE-2024-22195",
+   "aliases": [
+    "CVE-2024-22195",
+    "PYSEC-2026-1473"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.4,
+   "purl": "pkg:pypi/jinja2@3.1.2",
+   "fixed_version": "3.1.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-h75v-3vvj-5mfj",
+   "cve_id": "CVE-2024-34064",
+   "aliases": [
+    "CVE-2024-34064",
+    "PYSEC-2026-1474"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.4,
+   "purl": "pkg:pypi/jinja2@3.1.2",
+   "fixed_version": "3.1.4",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-8v8h-hg4w-mvq2",
+   "cve_id": "CVE-2026-59980",
+   "aliases": [
+    "CVE-2026-59980",
+    "PYSEC-2026-4053"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.3,
+   "purl": "pkg:pypi/hpack@4.0.0",
+   "fixed_version": "4.2.0",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-4xh5-x5gv-qwph",
+   "cve_id": "CVE-2025-8869",
+   "aliases": [
+    "CVE-2025-8869",
+    "PYSEC-2026-1795"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.9,
+   "purl": "pkg:pypi/pip@22.3",
+   "fixed_version": "25.3",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-29vq-49wr-vm6x",
+   "cve_id": "CVE-2026-27199",
+   "aliases": [
+    "CVE-2026-27199",
+    "PYSEC-2026-2320"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.3,
+   "purl": "pkg:pypi/werkzeug@2.2.2",
+   "fixed_version": "3.1.6",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-w7pp-m8wf-vj6r",
+   "cve_id": "CVE-2023-23931",
+   "aliases": [
+    "CVE-2023-23931",
+    "PYSEC-2023-11"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.9,
+   "purl": "pkg:pypi/cryptography@38.0.3",
+   "fixed_version": "39.0.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-jp4c-xjxw-mgf9",
+   "cve_id": "CVE-2026-6357",
+   "aliases": [
+    "CVE-2026-6357",
+    "PYSEC-2026-2876"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:pypi/pip@22.3",
+   "fixed_version": "26.1",
+   "source_file": "mitmproxy/syft-spdx/mitmproxy.syft-spdx/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  }
+ ]
+}

@@ -1,0 +1,3700 @@
+{
+ "image": "ksm",
+ "condition": "syft-spdx-r2",
+ "sbom": {
+  "sbom_id": "0d79de17-6f67-5caa-b07a-3a526c28277c",
+  "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+  "spdx_version": "SPDX-2.3",
+  "document_name": "/in/ksm.tar",
+  "package_count": 79,
+  "vuln_count": 155,
+  "ingested_at": "2026-12-25T18:05:52Z",
+  "project": "ksm.syft-spdx-r2",
+  "quality_score": 80,
+  "quality_flags": [
+   "low-license-coverage",
+   "missing-supplier"
+  ]
+ },
+ "detail": {
+  "sbom_id": "0d79de17-6f67-5caa-b07a-3a526c28277c",
+  "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+  "spdx_version": "SPDX-2.3",
+  "document_name": "/in/ksm.tar",
+  "package_count": 79,
+  "vuln_count": 155,
+  "ingested_at": "2026-12-25T18:05:52Z",
+  "project": "ksm.syft-spdx-r2",
+  "quality_score": 80,
+  "quality_flags": [
+   "low-license-coverage",
+   "missing-supplier"
+  ],
+  "critical_vulns": 8,
+  "high_vulns": 5,
+  "medium_vulns": 14,
+  "low_vulns": 128,
+  "scope_breakdown": {
+   "direct": {
+    "total": 155,
+    "critical": 8,
+    "high": 5,
+    "medium": 14,
+    "low": 128
+   }
+  }
+ },
+ "dependencies": [
+  {
+   "index": 0,
+   "spdx_id": "SPDXRef-Package-deb-base-files-bd0cecafe5a6753b",
+   "name": "base-files",
+   "version": "11.1+deb11u7",
+   "purl": "pkg:deb/debian/base-files@11.1%2Bdeb11u7?arch=amd64\u0026distro=debian-11.7",
+   "license": "LicenseRef-cdb5461d8515002d0fe3babb764eec3877458b20f4e4bb16219f62ea953afeea",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 1,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-beorn7-perks-7fc57d2c9b95d7a8",
+   "name": "github.com/beorn7/perks",
+   "version": "v1.0.1",
+   "purl": "pkg:golang/github.com/beorn7/perks@v1.0.1",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 2,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-blang-semver-v4-153c15138645dc65",
+   "name": "github.com/blang/semver/v4",
+   "version": "v4.0.0",
+   "purl": "pkg:golang/github.com/blang/semver/v4@v4.0.0",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 3,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-cespare-xxhash-v2-4167c29c944798a4",
+   "name": "github.com/cespare/xxhash/v2",
+   "version": "v2.2.0",
+   "purl": "pkg:golang/github.com/cespare/xxhash/v2@v2.2.0",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 4,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-coreos-go-systemd-v22-8ec5a1118a13cdb1",
+   "name": "github.com/coreos/go-systemd/v22",
+   "version": "v22.5.0",
+   "purl": "pkg:golang/github.com/coreos/go-systemd/v22@v22.5.0",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 5,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-davecgh-go-spew-08e24ec5267d9f71",
+   "name": "github.com/davecgh/go-spew",
+   "version": "v1.1.1",
+   "purl": "pkg:golang/github.com/davecgh/go-spew@v1.1.1",
+   "license": "ISC",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 6,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-dgryski-go-jump-9f89c5f78a398932",
+   "name": "github.com/dgryski/go-jump",
+   "version": "v0.0.0-20211018200510-ba001c3ffce0",
+   "purl": "pkg:golang/github.com/dgryski/go-jump@v0.0.0-20211018200510-ba001c3ffce0",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 7,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-emicklei-go-restful-v3-41b4a161522e810e",
+   "name": "github.com/emicklei/go-restful/v3",
+   "version": "v3.9.0",
+   "purl": "pkg:golang/github.com/emicklei/go-restful/v3@v3.9.0",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 8,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-fsnotify-fsnotify-ea160426d76eba6c",
+   "name": "github.com/fsnotify/fsnotify",
+   "version": "v1.6.0",
+   "purl": "pkg:golang/github.com/fsnotify/fsnotify@v1.6.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 9,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-go-kit-log-3c960bfcf59c57be",
+   "name": "github.com/go-kit/log",
+   "version": "v0.2.1",
+   "purl": "pkg:golang/github.com/go-kit/log@v0.2.1",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 10,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-go-logfmt-logfmt-d0e4131d6fe8f93d",
+   "name": "github.com/go-logfmt/logfmt",
+   "version": "v0.5.1",
+   "purl": "pkg:golang/github.com/go-logfmt/logfmt@v0.5.1",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 11,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-go-logr-logr-83ae4a130b04226a",
+   "name": "github.com/go-logr/logr",
+   "version": "v1.2.3",
+   "purl": "pkg:golang/github.com/go-logr/logr@v1.2.3",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 12,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-go-openapi-jsonpointer-d2b3c0a56f808a8a",
+   "name": "github.com/go-openapi/jsonpointer",
+   "version": "v0.19.6",
+   "purl": "pkg:golang/github.com/go-openapi/jsonpointer@v0.19.6",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 13,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-go-openapi-jsonreference-b971a6da550b9ec7",
+   "name": "github.com/go-openapi/jsonreference",
+   "version": "v0.20.1",
+   "purl": "pkg:golang/github.com/go-openapi/jsonreference@v0.20.1",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 14,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-go-openapi-swag-e11907d33bc1d827",
+   "name": "github.com/go-openapi/swag",
+   "version": "v0.22.3",
+   "purl": "pkg:golang/github.com/go-openapi/swag@v0.22.3",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 15,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-gobuffalo-flect-3e20092e2fee4a42",
+   "name": "github.com/gobuffalo/flect",
+   "version": "v1.0.2",
+   "purl": "pkg:golang/github.com/gobuffalo/flect@v1.0.2",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 16,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-gogo-protobuf-ef2f3c328a8a4b9d",
+   "name": "github.com/gogo/protobuf",
+   "version": "v1.3.2",
+   "purl": "pkg:golang/github.com/gogo/protobuf@v1.3.2",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 17,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-golang-protobuf-097b60530def53cc",
+   "name": "github.com/golang/protobuf",
+   "version": "v1.5.3",
+   "purl": "pkg:golang/github.com/golang/protobuf@v1.5.3",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 18,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-google-gnostic-a45996a3df26f6e8",
+   "name": "github.com/google/gnostic",
+   "version": "v0.5.7-v3refs",
+   "purl": "pkg:golang/github.com/google/gnostic@v0.5.7-v3refs",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 19,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-google-go-cmp-ca837fe3c0cb310b",
+   "name": "github.com/google/go-cmp",
+   "version": "v0.5.9",
+   "purl": "pkg:golang/github.com/google/go-cmp@v0.5.9",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 20,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-google-gofuzz-2df395f37eb29a0f",
+   "name": "github.com/google/gofuzz",
+   "version": "v1.1.0",
+   "purl": "pkg:golang/github.com/google/gofuzz@v1.1.0",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 21,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-google-uuid-448834eec2f540d7",
+   "name": "github.com/google/uuid",
+   "version": "v1.3.0",
+   "purl": "pkg:golang/github.com/google/uuid@v1.3.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 22,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-hashicorp-hcl-57447ddf8f4d5ba0",
+   "name": "github.com/hashicorp/hcl",
+   "version": "v1.0.0",
+   "purl": "pkg:golang/github.com/hashicorp/hcl@v1.0.0",
+   "license": "MPL-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 23,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-imdario-mergo-fde858797cac40ea",
+   "name": "github.com/imdario/mergo",
+   "version": "v0.3.6",
+   "purl": "pkg:golang/github.com/imdario/mergo@v0.3.6",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 24,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-josharian-intern-8a9f5b2b31a842b2",
+   "name": "github.com/josharian/intern",
+   "version": "v1.0.0",
+   "purl": "pkg:golang/github.com/josharian/intern@v1.0.0",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 25,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-jpillora-backoff-972e452401ededfb",
+   "name": "github.com/jpillora/backoff",
+   "version": "v1.0.0",
+   "purl": "pkg:golang/github.com/jpillora/backoff@v1.0.0",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 26,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-json-iterator-go-8d8524e0cde8fdf2",
+   "name": "github.com/json-iterator/go",
+   "version": "v1.1.12",
+   "purl": "pkg:golang/github.com/json-iterator/go@v1.1.12",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 27,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-magiconair-properties-52aa66f891e69e6b",
+   "name": "github.com/magiconair/properties",
+   "version": "v1.8.7",
+   "purl": "pkg:golang/github.com/magiconair/properties@v1.8.7",
+   "license": "BSD-2-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 28,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-mailru-easyjson-eeacd72a074ac28a",
+   "name": "github.com/mailru/easyjson",
+   "version": "v0.7.7",
+   "purl": "pkg:golang/github.com/mailru/easyjson@v0.7.7",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 29,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-matttproud-golang-protobuf-extensions-807f6a8057acf64a",
+   "name": "github.com/matttproud/golang_protobuf_extensions",
+   "version": "v1.0.4",
+   "purl": "pkg:golang/github.com/matttproud/golang_protobuf_extensions@v1.0.4",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 30,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-mitchellh-mapstructure-ded35ed94e1914d0",
+   "name": "github.com/mitchellh/mapstructure",
+   "version": "v1.5.0",
+   "purl": "pkg:golang/github.com/mitchellh/mapstructure@v1.5.0",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 31,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-modern-go-concurrent-ab331f0c5b117088",
+   "name": "github.com/modern-go/concurrent",
+   "version": "v0.0.0-20180306012644-bacd9c7ef1dd",
+   "purl": "pkg:golang/github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 32,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-modern-go-reflect2-84bc1dc22c99a6a7",
+   "name": "github.com/modern-go/reflect2",
+   "version": "v1.0.2",
+   "purl": "pkg:golang/github.com/modern-go/reflect2@v1.0.2",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 33,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-munnerz-goautoneg-80fac43b9136bc57",
+   "name": "github.com/munnerz/goautoneg",
+   "version": "v0.0.0-20191010083416-a7dc8b61c822",
+   "purl": "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 34,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-mwitkow-go-conntrack-641800e515f5b501",
+   "name": "github.com/mwitkow/go-conntrack",
+   "version": "v0.0.0-20190716064945-2f068394615f",
+   "purl": "pkg:golang/github.com/mwitkow/go-conntrack@v0.0.0-20190716064945-2f068394615f",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 35,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-oklog-run-ef14d405ccd2ae84",
+   "name": "github.com/oklog/run",
+   "version": "v1.1.0",
+   "purl": "pkg:golang/github.com/oklog/run@v1.1.0",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 36,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-pelletier-go-toml-v2-d62e8d5141a0071a",
+   "name": "github.com/pelletier/go-toml/v2",
+   "version": "v2.0.6",
+   "purl": "pkg:golang/github.com/pelletier/go-toml/v2@v2.0.6",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 37,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-prometheus-client-golang-b4777dfc97acaaed",
+   "name": "github.com/prometheus/client_golang",
+   "version": "v1.15.1",
+   "purl": "pkg:golang/github.com/prometheus/client_golang@v1.15.1",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 38,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-prometheus-client-model-b026fb6818e32bcd",
+   "name": "github.com/prometheus/client_model",
+   "version": "v0.4.0",
+   "purl": "pkg:golang/github.com/prometheus/client_model@v0.4.0",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 39,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-prometheus-common-73c807724ab6fd5e",
+   "name": "github.com/prometheus/common",
+   "version": "v0.44.0",
+   "purl": "pkg:golang/github.com/prometheus/common@v0.44.0",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 40,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-prometheus-exporter-toolkit-4aeb6c011a54514b",
+   "name": "github.com/prometheus/exporter-toolkit",
+   "version": "v0.10.0",
+   "purl": "pkg:golang/github.com/prometheus/exporter-toolkit@v0.10.0",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 41,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-prometheus-procfs-cf8df548193c6e39",
+   "name": "github.com/prometheus/procfs",
+   "version": "v0.9.0",
+   "purl": "pkg:golang/github.com/prometheus/procfs@v0.9.0",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 42,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-robfig-cron-v3-4c2eda3cfa574138",
+   "name": "github.com/robfig/cron/v3",
+   "version": "v3.0.1",
+   "purl": "pkg:golang/github.com/robfig/cron/v3@v3.0.1",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 43,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-spf13-afero-213ee3757c7fd4f5",
+   "name": "github.com/spf13/afero",
+   "version": "v1.9.3",
+   "purl": "pkg:golang/github.com/spf13/afero@v1.9.3",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 44,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-spf13-cast-0695c8a52f23ea68",
+   "name": "github.com/spf13/cast",
+   "version": "v1.5.0",
+   "purl": "pkg:golang/github.com/spf13/cast@v1.5.0",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 45,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-spf13-cobra-febe9068274ae1f0",
+   "name": "github.com/spf13/cobra",
+   "version": "v1.7.0",
+   "purl": "pkg:golang/github.com/spf13/cobra@v1.7.0",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 46,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-spf13-jwalterweatherman-bc2fd3d97f30e153",
+   "name": "github.com/spf13/jwalterweatherman",
+   "version": "v1.1.0",
+   "purl": "pkg:golang/github.com/spf13/jwalterweatherman@v1.1.0",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 47,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-spf13-pflag-7baa43893dcf3a58",
+   "name": "github.com/spf13/pflag",
+   "version": "v1.0.5",
+   "purl": "pkg:golang/github.com/spf13/pflag@v1.0.5",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 48,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-spf13-viper-91fb0c31584d5736",
+   "name": "github.com/spf13/viper",
+   "version": "v1.15.0",
+   "purl": "pkg:golang/github.com/spf13/viper@v1.15.0",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 49,
+   "spdx_id": "SPDXRef-Package-go-module-github.com-subosito-gotenv-de4d4453993373bf",
+   "name": "github.com/subosito/gotenv",
+   "version": "v1.4.2",
+   "purl": "pkg:golang/github.com/subosito/gotenv@v1.4.2",
+   "license": "MIT",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 50,
+   "spdx_id": "SPDXRef-Package-go-module-golang.org-x-crypto-24e2d13b4e945be6",
+   "name": "golang.org/x/crypto",
+   "version": "v0.8.0",
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 51,
+   "spdx_id": "SPDXRef-Package-go-module-golang.org-x-net-a5ccb903e3049a88",
+   "name": "golang.org/x/net",
+   "version": "v0.10.0",
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 52,
+   "spdx_id": "SPDXRef-Package-go-module-golang.org-x-oauth2-eac40a73609581a0",
+   "name": "golang.org/x/oauth2",
+   "version": "v0.8.0",
+   "purl": "pkg:golang/golang.org/x/oauth2@v0.8.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 53,
+   "spdx_id": "SPDXRef-Package-go-module-golang.org-x-sync-d72011792b1d95eb",
+   "name": "golang.org/x/sync",
+   "version": "v0.1.0",
+   "purl": "pkg:golang/golang.org/x/sync@v0.1.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 54,
+   "spdx_id": "SPDXRef-Package-go-module-golang.org-x-sys-8c5da032bdd988d5",
+   "name": "golang.org/x/sys",
+   "version": "v0.8.0",
+   "purl": "pkg:golang/golang.org/x/sys@v0.8.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 55,
+   "spdx_id": "SPDXRef-Package-go-module-golang.org-x-term-986860e1e6824c28",
+   "name": "golang.org/x/term",
+   "version": "v0.8.0",
+   "purl": "pkg:golang/golang.org/x/term@v0.8.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 56,
+   "spdx_id": "SPDXRef-Package-go-module-golang.org-x-text-822bc18a8ae6b7f1",
+   "name": "golang.org/x/text",
+   "version": "v0.9.0",
+   "purl": "pkg:golang/golang.org/x/text@v0.9.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 57,
+   "spdx_id": "SPDXRef-Package-go-module-golang.org-x-time-200f7f9cf0ecbd2e",
+   "name": "golang.org/x/time",
+   "version": "v0.1.0",
+   "purl": "pkg:golang/golang.org/x/time@v0.1.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 58,
+   "spdx_id": "SPDXRef-Package-go-module-google.golang.org-protobuf-744c3c4d768aeed9",
+   "name": "google.golang.org/protobuf",
+   "version": "v1.30.0",
+   "purl": "pkg:golang/google.golang.org/protobuf@v1.30.0",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 59,
+   "spdx_id": "SPDXRef-Package-go-module-gopkg.in-inf.v0-6a2ae3f699e07aa8",
+   "name": "gopkg.in/inf.v0",
+   "version": "v0.9.1",
+   "purl": "pkg:golang/gopkg.in/inf.v0@v0.9.1",
+   "license": "BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 60,
+   "spdx_id": "SPDXRef-Package-go-module-gopkg.in-ini.v1-649bac48462f4df1",
+   "name": "gopkg.in/ini.v1",
+   "version": "v1.67.0",
+   "purl": "pkg:golang/gopkg.in/ini.v1@v1.67.0",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 61,
+   "spdx_id": "SPDXRef-Package-go-module-gopkg.in-yaml.v2-0cbf38c112659410",
+   "name": "gopkg.in/yaml.v2",
+   "version": "v2.4.0",
+   "purl": "pkg:golang/gopkg.in/yaml.v2@v2.4.0",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 62,
+   "spdx_id": "SPDXRef-Package-go-module-gopkg.in-yaml.v3-97e84eb438318bb7",
+   "name": "gopkg.in/yaml.v3",
+   "version": "v3.0.1",
+   "purl": "pkg:golang/gopkg.in/yaml.v3@v3.0.1",
+   "license": "MIT AND Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 63,
+   "spdx_id": "SPDXRef-Package-go-module-k8s.io-api-e2a25790d2eba7ff",
+   "name": "k8s.io/api",
+   "version": "v0.26.5",
+   "purl": "pkg:golang/k8s.io/api@v0.26.5",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 64,
+   "spdx_id": "SPDXRef-Package-go-module-k8s.io-apimachinery-ebd921e1b4778313",
+   "name": "k8s.io/apimachinery",
+   "version": "v0.26.5",
+   "purl": "pkg:golang/k8s.io/apimachinery@v0.26.5",
+   "license": "Apache-2.0 AND BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 65,
+   "spdx_id": "SPDXRef-Package-go-module-k8s.io-client-go-9805929004bbe028",
+   "name": "k8s.io/client-go",
+   "version": "v0.26.5",
+   "purl": "pkg:golang/k8s.io/client-go@v0.26.5",
+   "license": "Apache-2.0 AND BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 66,
+   "spdx_id": "SPDXRef-Package-go-module-k8s.io-component-base-5a6af2473fe3d585",
+   "name": "k8s.io/component-base",
+   "version": "v0.26.5",
+   "purl": "pkg:golang/k8s.io/component-base@v0.26.5",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 67,
+   "spdx_id": "SPDXRef-Package-go-module-k8s.io-klog-v2-688769eb8e0ede35",
+   "name": "k8s.io/klog/v2",
+   "version": "v2.90.1",
+   "purl": "pkg:golang/k8s.io/klog/v2@v2.90.1",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 68,
+   "spdx_id": "SPDXRef-Package-go-module-k8s.io-kube-openapi-5a9a66e76bccb43b",
+   "name": "k8s.io/kube-openapi",
+   "version": "v0.0.0-20230308215209-15aac26d736a",
+   "purl": "pkg:golang/k8s.io/kube-openapi@v0.0.0-20230308215209-15aac26d736a",
+   "license": "Apache-2.0 AND BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 69,
+   "spdx_id": "SPDXRef-Package-go-module-k8s.io-kube-state-metrics-v2-4f7c0f1a8bff26fb",
+   "name": "k8s.io/kube-state-metrics/v2",
+   "version": "UNKNOWN",
+   "purl": "pkg:golang/k8s.io/kube-state-metrics/v2",
+   "license": "Apache-2.0",
+   "license_source": "depsdev+latest",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 70,
+   "spdx_id": "SPDXRef-Package-go-module-k8s.io-sample-controller-5c256b69bc6e8cc7",
+   "name": "k8s.io/sample-controller",
+   "version": "v0.26.5",
+   "purl": "pkg:golang/k8s.io/sample-controller@v0.26.5",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 71,
+   "spdx_id": "SPDXRef-Package-go-module-k8s.io-utils-29bed9497dfa29f8",
+   "name": "k8s.io/utils",
+   "version": "v0.0.0-20230505201702-9f6742963106",
+   "purl": "pkg:golang/k8s.io/utils@v0.0.0-20230505201702-9f6742963106",
+   "license": "Apache-2.0 AND BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 72,
+   "spdx_id": "SPDXRef-Package-deb-netbase-5355f07d3bf3f052",
+   "name": "netbase",
+   "version": "6.3",
+   "purl": "pkg:deb/debian/netbase@6.3?arch=all\u0026distro=debian-11.7",
+   "license": "LicenseRef-c72606efed09f6bf6e17e38541d34a1d21caf4d7c9ca190c19b84a26da4b85d3",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 73,
+   "spdx_id": "SPDXRef-Package-go-module-sigs.k8s.io-json-597acec86ca04a22",
+   "name": "sigs.k8s.io/json",
+   "version": "v0.0.0-20221116044647-bc3834ca7abd",
+   "purl": "pkg:golang/sigs.k8s.io/json@v0.0.0-20221116044647-bc3834ca7abd",
+   "license": "Apache-2.0 AND BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 74,
+   "spdx_id": "SPDXRef-Package-go-module-sigs.k8s.io-structured-merge-diff-v4-2beb0d67c26cb932",
+   "name": "sigs.k8s.io/structured-merge-diff/v4",
+   "version": "v4.2.3",
+   "purl": "pkg:golang/sigs.k8s.io/structured-merge-diff/v4@v4.2.3",
+   "license": "Apache-2.0",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 75,
+   "spdx_id": "SPDXRef-Package-go-module-sigs.k8s.io-yaml-0d6f6abf659a4fca",
+   "name": "sigs.k8s.io/yaml",
+   "version": "v1.3.0",
+   "purl": "pkg:golang/sigs.k8s.io/yaml@v1.3.0",
+   "license": "MIT AND BSD-3-Clause",
+   "license_source": "depsdev",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 76,
+   "spdx_id": "SPDXRef-Package-go-module-stdlib-713ce97d5800961f",
+   "name": "stdlib",
+   "version": "go1.20.4",
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "license": "BSD-3-Clause",
+   "license_source": "declared",
+   "children": [
+    69
+   ],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 77,
+   "spdx_id": "SPDXRef-Package-deb-tzdata-8e60c979fa0f7582",
+   "name": "tzdata",
+   "version": "2021a-1+deb11u10",
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u10?arch=all\u0026distro=debian-11.7",
+   "license": "LicenseRef-75b41b8de75b1596a239f6fa8e4caa409de4cf985cee2943d2a94b4e96a5197d",
+   "license_source": "declared",
+   "children": [],
+   "dependency_scope": "direct",
+   "dependency_depth": 1
+  },
+  {
+   "index": 78,
+   "spdx_id": "SPDXRef-DocumentRoot-Image--in-ksm.tar",
+   "name": "/in/ksm.tar",
+   "version": "sha256:abf8c76fbf5284eeda634cbc2070300a3b4240eec2a4b662154088e0bc94467c",
+   "purl": "pkg:oci/%2Fin%2Fksm.tar@sha256%3Aabf8c76fbf5284eeda634cbc2070300a3b4240eec2a4b662154088e0bc94467c?arch=amd64",
+   "license": "NOASSERTION",
+   "license_source": "first-party",
+   "children": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77
+   ],
+   "dependency_scope": "root",
+   "dependency_depth": 0
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "vuln_id": "GHSA-vgwf-h737-ff37",
+   "cve_id": "CVE-2026-39830",
+   "aliases": [
+    "CVE-2026-39830",
+    "GO-2026-5017"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.1,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-5cgq-3rg8-m6cv",
+   "cve_id": "CVE-2026-42508",
+   "aliases": [
+    "CVE-2026-42508",
+    "GO-2026-5021"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.1,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-x527-x647-q7gg",
+   "cve_id": "CVE-2026-46595",
+   "aliases": [
+    "CVE-2026-46595",
+    "GO-2026-5023"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 10,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-jppx-rxg9-jmrx",
+   "cve_id": "CVE-2026-39833",
+   "aliases": [
+    "CVE-2026-39833",
+    "GO-2026-5005"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.1,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-f5wc-c3c7-36mc",
+   "cve_id": "CVE-2026-39832",
+   "aliases": [
+    "CVE-2026-39832",
+    "GO-2026-5006"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.1,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-v778-237x-gjrc",
+   "cve_id": "CVE-2024-45337",
+   "aliases": [
+    "CVE-2024-45337",
+    "GO-2024-3321"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.1,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.31.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-rm3j-f69w-wqmq",
+   "cve_id": "CVE-2026-39834",
+   "aliases": [
+    "CVE-2026-39834",
+    "GO-2026-5020"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.1,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-89gr-r52h-f8rx",
+   "cve_id": "CVE-2026-39831",
+   "aliases": [
+    "CVE-2026-39831",
+    "GO-2026-5019"
+   ],
+   "severity": "CRITICAL",
+   "cvss_score": 9.1,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-6v2p-p543-phr9",
+   "cve_id": "CVE-2025-22868",
+   "aliases": [
+    "CVE-2025-22868",
+    "GO-2025-3488"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:golang/golang.org/x/oauth2@v0.8.0",
+   "fixed_version": "0.27.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-4374-p667-p6c8",
+   "cve_id": "CVE-2023-39325",
+   "aliases": [
+    "BIT-golang-2023-39325",
+    "CVE-2023-39325",
+    "GO-2023-2102"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.17.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-q4h4-gmj2-qvw2",
+   "cve_id": "CVE-2026-46597",
+   "aliases": [
+    "CVE-2026-46597",
+    "GO-2026-5013"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-w879-237q-wc7r",
+   "cve_id": "CVE-2026-39829",
+   "aliases": [
+    "CVE-2026-39829",
+    "GO-2026-5018"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-hcg3-q754-cr77",
+   "cve_id": "CVE-2025-22869",
+   "aliases": [
+    "CVE-2025-22869",
+    "GO-2025-3487"
+   ],
+   "severity": "HIGH",
+   "cvss_score": 7.5,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.35.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5037",
+   "cve_id": "CVE-2026-27145",
+   "aliases": [
+    "BIT-golang-2026-27145",
+    "CVE-2026-27145"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4869",
+   "cve_id": "CVE-2026-32288",
+   "aliases": [
+    "BIT-golang-2026-32288",
+    "CVE-2026-32288"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5030",
+   "cve_id": "CVE-2026-27136",
+   "aliases": [
+    "CVE-2026-27136"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.55.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6089",
+   "cve_id": "CVE-2026-56853",
+   "aliases": [
+    "BIT-golang-2026-56853",
+    "CVE-2026-56853"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.13",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6603",
+   "cve_id": "CVE-2026-78659",
+   "aliases": [
+    "BIT-golang-2026-78659",
+    "CVE-2026-78659"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.60.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-7051",
+   "cve_id": "CVE-2026-97044",
+   "aliases": [
+    "BIT-golang-2026-97044",
+    "CVE-2026-97044"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-7052",
+   "cve_id": "CVE-2026-97047",
+   "aliases": [
+    "BIT-golang-2026-97047",
+    "CVE-2026-97047"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.64.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4403-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u10?arch=all\u0026distro=debian-11.7",
+   "fixed_version": "2025b-0+deb11u2",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4015",
+   "cve_id": "CVE-2025-61724",
+   "aliases": [
+    "BIT-golang-2025-61724",
+    "CVE-2025-61724"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4569-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u10?arch=all\u0026distro=debian-11.7",
+   "fixed_version": "2026b-0+deb11u1",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-2599",
+   "cve_id": "CVE-2023-45290",
+   "aliases": [
+    "BIT-golang-2023-45290",
+    "CVE-2023-45290"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.21.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2023-2185",
+   "cve_id": "CVE-2023-45283",
+   "aliases": [
+    "BIT-golang-2023-45283",
+    "CVE-2023-45283"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.20.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2023-1878",
+   "cve_id": "CVE-2023-29406",
+   "aliases": [
+    "BIT-golang-2023-29406",
+    "CVE-2023-29406"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.20.6",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-3563",
+   "cve_id": "CVE-2025-22871",
+   "aliases": [
+    "BIT-golang-2025-22871",
+    "CVE-2025-22871",
+    "GHSA-g9pc-8g42-g6vq"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.23.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6611",
+   "cve_id": "CVE-2026-78669",
+   "aliases": [
+    "BIT-golang-2026-78669",
+    "CVE-2026-78669"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-7049",
+   "cve_id": "CVE-2026-97053",
+   "aliases": [
+    "BIT-golang-2026-97053",
+    "CVE-2026-97053"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-7051",
+   "cve_id": "CVE-2026-97044",
+   "aliases": [
+    "BIT-golang-2026-97044",
+    "CVE-2026-97044"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.64.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4085-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u10?arch=all\u0026distro=debian-11.7",
+   "fixed_version": "2025a-0+deb11u1",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2023-2041",
+   "cve_id": "CVE-2023-39318",
+   "aliases": [
+    "BIT-golang-2023-39318",
+    "CVE-2023-39318"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.20.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2023-2186",
+   "cve_id": "CVE-2023-45284",
+   "aliases": [
+    "BIT-golang-2023-45284",
+    "CVE-2023-45284"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.20.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-2687",
+   "cve_id": "CVE-2023-45288",
+   "aliases": [
+    "BIT-golang-2023-45288",
+    "CVE-2023-45288",
+    "GHSA-4v7x-pqxf-cx7m"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.21.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-3333",
+   "cve_id": "CVE-2024-45338",
+   "aliases": [
+    "CVE-2024-45338",
+    "GHSA-w32m-9786-jp63"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.33.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4982",
+   "cve_id": "CVE-2026-39823",
+   "aliases": [
+    "BIT-golang-2026-39823",
+    "CVE-2026-39823"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5038",
+   "cve_id": "CVE-2026-42504",
+   "aliases": [
+    "BIT-golang-2026-42504",
+    "CVE-2026-42504"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5972",
+   "cve_id": "CVE-2026-33818",
+   "aliases": [
+    "BIT-golang-2026-33818",
+    "CVE-2026-33818"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.13",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6610",
+   "cve_id": "CVE-2026-78660",
+   "aliases": [
+    "BIT-golang-2026-78660",
+    "CVE-2026-78660"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-4105-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u10?arch=all\u0026distro=debian-11.7",
+   "fixed_version": "2025b-0+deb11u1",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5970",
+   "cve_id": "CVE-2026-56852",
+   "aliases": [
+    "CVE-2026-56852"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/text@v0.9.0",
+   "fixed_version": "0.39.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6809",
+   "cve_id": "CVE-2026-111943",
+   "aliases": [
+    "BIT-golang-2026-111943",
+    "CVE-2026-111943",
+    "RUSTSEC-2026-0381",
+    "RUSTSEC-2026-0382",
+    "RUSTSEC-2026-0383"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-3107",
+   "cve_id": "CVE-2024-34158",
+   "aliases": [
+    "BIT-golang-2024-34158",
+    "CVE-2024-34158"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.22.7",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-3751",
+   "cve_id": "CVE-2025-4673",
+   "aliases": [
+    "BIT-golang-2025-4673",
+    "CVE-2025-4673"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.23.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4011",
+   "cve_id": "CVE-2025-58185",
+   "aliases": [
+    "BIT-golang-2025-58185",
+    "CVE-2025-58185"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6088",
+   "cve_id": "CVE-2026-56859",
+   "aliases": [
+    "BIT-golang-2026-56859",
+    "CVE-2026-56859"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.13",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6617",
+   "cve_id": "CVE-2026-97032",
+   "aliases": [
+    "BIT-golang-2026-97032",
+    "CVE-2026-97032"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.60.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6860",
+   "cve_id": "CVE-2026-78661",
+   "aliases": [
+    "CVE-2026-78661",
+    "GHSA-75pg-wvh3-34jr"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.62.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-7052",
+   "cve_id": "CVE-2026-97047",
+   "aliases": [
+    "BIT-golang-2026-97047",
+    "CVE-2026-97047"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4601",
+   "cve_id": "CVE-2026-25679",
+   "aliases": [
+    "BIT-golang-2026-25679",
+    "CVE-2026-25679"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6091",
+   "cve_id": "CVE-2026-56858",
+   "aliases": [
+    "BIT-golang-2026-56858",
+    "CVE-2026-56858"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.13",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6218",
+   "cve_id": "CVE-2026-56860",
+   "aliases": [
+    "BIT-golang-2026-56860",
+    "CVE-2026-56860"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.13",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4009",
+   "cve_id": "CVE-2025-61723",
+   "aliases": [
+    "BIT-golang-2025-61723",
+    "CVE-2025-61723"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-2600",
+   "cve_id": "CVE-2023-45289",
+   "aliases": [
+    "BIT-golang-2023-45289",
+    "CVE-2023-45289"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.21.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-2610",
+   "cve_id": "CVE-2024-24785",
+   "aliases": [
+    "BIT-golang-2024-24785",
+    "CVE-2024-24785"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.21.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-3956",
+   "cve_id": "CVE-2025-47906",
+   "aliases": [
+    "BIT-golang-2025-47906",
+    "CVE-2025-47906"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.23.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4007",
+   "cve_id": "CVE-2025-58187",
+   "aliases": [
+    "BIT-golang-2025-58187",
+    "CVE-2025-58187"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4014",
+   "cve_id": "CVE-2025-58183",
+   "aliases": [
+    "BIT-golang-2025-58183",
+    "CVE-2025-58183"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4155",
+   "cve_id": "CVE-2025-61729",
+   "aliases": [
+    "BIT-golang-2025-61729",
+    "CVE-2025-61729"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4341",
+   "cve_id": "CVE-2025-61726",
+   "aliases": [
+    "BIT-golang-2025-61726",
+    "CVE-2025-61726"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4441",
+   "cve_id": "CVE-2025-58190",
+   "aliases": [
+    "CVE-2025-58190"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.45.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4603",
+   "cve_id": "CVE-2026-27142",
+   "aliases": [
+    "BIT-golang-2026-27142",
+    "CVE-2026-27142"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4980",
+   "cve_id": "CVE-2026-39826",
+   "aliases": [
+    "BIT-golang-2026-39826",
+    "CVE-2026-39826"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5026",
+   "cve_id": "CVE-2026-39821",
+   "aliases": [
+    "CVE-2026-39821"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.13",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5039",
+   "cve_id": "CVE-2026-42507",
+   "aliases": [
+    "BIT-golang-2026-42507",
+    "CVE-2026-42507"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6355",
+   "cve_id": "CVE-2026-56855",
+   "aliases": [
+    "CVE-2026-56855"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.56.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6599",
+   "cve_id": "CVE-2026-94448",
+   "aliases": [
+    "BIT-golang-2026-94448",
+    "CVE-2026-94448"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6612",
+   "cve_id": "CVE-2026-78663",
+   "aliases": [
+    "BIT-golang-2026-78663",
+    "CVE-2026-78663"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6859",
+   "cve_id": "CVE-2026-97054",
+   "aliases": [
+    "BIT-golang-2026-97054",
+    "CVE-2026-97054"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2023-1987",
+   "cve_id": "CVE-2023-29409",
+   "aliases": [
+    "BIT-golang-2023-29409",
+    "CVE-2023-29409"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.20.7",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-3447",
+   "cve_id": "CVE-2025-22866",
+   "aliases": [
+    "BIT-golang-2025-22866",
+    "CVE-2025-22866"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.22.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4010",
+   "cve_id": "CVE-2025-47912",
+   "aliases": [
+    "BIT-golang-2025-47912",
+    "CVE-2025-47912"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4870",
+   "cve_id": "CVE-2026-32283",
+   "aliases": [
+    "BIT-golang-2026-32283",
+    "CVE-2026-32283"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6600",
+   "cve_id": "CVE-2026-97030",
+   "aliases": [
+    "BIT-golang-2026-97030",
+    "CVE-2026-97030"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6607",
+   "cve_id": "CVE-2026-97031",
+   "aliases": [
+    "BIT-golang-2026-97031",
+    "CVE-2026-97031"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6613",
+   "cve_id": "CVE-2026-94439",
+   "aliases": [
+    "BIT-golang-2026-94439",
+    "CVE-2026-94439"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6629",
+   "cve_id": "CVE-2026-56851",
+   "aliases": [
+    "CVE-2026-56851",
+    "GHSA-gx9w-9qq8-m485"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/text@v0.9.0",
+   "fixed_version": "0.41.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-7039",
+   "cve_id": "CVE-2026-97049",
+   "aliases": [
+    "BIT-golang-2026-97049",
+    "CVE-2026-97049"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4337",
+   "cve_id": "CVE-2025-68121",
+   "aliases": [
+    "BIT-golang-2025-68121",
+    "CVE-2025-68121"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.13",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2023-2043",
+   "cve_id": "CVE-2023-39319",
+   "aliases": [
+    "BIT-golang-2023-39319",
+    "CVE-2023-39319"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.20.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-2887",
+   "cve_id": "CVE-2024-24790",
+   "aliases": [
+    "BIT-golang-2024-24790",
+    "CVE-2024-24790"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.21.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-3373",
+   "cve_id": "CVE-2024-45341",
+   "aliases": [
+    "BIT-golang-2024-45341",
+    "CVE-2024-45341"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.22.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4403",
+   "cve_id": "CVE-2025-22873",
+   "aliases": [
+    "BIT-golang-2025-22873",
+    "CVE-2025-22873"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.23.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4440",
+   "cve_id": "CVE-2025-47911",
+   "aliases": [
+    "CVE-2025-47911",
+    "GHSA-w4gw-w5jq-g9jh"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.45.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6608",
+   "cve_id": "CVE-2026-94440",
+   "aliases": [
+    "BIT-golang-2026-94440",
+    "CVE-2026-94440"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4918",
+   "cve_id": "CVE-2026-33814",
+   "aliases": [
+    "BIT-golang-2026-33814",
+    "CVE-2026-33814"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5025",
+   "cve_id": "CVE-2026-42506",
+   "aliases": [
+    "CVE-2026-42506"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.55.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6090",
+   "cve_id": "CVE-2026-56862",
+   "aliases": [
+    "BIT-golang-2026-56862",
+    "CVE-2026-56862"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.13",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6303",
+   "cve_id": "CVE-2026-56854",
+   "aliases": [
+    "CVE-2026-56854"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.55.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6354",
+   "cve_id": "CVE-2026-78662",
+   "aliases": [
+    "CVE-2026-78662"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.56.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6611",
+   "cve_id": "CVE-2026-78669",
+   "aliases": [
+    "BIT-golang-2026-78669",
+    "CVE-2026-78669"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.60.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "DLA-3972-1",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:deb/debian/tzdata@2021a-1%2Bdeb11u10?arch=all\u0026distro=debian-11.7",
+   "fixed_version": "2024b-0+deb11u1",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-7037",
+   "cve_id": "CVE-2026-97048",
+   "aliases": [
+    "BIT-golang-2026-97048",
+    "CVE-2026-97048"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5932",
+   "cve_id": "",
+   "aliases": null,
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.58.1-0.20261009181718-2f1f834330b2",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2023-2382",
+   "cve_id": "CVE-2023-39326",
+   "aliases": [
+    "BIT-golang-2023-39326",
+    "CVE-2023-39326"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.20.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-2598",
+   "cve_id": "CVE-2024-24783",
+   "aliases": [
+    "BIT-golang-2024-24783",
+    "CVE-2024-24783"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.21.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-3420",
+   "cve_id": "CVE-2024-45336",
+   "aliases": [
+    "BIT-golang-2024-45336",
+    "CVE-2024-45336"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.22.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-3849",
+   "cve_id": "CVE-2025-47907",
+   "aliases": [
+    "BIT-golang-2025-47907",
+    "CVE-2025-47907"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.23.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4342",
+   "cve_id": "CVE-2025-61728",
+   "aliases": [
+    "BIT-golang-2025-61728",
+    "CVE-2025-61728"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4970",
+   "cve_id": "CVE-2026-39822",
+   "aliases": [
+    "BIT-golang-2026-39822",
+    "CVE-2026-39822"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4946",
+   "cve_id": "CVE-2026-32281",
+   "aliases": [
+    "BIT-golang-2026-32281",
+    "CVE-2026-32281"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4865",
+   "cve_id": "CVE-2026-32289",
+   "aliases": [
+    "BIT-golang-2026-32289",
+    "CVE-2026-32289"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-2609",
+   "cve_id": "CVE-2024-24784",
+   "aliases": [
+    "BIT-golang-2024-24784",
+    "CVE-2024-24784"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.21.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4012",
+   "cve_id": "CVE-2025-58186",
+   "aliases": [
+    "BIT-golang-2025-58186",
+    "CVE-2025-58186"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4340",
+   "cve_id": "CVE-2025-61730",
+   "aliases": [
+    "BIT-golang-2025-61730",
+    "CVE-2025-61730"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4864",
+   "cve_id": "CVE-2026-32282",
+   "aliases": [
+    "BIT-golang-2026-32282",
+    "CVE-2026-32282"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4947",
+   "cve_id": "CVE-2026-32280",
+   "aliases": [
+    "BIT-golang-2026-32280",
+    "CVE-2026-32280"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4971",
+   "cve_id": "CVE-2026-39836",
+   "aliases": [
+    "BIT-golang-2026-39836",
+    "CVE-2026-39836"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4981",
+   "cve_id": "CVE-2026-33811",
+   "aliases": [
+    "BIT-golang-2026-33811",
+    "CVE-2026-33811"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5026",
+   "cve_id": "CVE-2026-39821",
+   "aliases": [
+    "CVE-2026-39821"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.57.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5029",
+   "cve_id": "CVE-2026-25681",
+   "aliases": [
+    "CVE-2026-25681"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.55.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6603",
+   "cve_id": "CVE-2026-78659",
+   "aliases": [
+    "BIT-golang-2026-78659",
+    "CVE-2026-78659"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4175",
+   "cve_id": "CVE-2025-61727",
+   "aliases": [
+    "BIT-golang-2025-61727",
+    "CVE-2025-61727"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-3105",
+   "cve_id": "CVE-2024-34155",
+   "aliases": [
+    "BIT-golang-2024-34155",
+    "CVE-2024-34155"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.22.7",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-3503",
+   "cve_id": "CVE-2025-22870",
+   "aliases": [
+    "CVE-2025-22870",
+    "GHSA-qxp5-gwg8-xv66"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.23.7",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4008",
+   "cve_id": "CVE-2025-58189",
+   "aliases": [
+    "BIT-golang-2025-58189",
+    "CVE-2025-58189"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4013",
+   "cve_id": "CVE-2025-58188",
+   "aliases": [
+    "BIT-golang-2025-58188",
+    "CVE-2025-58188"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4976",
+   "cve_id": "CVE-2026-39825",
+   "aliases": [
+    "BIT-golang-2026-39825",
+    "CVE-2026-39825"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6866",
+   "cve_id": "CVE-2026-97045",
+   "aliases": [
+    "CVE-2026-97045"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.62.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5027",
+   "cve_id": "CVE-2026-42502",
+   "aliases": [
+    "CVE-2026-42502"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.55.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6617",
+   "cve_id": "CVE-2026-97032",
+   "aliases": [
+    "BIT-golang-2026-97032",
+    "CVE-2026-97032"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6612",
+   "cve_id": "CVE-2026-78663",
+   "aliases": [
+    "BIT-golang-2026-78663",
+    "CVE-2026-78663"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.60.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4602",
+   "cve_id": "CVE-2026-27139",
+   "aliases": [
+    "BIT-golang-2026-27139",
+    "CVE-2026-27139"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5024",
+   "cve_id": "CVE-2026-39824",
+   "aliases": [
+    "CVE-2026-39824",
+    "GHSA-4vpj-hr3r-4gpg"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/sys@v0.8.0",
+   "fixed_version": "0.44.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5942",
+   "cve_id": "CVE-2026-46600",
+   "aliases": [
+    "BIT-golang-2026-46600",
+    "CVE-2026-46600"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.56.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6605",
+   "cve_id": "CVE-2026-56866",
+   "aliases": [
+    "BIT-golang-2026-56866",
+    "CVE-2026-56866"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-3750",
+   "cve_id": "CVE-2025-0913",
+   "aliases": [
+    "BIT-golang-2025-0913",
+    "CVE-2025-0913"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.23.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6609",
+   "cve_id": "CVE-2026-78667",
+   "aliases": [
+    "BIT-golang-2026-78667",
+    "CVE-2026-78667"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4977",
+   "cve_id": "CVE-2026-42499",
+   "aliases": [
+    "BIT-golang-2026-42499",
+    "CVE-2026-42499"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-2963",
+   "cve_id": "CVE-2024-24791",
+   "aliases": [
+    "BIT-golang-2024-24791",
+    "CVE-2024-24791"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.21.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2023-1840",
+   "cve_id": "CVE-2023-29403",
+   "aliases": [
+    "BIT-golang-2023-29403",
+    "CVE-2023-29403"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.20.5",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2023-2102",
+   "cve_id": "CVE-2023-39325",
+   "aliases": [
+    "BIT-golang-2023-39325",
+    "CVE-2023-39325",
+    "GHSA-4374-p667-p6c8"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.20.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-2888",
+   "cve_id": "CVE-2024-24789",
+   "aliases": [
+    "BIT-golang-2024-24789",
+    "CVE-2024-24789"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.21.11",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2024-3106",
+   "cve_id": "CVE-2024-34156",
+   "aliases": [
+    "BIT-golang-2024-34156",
+    "CVE-2024-34156"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.22.7",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4116",
+   "cve_id": "CVE-2025-47913",
+   "aliases": [
+    "CVE-2025-47913",
+    "GHSA-56w8-48fp-6mgv"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.43.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4918",
+   "cve_id": "CVE-2026-33814",
+   "aliases": [
+    "BIT-golang-2026-33814",
+    "CVE-2026-33814"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.53.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-4986",
+   "cve_id": "CVE-2026-39820",
+   "aliases": [
+    "BIT-golang-2026-39820",
+    "CVE-2026-39820"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.10",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-5856",
+   "cve_id": "CVE-2026-42505",
+   "aliases": [
+    "BIT-golang-2026-42505",
+    "CVE-2026-42505"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.25.12",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6604",
+   "cve_id": "CVE-2026-56857",
+   "aliases": [
+    "BIT-golang-2026-56857",
+    "CVE-2026-56857"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.26.9",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2026-6610",
+   "cve_id": "CVE-2026-78660",
+   "aliases": [
+    "BIT-golang-2026-78660",
+    "CVE-2026-78660"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.60.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GO-2025-4006",
+   "cve_id": "CVE-2025-61725",
+   "aliases": [
+    "BIT-golang-2025-61725",
+    "CVE-2025-61725"
+   ],
+   "severity": "LOW",
+   "cvss_score": 0,
+   "purl": "pkg:golang/stdlib@1.20.4",
+   "fixed_version": "1.24.8",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-qpw4-5x99-6vjp",
+   "cve_id": "CVE-2026-39827",
+   "aliases": [
+    "CVE-2026-39827",
+    "GO-2026-5016"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.5,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-qxp5-gwg8-xv66",
+   "cve_id": "CVE-2025-22870",
+   "aliases": [
+    "CVE-2025-22870",
+    "GO-2025-3503"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 4.4,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.36.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-qppj-fm5r-hxr3",
+   "cve_id": "CVE-2023-44487",
+   "aliases": [
+    "BIT-apisix-2023-44487",
+    "BIT-aspnet-core-2023-44487",
+    "BIT-contour-2023-44487",
+    "BIT-dotnet-2023-44487",
+    "BIT-dotnet-sdk-2023-44487",
+    "BIT-envoy-2023-44487",
+    "BIT-golang-2023-44487",
+    "BIT-jenkins-2023-44487",
+    "BIT-kong-2023-44487",
+    "BIT-nginx-2023-44487",
+    "BIT-nginx-gateway-2023-44487",
+    "BIT-node-2023-44487",
+    "BIT-node-min-2023-44487",
+    "BIT-solr-2023-44487",
+    "BIT-tomcat-2023-44487",
+    "BIT-varnish-2023-44487",
+    "CVE-2023-44487"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.9,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.17.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-5cv4-jp36-h3mw",
+   "cve_id": "CVE-2026-25680",
+   "aliases": [
+    "CVE-2026-25680",
+    "GO-2026-5028"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.5,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.55.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-8r3f-844c-mc37",
+   "cve_id": "CVE-2024-24786",
+   "aliases": [
+    "CVE-2024-24786",
+    "GO-2024-2611"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.6,
+   "purl": "pkg:golang/google.golang.org/protobuf@v1.30.0",
+   "fixed_version": "1.33.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-2wrh-6pvc-2jm9",
+   "cve_id": "CVE-2023-3978",
+   "aliases": [
+    "CVE-2023-3978",
+    "GO-2023-1988"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.1,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.13.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-vvgc-356p-c3xw",
+   "cve_id": "CVE-2025-22872",
+   "aliases": [
+    "CVE-2025-22872",
+    "GO-2025-3595"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.38.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-f6x5-jh6r-wrfv",
+   "cve_id": "CVE-2025-47914",
+   "aliases": [
+    "CVE-2025-47914",
+    "GO-2025-4135"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.45.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-4v7x-pqxf-cx7m",
+   "cve_id": "CVE-2023-45288",
+   "aliases": [
+    "BIT-golang-2023-45288",
+    "CVE-2023-45288",
+    "GO-2024-2687"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:golang/golang.org/x/net@v0.10.0",
+   "fixed_version": "0.23.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-9m57-25v3-79x9",
+   "cve_id": "CVE-2026-46598",
+   "aliases": [
+    "CVE-2026-46598",
+    "GO-2026-5033"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-45x7-px36-x8w8",
+   "cve_id": "CVE-2023-48795",
+   "aliases": [
+    "CVE-2023-48795",
+    "GO-2023-2402",
+    "PYSEC-2026-1758"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.9,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.17.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-j5w8-q4qc-rx2x",
+   "cve_id": "CVE-2025-58181",
+   "aliases": [
+    "CVE-2025-58181",
+    "GO-2025-4134"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.45.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-45gg-vh54-h5m9",
+   "cve_id": "CVE-2026-39828",
+   "aliases": [
+    "CVE-2026-39828",
+    "GO-2026-5014"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 6.3,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  },
+  {
+   "vuln_id": "GHSA-78mq-xcr3-xm33",
+   "cve_id": "CVE-2026-39835",
+   "aliases": [
+    "CVE-2026-39835",
+    "GO-2026-5015"
+   ],
+   "severity": "MEDIUM",
+   "cvss_score": 5.3,
+   "purl": "pkg:golang/golang.org/x/crypto@v0.8.0",
+   "fixed_version": "0.52.0",
+   "source_file": "ksm/syft-spdx-r2/ksm.syft-spdx-r2/sbom.json",
+   "advisory_source": "osv",
+   "dependency_scope": "direct",
+   "kev_listed": false
+  }
+ ]
+}

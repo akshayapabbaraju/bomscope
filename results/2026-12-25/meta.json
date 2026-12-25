@@ -1,0 +1,105 @@
+{
+ "run_date": "2026-12-25T18:04:04Z",
+ "bomhort_sha": "ecc08e3843a24117a8f937688ff1672e4f642b5f",
+ "api": "http://localhost:8080",
+ "bomhort_env": {
+  "AUTH_ENABLED": "false",
+  "INGEST_PATH_LAYOUT": "parent/tag/project",
+  "RATE_LIMIT_MAX": "0",
+  "SBOM_LIMIT": "0",
+  "SKIP_GITHUB_RESOLVE": "true",
+  "SKIP_OSV": "false",
+  "WORKER_REPLICAS": "1"
+ },
+ "corpus": {
+  "platform": "linux/amd64",
+  "images": [
+   {
+    "id": "kyverno",
+    "ref": "ghcr.io/kyverno/kyverno:v1.10.0",
+    "ecosystem": "golang",
+    "base": "distroless/static",
+    "why": "Kubernetes policy engine; an older release, so known findings exist",
+    "digest": "sha256:59a01a747f3efd6d3356ab1fad19af2b71b604289adee6589bec600933d01a0e"
+   },
+   {
+    "id": "prometheus",
+    "ref": "quay.io/prometheus/prometheus:v2.45.0",
+    "ecosystem": "golang",
+    "base": "busybox",
+    "why": "base image has no package database: the 'base not detectable' case",
+    "digest": "sha256:9309deb7c981e8a94584d9ed689fd62f7ac4549d816fd3881550311cf056a237"
+   },
+   {
+    "id": "ksm",
+    "ref": "registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.9.2",
+    "ecosystem": "golang",
+    "base": "distroless",
+    "why": "small single-binary Go image, a control",
+    "digest": "sha256:5ac2e67a862cd3baa0eb4fd7683d54928fd76ea3a61cde50508922c956901d8c"
+   },
+   {
+    "id": "verdaccio",
+    "ref": "verdaccio/verdaccio:5.25.0",
+    "ecosystem": "npm",
+    "base": "alpine",
+    "why": "npm registry server with many npm packages",
+    "digest": "sha256:07f6d56e846cc207f7a5e792472b990d6f4728b157b115de2ff0e9dcc52ce337"
+   },
+   {
+    "id": "nodered",
+    "ref": "nodered/node-red:3.1.0",
+    "ecosystem": "npm",
+    "base": "alpine",
+    "why": "large npm dependency tree",
+    "digest": "sha256:0e3b590064a6bb32996aaa4ca63f0c17e63c877cc5219de501820e6457a616f1"
+   },
+   {
+    "id": "certbot",
+    "ref": "certbot/certbot:v2.6.0",
+    "ecosystem": "pypi",
+    "base": "alpine",
+    "why": "small Python application",
+    "digest": "sha256:92092d214a4eb75d049720d04f7acc50b40ea226d77736bce6a6bf43981b6e86"
+   },
+   {
+    "id": "mitmproxy",
+    "ref": "mitmproxy/mitmproxy:9.0.1",
+    "ecosystem": "pypi",
+    "base": "debian-slim",
+    "why": "Python application with compiled wheels",
+    "digest": "sha256:a9c53ffd341b5fafad94bafef69997b0fa7b2933710e41c4dc1ef8a7cd5537d3"
+   },
+   {
+    "id": "keycloak",
+    "ref": "quay.io/keycloak/keycloak:21.1.2",
+    "ecosystem": "maven",
+    "base": "ubi-micro",
+    "why": "Java application: identifying packages from jar files",
+    "digest": "sha256:3408c186dde4a95c2b99ef1290721bf1d253d64ba3a1de0a46c667b8288051f0"
+   }
+  ],
+  "generators": [
+   {
+    "name": "syft",
+    "image": "anchore/syft@sha256:1be4f32a53fdf0e20751603b88a26853044648089a017cc5cad7f5778a9fda03",
+    "version": "1.58.0"
+   },
+   {
+    "name": "trivy",
+    "image": "aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36",
+    "version": "0.77.0"
+   }
+  ]
+ },
+ "sboms": 40,
+ "ingest_first": "2026-12-25T18:03:32Z",
+ "ingest_last": "2026-12-25T18:08:10Z",
+ "snapshots": {
+  "/api/v1/epss/status": "raw/epss_status.json",
+  "/api/v1/kev/status": "raw/kev_status.json",
+  "/api/v1/licenses/sources": "raw/licenses_sources.json",
+  "/api/v1/stats/dashboard": "raw/stats_dashboard.json",
+  "/api/v1/stats/quality": "raw/stats_quality.json"
+ }
+}

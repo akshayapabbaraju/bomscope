@@ -1,0 +1,339 @@
+{
+  "sboms": 40,
+  "images": 8,
+  "conditions": [
+    {
+      "condition": "syft-cdx",
+      "packages": 2730,
+      "findings": 1789,
+      "not_checked_packages": 42,
+      "not_checked_share": 0.015384615384615385,
+      "licence_unknown_share": 0.03223443223443224,
+      "licence_resolved_by_bomhort_share": 0.3879120879120879,
+      "mean_quality_score": 78.75
+    },
+    {
+      "condition": "syft-spdx",
+      "packages": 2730,
+      "findings": 1789,
+      "not_checked_packages": 42,
+      "not_checked_share": 0.015384615384615385,
+      "licence_unknown_share": 0.03223443223443224,
+      "licence_resolved_by_bomhort_share": 0.3879120879120879,
+      "mean_quality_score": 83.75
+    },
+    {
+      "condition": "syft-spdx-r2",
+      "packages": 2730,
+      "findings": 1789,
+      "not_checked_packages": 42,
+      "not_checked_share": 0.015384615384615385,
+      "licence_unknown_share": 0.03223443223443224,
+      "licence_resolved_by_bomhort_share": 0.3879120879120879,
+      "mean_quality_score": 83.75
+    },
+    {
+      "condition": "trivy-cdx",
+      "packages": 2700,
+      "findings": 1536,
+      "not_checked_packages": 12,
+      "not_checked_share": 0.0044444444444444444,
+      "licence_unknown_share": 0.02851851851851852,
+      "licence_resolved_by_bomhort_share": 0.43037037037037035,
+      "mean_quality_score": 74.375
+    },
+    {
+      "condition": "trivy-spdx",
+      "packages": 2708,
+      "findings": 1536,
+      "not_checked_packages": 20,
+      "not_checked_share": 0.007385524372230428,
+      "licence_unknown_share": 0.03175775480059084,
+      "licence_resolved_by_bomhort_share": 0.4294682422451994,
+      "mean_quality_score": 74.375
+    }
+  ],
+  "images_detail": [
+    {
+      "image": "certbot",
+      "findings": {
+        "syft-cdx": 70,
+        "syft-spdx": 70,
+        "syft-spdx-r2": 70,
+        "trivy-cdx": 57,
+        "trivy-spdx": 57
+      },
+      "packages": {
+        "syft-cdx": 79,
+        "syft-spdx": 79,
+        "syft-spdx-r2": 79,
+        "trivy-cdx": 64,
+        "trivy-spdx": 65
+      },
+      "min_findings": 57,
+      "max_findings": 70,
+      "min_finding_jaccard": 0.8142857142857143
+    },
+    {
+      "image": "keycloak",
+      "findings": {
+        "syft-cdx": 405,
+        "syft-spdx": 405,
+        "syft-spdx-r2": 405,
+        "trivy-cdx": 410,
+        "trivy-spdx": 410
+      },
+      "packages": {
+        "syft-cdx": 687,
+        "syft-spdx": 687,
+        "syft-spdx-r2": 687,
+        "trivy-cdx": 687,
+        "trivy-spdx": 688
+      },
+      "min_findings": 405,
+      "max_findings": 410,
+      "min_finding_jaccard": 0.9865951742627346
+    },
+    {
+      "image": "ksm",
+      "findings": {
+        "syft-cdx": 155,
+        "syft-spdx": 155,
+        "syft-spdx-r2": 155,
+        "trivy-cdx": 155,
+        "trivy-spdx": 155
+      },
+      "packages": {
+        "syft-cdx": 79,
+        "syft-spdx": 79,
+        "syft-spdx-r2": 79,
+        "trivy-cdx": 80,
+        "trivy-spdx": 81
+      },
+      "min_findings": 155,
+      "max_findings": 155,
+      "min_finding_jaccard": 1
+    },
+    {
+      "image": "kyverno",
+      "findings": {
+        "syft-cdx": 251,
+        "syft-spdx": 251,
+        "syft-spdx-r2": 251,
+        "trivy-cdx": 235,
+        "trivy-spdx": 235
+      },
+      "packages": {
+        "syft-cdx": 288,
+        "syft-spdx": 288,
+        "syft-spdx-r2": 288,
+        "trivy-cdx": 289,
+        "trivy-spdx": 290
+      },
+      "min_findings": 235,
+      "max_findings": 251,
+      "min_finding_jaccard": 0.9362549800796812
+    },
+    {
+      "image": "mitmproxy",
+      "findings": {
+        "syft-cdx": 195,
+        "syft-spdx": 195,
+        "syft-spdx-r2": 195,
+        "trivy-cdx": 117,
+        "trivy-spdx": 117
+      },
+      "packages": {
+        "syft-cdx": 159,
+        "syft-spdx": 159,
+        "syft-spdx-r2": 159,
+        "trivy-cdx": 144,
+        "trivy-spdx": 145
+      },
+      "min_findings": 117,
+      "max_findings": 195,
+      "min_finding_jaccard": 0.6
+    },
+    {
+      "image": "nodered",
+      "findings": {
+        "syft-cdx": 315,
+        "syft-spdx": 315,
+        "syft-spdx-r2": 315,
+        "trivy-cdx": 225,
+        "trivy-spdx": 225
+      },
+      "packages": {
+        "syft-cdx": 601,
+        "syft-spdx": 601,
+        "syft-spdx-r2": 601,
+        "trivy-cdx": 600,
+        "trivy-spdx": 601
+      },
+      "min_findings": 225,
+      "max_findings": 315,
+      "min_finding_jaccard": 0.7142857142857143
+    },
+    {
+      "image": "prometheus",
+      "findings": {
+        "syft-cdx": 189,
+        "syft-spdx": 189,
+        "syft-spdx-r2": 189,
+        "trivy-cdx": 187,
+        "trivy-spdx": 187
+      },
+      "packages": {
+        "syft-cdx": 321,
+        "syft-spdx": 321,
+        "syft-spdx-r2": 321,
+        "trivy-cdx": 321,
+        "trivy-spdx": 322
+      },
+      "min_findings": 187,
+      "max_findings": 189,
+      "min_finding_jaccard": 0.9789473684210527
+    },
+    {
+      "image": "verdaccio",
+      "findings": {
+        "syft-cdx": 209,
+        "syft-spdx": 209,
+        "syft-spdx-r2": 209,
+        "trivy-cdx": 150,
+        "trivy-spdx": 150
+      },
+      "packages": {
+        "syft-cdx": 516,
+        "syft-spdx": 516,
+        "syft-spdx-r2": 516,
+        "trivy-cdx": 515,
+        "trivy-spdx": 516
+      },
+      "min_findings": 150,
+      "max_findings": 209,
+      "min_finding_jaccard": 0.7177033492822966
+    }
+  ],
+  "noise_floor": [
+    {
+      "Image": "certbot",
+      "A": "syft-spdx",
+      "B": "syft-spdx-r2",
+      "PkgA": 74,
+      "PkgB": 74,
+      "PkgShared": 74,
+      "FindA": 70,
+      "FindB": 70,
+      "FindShared": 70,
+      "PkgJaccard": 1,
+      "FindJaccard": 1,
+      "NoiseFloor": true
+    },
+    {
+      "Image": "keycloak",
+      "A": "syft-spdx",
+      "B": "syft-spdx-r2",
+      "PkgA": 611,
+      "PkgB": 611,
+      "PkgShared": 611,
+      "FindA": 368,
+      "FindB": 368,
+      "FindShared": 368,
+      "PkgJaccard": 1,
+      "FindJaccard": 1,
+      "NoiseFloor": true
+    },
+    {
+      "Image": "ksm",
+      "A": "syft-spdx",
+      "B": "syft-spdx-r2",
+      "PkgA": 79,
+      "PkgB": 79,
+      "PkgShared": 79,
+      "FindA": 155,
+      "FindB": 155,
+      "FindShared": 155,
+      "PkgJaccard": 1,
+      "FindJaccard": 1,
+      "NoiseFloor": true
+    },
+    {
+      "Image": "kyverno",
+      "A": "syft-spdx",
+      "B": "syft-spdx-r2",
+      "PkgA": 288,
+      "PkgB": 288,
+      "PkgShared": 288,
+      "FindA": 251,
+      "FindB": 251,
+      "FindShared": 251,
+      "PkgJaccard": 1,
+      "FindJaccard": 1,
+      "NoiseFloor": true
+    },
+    {
+      "Image": "mitmproxy",
+      "A": "syft-spdx",
+      "B": "syft-spdx-r2",
+      "PkgA": 154,
+      "PkgB": 154,
+      "PkgShared": 154,
+      "FindA": 195,
+      "FindB": 195,
+      "FindShared": 195,
+      "PkgJaccard": 1,
+      "FindJaccard": 1,
+      "NoiseFloor": true
+    },
+    {
+      "Image": "nodered",
+      "A": "syft-spdx",
+      "B": "syft-spdx-r2",
+      "PkgA": 526,
+      "PkgB": 526,
+      "PkgShared": 526,
+      "FindA": 315,
+      "FindB": 315,
+      "FindShared": 315,
+      "PkgJaccard": 1,
+      "FindJaccard": 1,
+      "NoiseFloor": true
+    },
+    {
+      "Image": "prometheus",
+      "A": "syft-spdx",
+      "B": "syft-spdx-r2",
+      "PkgA": 170,
+      "PkgB": 170,
+      "PkgShared": 170,
+      "FindA": 189,
+      "FindB": 189,
+      "FindShared": 189,
+      "PkgJaccard": 1,
+      "FindJaccard": 1,
+      "NoiseFloor": true
+    },
+    {
+      "Image": "verdaccio",
+      "A": "syft-spdx",
+      "B": "syft-spdx-r2",
+      "PkgA": 457,
+      "PkgB": 457,
+      "PkgShared": 457,
+      "FindA": 209,
+      "FindB": 209,
+      "FindShared": 209,
+      "PkgJaccard": 1,
+      "FindJaccard": 1,
+      "NoiseFloor": true
+    }
+  ],
+  "miss_causes": {
+    "purl-differs": 16,
+    "source-name-missing": 960,
+    "version-differs": 20,
+    "version-missing": 64
+  },
+  "misses": 1060
+}
