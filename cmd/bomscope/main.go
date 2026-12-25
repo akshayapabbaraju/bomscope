@@ -1,0 +1,42 @@
+// Command bomscope generates SBOMs for a corpus of container images with several
+// generators, feeds them to BOMHort, and measures how the answers differ.
+package main
+
+import (
+	"fmt"
+	"io"
+	"os"
+)
+
+const usage = `bomscope: same image, different SBOM.
+
+Usage:
+  bomscope corpus check [-corpus corpus.json] [-pinned]
+
+Run "bomscope <command> -h" for the flags of a command.
+`
+
+func main() {
+	os.Exit(run(os.Args[1:], os.Stdout, os.Stderr))
+}
+
+// run dispatches a command line and returns the exit code.
+func run(args []string, stdout, stderr io.Writer) int {
+	if len(args) == 0 || args[0] == "-h" || args[0] == "help" {
+		fmt.Fprint(stdout, usage)
+		return 0
+	}
+	var err error
+	switch args[0] {
+	case "corpus":
+		err = runCorpus(args[1:], stdout)
+	default:
+		fmt.Fprintf(stderr, "bomscope: unknown command %q\n\n%s", args[0], usage)
+		return 2
+	}
+	if err != nil {
+		fmt.Fprintf(stderr, "bomscope %s: %v\n", args[0], err)
+		return 1
+	}
+	return 0
+}
