@@ -1,0 +1,210 @@
+\documentclass[10pt,twocolumn]{article}
+% Preprint draft. Builds with tectonic or pdflatex + bibtex (Overleaf-ready).
+\usepackage[margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\newcommand{\code}[1]{\texttt{\small #1}}
+
+\title{Not Checked Is Not Clean: How the SBOM Generator Shapes\\What an SBOM Platform Can Tell You\\
+\large A case study with BOMHort}
+\author{P Akshaya\\Polaris School of Technology, Bangalore, India\\
+\small\url{https://github.com/akshayapabbaraju/bomscope}}
+\date{Draft, 25 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+SBOM consumers read vulnerability and licence verdicts from a platform, but the platform can only
+reason about the SBOM it is given. We described eight container images with two generators (syft,
+trivy) in two formats (SPDX, CycloneDX), ingested all 40 SBOMs, including a repeat run as a noise
+control, into one pinned instance of the open-source platform BOMHort, and compared the answers. Format
+made no difference to findings. Generator choice changed the finding sets for seven of eight images, with
+Jaccard overlap as low as 0.60. Of the 265 findings present for one generator and absent for the other,
+240 (91\%) had one cause: trivy's package URLs for Alpine and Debian packages lack the
+\code{upstream} qualifier that names the source package, so the platform queried the vulnerability
+database under the binary name and found nothing. trivy records the source name elsewhere in the same
+SBOM, but the platform does not read it. Packages affected this way look clean although they were never
+effectively checked: 53\% of the packages in one SBOM. The platform's SBOM quality score did not reflect
+this. We release the tool, data and SBOMs.
+\end{abstract}
+
+\section{Introduction}
+A Software Bill of Materials (SBOM) lists the components of a piece of software, usually in SPDX
+\cite{spdx23} or CycloneDX \cite{cyclonedx} format, with components identified by Package URLs (PURLs)
+\cite{purlspec}. Practitioners see SBOMs as useful but report problems with tooling and trust
+\cite{stalnaker2024boms}. In practice an SBOM is rarely read directly: a platform ingests it, matches
+components against vulnerability databases such as OSV \cite{osvschema}, resolves licences and reports
+verdicts.
+
+Earlier work showed that generators disagree on which components an artefact contains
+\cite{yu2024correctness,wang2026adherence,reichmann2026poking}, and that this changes the
+vulnerabilities reported for the same images \cite{odonoghue2024impacts}. These studies vary the
+generator and the analysis tool together. We hold the consuming platform fixed and ask what a single
+platform can and cannot tell its user from each SBOM, and why its answers differ.
+
+\paragraph{Contributions.}
+(1) A reproducible bench that generates SBOMs for digest-pinned images, ingests them into a pinned
+BOMHort \cite{bomhort} and extracts every verdict through its REST API.
+(2) A classification that separates packages that were checked and are clean from packages that could
+never be checked, including a class that looks checked but was queried under the wrong name.
+(3) Rule-based attribution of every finding difference to an SBOM property, checked by hand on the
+largest groups.
+(4) A case study of eight images, with all data released.
+
+\section{Study design}
+\paragraph{Corpus.} Eight images, pinned by digest for linux/amd64, chosen to cover four language
+ecosystems on different bases: kyverno, Prometheus and kube-state-metrics (Go; distroless, busybox),
+Verdaccio and Node-RED (npm; Alpine), certbot (PyPI; Alpine), mitmproxy (PyPI; Debian slim) and
+Keycloak (Maven; UBI micro).
+
+\paragraph{Conditions.} syft 1.58.0 and trivy 0.77.0, both run from digest-pinned images with
+default settings, each writing SPDX 2.3 and CycloneDX JSON: four conditions per image. A second syft
+SPDX run serves as a noise control, giving 40 SBOMs.
+
+\paragraph{Instrument.} BOMHort at commit \code{ecc08e3} (21 December 2026), run in Docker Compose with
+OSV matching on and the GitHub licence resolver off (no token), the same for every SBOM. All 40 SBOMs
+were ingested on 25 December 2026 within five minutes. We read the dependencies, vulnerabilities,
+quality score and licence provenance of every SBOM from the REST API.
+
+\paragraph{Measures.} PURLs are normalised before comparison (Go \code{v} prefix, PyPI separators,
+npm scope encoding, deb/rpm epoch in the version or as a qualifier). A \emph{finding} is a
+(vulnerability, package) pair, with aliases grouped by CVE. We report Jaccard overlap of package and
+finding sets between conditions. Each package gets one checkability class:
+\code{no-purl}, \code{no-version} or \code{type-not-in-osv} (cannot be checked);
+\code{binary-name-only} (an apk/deb package without an \code{upstream} qualifier whose source name,
+known from another SBOM of the same image, differs from its binary name); or checked with or without
+findings. For each finding present in condition $A$ and absent in $B$, we assign the first matching
+cause: package missing in $B$; listed without PURL; PURL of another type or namespace; no version;
+another version; same version but no source name; other distro release; or none of these.
+
+\section{Results}
+\paragraph{RQ1: How much do the answers vary?}
+The repeat syft run was identical to the first for every image (package and finding overlap 1.00), so
+there is no run-to-run noise to separate. For each tool, SPDX and CycloneDX gave identical finding
+sets on all eight images. Across tools, finding overlap ranged from 1.00 (kube-state-metrics) to 0.60
+(mitmproxy). Totals were 1{,}789 findings for syft SBOMs and 1{,}536 for trivy SBOMs
+(Fig.~\ref{fig:findings}). Package-set overlap between syft SPDX and trivy CycloneDX was 0.82--0.99, so similar component
+lists still produced different findings.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/findings.pdf}
+\caption{Findings per image and condition, from one BOMHort instance.}
+\label{fig:findings}
+\end{figure}
+
+\paragraph{RQ2: Why do findings differ?}
+Table~\ref{tab:causes} counts distinct findings that one tool's SBOMs produced and the other's did not.
+240 of 265 come from Alpine and Debian packages whose binary name differs from the source package,
+such as \code{libcrypto1.1} from \code{openssl}. Distribution advisories are keyed by source package.
+syft writes it into the PURL (\code{?upstream=openssl}), which BOMHort uses to build its OSV query.
+trivy's PURL carries no such qualifier, so the query uses the binary name and returns nothing. All 240
+cases have differing names. Where binary and source names match (\code{openssl}, \code{curl},
+\code{musl}), trivy SBOMs received their findings. The 240 findings cover 136 distinct vulnerabilities
+(12 critical, 52 high) in four images. trivy does record the source package, as the CycloneDX property
+\code{aquasecurity:trivy:SrcName} and in SPDX \code{sourceInfo}, but BOMHort at this commit reads
+neither.
+
+\begin{table}[t]
+\centering\small
+\caption{Distinct findings present for one generator and absent for the other, by cause.}
+\label{tab:causes}
+\begin{tabular}{@{}lrl@{}}
+\toprule
+Cause & $n$ & Found by \\
+\midrule
+source name missing in PURL & 240 & syft \\
+main Go module without version & 16 & syft \\
+different version reported & 5 & both \\
+different Maven groupId & 4 & trivy \\
+\midrule
+total & 265 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The other causes are small and specific. trivy lists the image's own Go module without a version.
+syft infers Maven groupIds that differ from the published ones (\code{com.mysql} for \code{mysql}).
+The tools also read some versions differently, such as \code{11.2.0.jre11} from a jar manifest.
+
+\paragraph{RQ2: What was never checked?}
+Figure~\ref{fig:check} shows checkability per image. Packages that cannot be checked at all are rare
+(at most 1.5\% of all packages per condition). The largest group, 15 of 79 packages in syft's certbot
+SBOM, are setuptools' bundled Windows launcher executables, which do not matter on a Linux image. The
+\code{binary-name-only} class is larger and harder to see: 77 of 144 packages (53\%) in trivy's
+mitmproxy SBOM and 21 of 64 in certbot's. In the platform's output these packages look the same as
+packages that were checked and are clean.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/checkability.pdf}
+\caption{Checkability of packages per image for syft (SPDX) and trivy (CycloneDX). The other format of
+each tool differs by at most a few packages.}
+\label{fig:check}
+\end{figure}
+
+\paragraph{RQ3: How much licence information does the platform add?}
+The SBOMs declared a licence for 58\% (syft) and 54\% (trivy) of packages. BOMHort resolved nearly all
+the rest through deps.dev, leaving about 3\% unknown for both tools. Each package records its licence
+source or the reason for its absence (e.g.\ \code{no-license-upstream}, \code{unsupported-ecosystem}).
+So the per-package view shows why answers differ even where totals match. In Keycloak, 38 packages from
+syft but only 2 from trivy had no upstream licence. In Prometheus the pattern was reversed (2 vs 26).
+
+\paragraph{Observation: quality score.}
+BOMHort's minimum-element quality score \cite{ntia2021minimum} ranged from 70 to 90 for syft SBOMs and
+from 65 to 80 for trivy SBOMs. Differences came from document-level flags: \code{missing-version}, and
+\code{no-root-component}, which cost every syft CycloneDX SBOM 5 points although its findings were
+identical to the SPDX twin. trivy's mitmproxy SBOM scored 80 with 53\% of packages never effectively
+checked. This agrees with the view that such scores are syntactic \cite{reichmann2026poking}. With 40
+SBOMs we make no statistical claim.
+
+\section{Discussion}
+The largest effect came from one PURL qualifier, not from missing components. Two remedies follow.
+Generators could emit \code{upstream} for distribution packages, and platforms could read the source
+name wherever the generator puts it. More generally, a platform should report coverage next to
+findings. Zi\k{e}ba-Kozarzewski argues the same for dependency edges: a missing edge means ``unknown'', not
+``unreachable'' \cite{zieba2026noedges}. A package nobody could look up is likewise unknown, not clean.
+The licence results point the other way. Consumer-side resolution with recorded provenance largely
+closes the declared-licence gap that large studies report
+\cite{wang2026adherence,bhuiyan2026beyond}.
+
+\section{Threats to validity}
+\emph{External:} eight hand-picked images, one version of each generator with default flags, one
+architecture. The numbers describe these images only.
+\emph{Construct:} cause rules work on PURLs. We checked the largest groups by hand, and the
+\code{binary-name-only} class depends on another SBOM of the same image knowing the source name.
+\emph{Internal:} OSV and registry data from one day. Results depend on the BOMHort commit, and known
+OS-package matching issues (BOMHort issues \#941, \#728) may change them.
+\emph{Author:} the author contributes to BOMHort. The tooling was built with AI assistance, and all
+reported numbers were checked against the released data.
+
+\section{Related work}
+O'Donoghue et al.\ built four SBOM corpora from 2{,}313 Docker images with syft and trivy in CycloneDX
+and SPDX, analysed them with three tools, and found high variability attributed to SBOM generation
+\cite{odonoghue2024impacts}. Boles et al.\ found that Trivy and Grype disagree on vulnerability counts
+and identifiers for the same images \cite{boles2024deciphering}. Yu et al.\ used differential analysis
+to show that metadata-based generators disagree and omit components \cite{yu2024correctness}. Wang et
+al.\ measured inter-tool package agreement as low as 7.84--12.77\% over 55{,}444 SBOMs
+\cite{wang2026adherence}. Bhuiyan et al.\ compared GitHub's SBOMs with syft, trivy and the Microsoft
+SBOM Tool on 10{,}000 repositories \cite{bhuiyan2026beyond}. Reichmann et al.\ found that no generator
+they studied covers all component-inclusion mechanisms \cite{reichmann2026poking}. Zi\k{e}ba-Kozarzewski
+found that 52.9\% of 78{,}612 public SBOMs omit dependency relationships \cite{zieba2026noedges}. Our
+study is far smaller than these. It differs by fixing the consuming platform and by tracing each
+difference to the SBOM property that caused it.
+
+\section{Conclusion}
+For the same image, the SBOM generator decided what one platform could check. The SBOM format did not.
+Most of the difference came from a single PURL qualifier, and the affected packages looked clean.
+Tool, data and SBOMs: \url{https://github.com/akshayapabbaraju/bomscope}.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

@@ -158,9 +158,15 @@ Full image digests are in [`corpus.json`](corpus.json). BOMHort settings and ing
 ## Related work
 
 The design follows O'Donoghue, Boles, Izurieta and Reinhold, *Impacts of Software Bill of Materials
-(SBOM) Generation on Vulnerability Detection* (ACM SCORED 2024), which scanned 2,313 images with the
-same two generators and formats. What this project adds is a fixed consuming platform, a separation of
-"never checked" from "clean", and a cause for each difference.
+(SBOM) Generation on Vulnerability Detection* (ACM SCORED 2024). They built SBOMs for 2,313 images
+with the same two generators and formats and analysed them with three scanners. What this project adds
+is a single fixed consuming platform, a separation of "never checked" from "clean", and a cause for
+each difference.
+
+## Paper
+
+A short write-up of the method and results is in [`paper/main.pdf`](paper/main.pdf) (LaTeX source in
+[`paper/`](paper), builds with tectonic or on Overleaf). It is a draft, not peer reviewed.
 
 ## About this project
 
