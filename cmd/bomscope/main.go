@@ -12,6 +12,7 @@ const usage = `bomscope: same image, different SBOM.
 
 Usage:
   bomscope corpus check [-corpus corpus.json] [-pinned]
+  bomscope corpus pin   [-corpus corpus.json] [-syft image] [-trivy image]
 
 Run "bomscope <command> -h" for the flags of a command.
 `

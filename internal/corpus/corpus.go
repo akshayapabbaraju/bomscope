@@ -21,9 +21,35 @@ type Image struct {
 
 // Corpus is the content of corpus.json.
 type Corpus struct {
-	Platform   string            `json:"platform"`
-	Images     []Image           `json:"images"`
-	Generators map[string]string `json:"generators,omitempty"` // generator name -> pinned image ref
+	Platform   string      `json:"platform"`
+	Images     []Image     `json:"images"`
+	Generators []Generator `json:"generators,omitempty"`
+}
+
+// Generator is an SBOM generator pinned to one image digest.
+type Generator struct {
+	Name    string `json:"name"`    // "syft" or "trivy"
+	Image   string `json:"image"`   // repo@sha256:...
+	Version string `json:"version"` // as the tool reports it
+}
+
+// Save writes the corpus back as indented JSON.
+func (c *Corpus) Save(path string) error {
+	data, err := json.MarshalIndent(c, "", "  ")
+	if err != nil {
+		return err
+	}
+	return os.WriteFile(path, append(data, '\n'), 0o644)
+}
+
+// Generator returns the pinned generator with this name, if any.
+func (c *Corpus) Generator(name string) (Generator, bool) {
+	for _, g := range c.Generators {
+		if g.Name == name {
+			return g, true
+		}
+	}
+	return Generator{}, false
 }
 
 var (
