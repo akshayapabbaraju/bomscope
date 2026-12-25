@@ -1,0 +1,115 @@
+[
+ {
+  "vuln_id": "GHSA-f5wc-c3c7-36mc",
+  "cve_id": "CVE-2026-39832",
+  "aliases": [
+   "CVE-2026-39832",
+   "GO-2026-5006"
+  ],
+  "cwe_ids": [
+   "CWE-281",
+   "CWE-502"
+  ],
+  "severity": "CRITICAL",
+  "cvss_score": 9.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cvss_version": "3.1",
+  "purl": "pkg:golang/golang.org/x/crypto@v0.7.0",
+  "summary": "golang.org/x/crypto doesn't drop invoking agent constraints when forwarding keys",
+  "fixed_version": "0.52.0",
+  "source_file": "kyverno/trivy-cdx/kyverno.trivy-cdx/sbom.json",
+  "discovered_at": "2026-12-25T17:56:25Z",
+  "advisory_source": "osv",
+  "dependency_scope": "transitive",
+  "dependency_depth": 3,
+  "reachability": "unknown",
+  "exploit_available": false,
+  "sla_status": "open",
+  "due_date": "2027-01-08",
+  "days_remaining": 13,
+  "kev_listed": false
+ },
+ {
+  "vuln_id": "GHSA-259r-337f-4rfw",
+  "cve_id": "CVE-2026-63209",
+  "aliases": [
+   "CVE-2026-63209",
+   "GO-2026-5841"
+  ],
+  "cwe_ids": [
+   "CWE-190",
+   "CWE-787"
+  ],
+  "severity": "HIGH",
+  "cvss_score": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cvss_version": "3.1",
+  "purl": "pkg:golang/github.com/klauspost/compress@v1.16.3",
+  "summary": "Compress/s2: Integer Overflow or Wraparound and Out-of-bounds Write in compress",
+  "fixed_version": "1.18.7",
+  "source_file": "kyverno/trivy-cdx/kyverno.trivy-cdx/sbom.json",
+  "discovered_at": "2026-12-25T17:56:25Z",
+  "advisory_source": "osv",
+  "dependency_scope": "transitive",
+  "dependency_depth": 3,
+  "reachability": "unknown",
+  "exploit_available": false,
+  "sla_status": "open",
+  "due_date": "2027-01-24",
+  "days_remaining": 29,
+  "kev_listed": false
+ },
+ {
+  "vuln_id": "GO-2026-7052",
+  "cve_id": "CVE-2026-97047",
+  "aliases": [
+   "BIT-golang-2026-97047",
+   "CVE-2026-97047"
+  ],
+  "severity": "LOW",
+  "purl": "pkg:golang/stdlib@v1.20.4",
+  "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+  "fixed_version": "1.26.12",
+  "source_file": "kyverno/trivy-cdx/kyverno.trivy-cdx/sbom.json",
+  "discovered_at": "2026-12-25T17:56:25Z",
+  "advisory_source": "osv",
+  "dependency_scope": "transitive",
+  "dependency_depth": 3,
+  "reachability": "unknown",
+  "exploit_available": false,
+  "sla_status": "open",
+  "due_date": "2027-06-23",
+  "days_remaining": 179,
+  "kev_listed": false
+ },
+ {
+  "vuln_id": "GHSA-6m9p-4h64-m6vh",
+  "cve_id": "CVE-2026-92542",
+  "aliases": [
+   "CVE-2026-92542",
+   "GO-2026-7067"
+  ],
+  "cwe_ids": [
+   "CWE-290",
+   "CWE-441"
+  ],
+  "severity": "MEDIUM",
+  "cvss_score": 6.9,
+  "cvss_vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "cvss_version": "4.0",
+  "purl": "pkg:golang/github.com/docker/docker@v23.0.3%2Bincompatible",
+  "summary": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
+  "fixed_version": "25.0.19-0.20260930191804-250d0dd1b699",
+  "source_file": "kyverno/trivy-cdx/kyverno.trivy-cdx/sbom.json",
+  "discovered_at": "2026-12-25T17:56:25Z",
+  "advisory_source": "osv",
+  "dependency_scope": "transitive",
+  "dependency_depth": 3,
+  "reachability": "unknown",
+  "exploit_available": false,
+  "sla_status": "open",
+  "due_date": "2027-03-25",
+  "days_remaining": 89,
+  "kev_listed": false
+ }
+]

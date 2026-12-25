@@ -1,0 +1,74 @@
+[
+ {
+  "index": 0,
+  "spdx_id": "738fd1ab-016c-450f-a8f1-79606f151527",
+  "name": "ko-app/kyverno",
+  "version": "",
+  "purl": "",
+  "license": "NOASSERTION",
+  "license_source": "no-purl",
+  "children": [],
+  "dependency_scope": "direct",
+  "dependency_depth": 1
+ },
+ {
+  "index": 7,
+  "spdx_id": "pkg:golang/cloud.google.com/go/compute/metadata@v0.2.3",
+  "name": "cloud.google.com/go/compute/metadata",
+  "version": "v0.2.3",
+  "purl": "pkg:golang/cloud.google.com/go/compute/metadata@v0.2.3",
+  "license": "Apache-2.0",
+  "license_source": "depsdev",
+  "children": [],
+  "dependency_scope": "transitive",
+  "dependency_depth": 3
+ },
+ {
+  "index": 8,
+  "spdx_id": "pkg:golang/cloud.google.com/go/iam@v1.0.0",
+  "name": "cloud.google.com/go/iam",
+  "version": "v1.0.0",
+  "purl": "pkg:golang/cloud.google.com/go/iam@v1.0.0",
+  "license": "Apache-2.0",
+  "license_source": "depsdev",
+  "children": [],
+  "dependency_scope": "transitive",
+  "dependency_depth": 3
+ },
+ {
+  "index": 9,
+  "spdx_id": "pkg:golang/cloud.google.com/go/kms@v1.10.1",
+  "name": "cloud.google.com/go/kms",
+  "version": "v1.10.1",
+  "purl": "pkg:golang/cloud.google.com/go/kms@v1.10.1",
+  "license": "Apache-2.0",
+  "license_source": "depsdev",
+  "children": [],
+  "dependency_scope": "transitive",
+  "dependency_depth": 3
+ },
+ {
+  "index": 2,
+  "spdx_id": "pkg:apk/alpine/alpine-baselayout-data@3.4.3-r1?arch=x86_64&distro=3.18.0",
+  "name": "alpine-baselayout-data",
+  "version": "3.4.3-r1",
+  "purl": "pkg:apk/alpine/alpine-baselayout-data@3.4.3-r1?arch=x86_64&distro=3.18.0",
+  "license": "GPL-2.0-only",
+  "license_source": "declared",
+  "children": [],
+  "dependency_scope": "transitive",
+  "dependency_depth": 2
+ },
+ {
+  "index": 3,
+  "spdx_id": "pkg:apk/alpine/alpine-keys@2.4-r1?arch=x86_64&distro=3.18.0",
+  "name": "alpine-keys",
+  "version": "2.4-r1",
+  "purl": "pkg:apk/alpine/alpine-keys@2.4-r1?arch=x86_64&distro=3.18.0",
+  "license": "MIT",
+  "license_source": "declared",
+  "children": [],
+  "dependency_scope": "transitive",
+  "dependency_depth": 3
+ }
+]

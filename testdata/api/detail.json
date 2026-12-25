@@ -1,0 +1,29 @@
+{
+    "sbom_id": "d0a56b35-2b2f-5dbd-be13-de4b5a90ab7f",
+    "source_file": "kyverno/trivy-cdx/kyverno.trivy-cdx/sbom.json",
+    "spdx_version": "CycloneDX-1.7",
+    "document_name": "/in/kyverno.tar",
+    "package_count": 289,
+    "vuln_count": 235,
+    "ingested_at": "2026-12-25T17:55:53Z",
+    "project": "kyverno.trivy-cdx",
+    "critical_vulns": 11,
+    "high_vulns": 33,
+    "medium_vulns": 45,
+    "low_vulns": 146,
+    "scope_breakdown": {
+        "transitive": {
+            "total": 235,
+            "critical": 11,
+            "high": 33,
+            "medium": 45,
+            "low": 146
+        }
+    },
+    "quality_score": 70,
+    "quality_flags": [
+        "low-license-coverage",
+        "missing-supplier",
+        "missing-version"
+    ]
+}
