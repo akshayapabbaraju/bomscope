@@ -1,0 +1,13 @@
+{
+  "platform": "linux/amd64",
+  "images": [
+    {"id": "kyverno", "ref": "ghcr.io/kyverno/kyverno:v1.10.0", "ecosystem": "golang", "base": "distroless/static", "why": "Kubernetes policy engine; an older release, so known findings exist"},
+    {"id": "prometheus", "ref": "quay.io/prometheus/prometheus:v2.45.0", "ecosystem": "golang", "base": "busybox", "why": "base image has no package database: the 'base not detectable' case"},
+    {"id": "ksm", "ref": "registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.9.2", "ecosystem": "golang", "base": "distroless", "why": "small single-binary Go image, a control"},
+    {"id": "verdaccio", "ref": "verdaccio/verdaccio:5.25.0", "ecosystem": "npm", "base": "alpine", "why": "npm registry server with many npm packages"},
+    {"id": "nodered", "ref": "nodered/node-red:3.1.0", "ecosystem": "npm", "base": "alpine", "why": "large npm dependency tree"},
+    {"id": "certbot", "ref": "certbot/certbot:v2.6.0", "ecosystem": "pypi", "base": "alpine", "why": "small Python application"},
+    {"id": "mitmproxy", "ref": "mitmproxy/mitmproxy:9.0.1", "ecosystem": "pypi", "base": "debian-slim", "why": "Python application with compiled wheels"},
+    {"id": "keycloak", "ref": "quay.io/keycloak/keycloak:21.1.2", "ecosystem": "maven", "base": "ubi-micro", "why": "Java application: identifying packages from jar files"}
+  ]
+}
