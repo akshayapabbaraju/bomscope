@@ -37,6 +37,7 @@ func TestKeysCompareAcrossGenerators(t *testing.T) {
 		{"pkg:pypi/zope.interface@6.0", "pkg:pypi/Zope_Interface@6.0"},
 		{"pkg:apk/alpine/musl@1.2.4-r1?arch=x86_64", "pkg:apk/alpine/musl@1.2.4-r1?distro=alpine-3.18.2"},
 		{"pkg:npm/%40babel/core@7.22.5", "pkg:npm/@babel/core@7.22.5"},
+		{"pkg:deb/debian/login@1%3A4.8.1-1?arch=amd64", "pkg:deb/debian/login@4.8.1-1?epoch=1"},
 	}
 	for _, pair := range same {
 		a, _ := Parse(pair[0])

@@ -74,6 +74,11 @@ func normal(p PURL) PURL {
 	case "npm", "apk", "deb", "rpm", "gem", "cargo", "nuget", "composer":
 		p.Namespace = strings.ToLower(p.Namespace)
 		p.Name = strings.ToLower(p.Name)
+		// syft writes the epoch into the version ("1:2.36.1"), trivy into an
+		// epoch qualifier: both mean the same version.
+		if e := strings.TrimSpace(p.Qualifiers["epoch"]); e != "" && (p.Type == "deb" || p.Type == "rpm") && !strings.Contains(p.Version, ":") {
+			p.Version = e + ":" + p.Version
+		}
 	case "golang":
 		p.Version = strings.TrimPrefix(p.Version, "v")
 	}
