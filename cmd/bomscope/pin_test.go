@@ -10,6 +10,7 @@ import (
 	"testing"
 
 	"github.com/akshayapabbaraju/bomscope/internal/corpus"
+	"github.com/akshayapabbaraju/bomscope/internal/generate"
 )
 
 const fakeDigest = "sha256:59a01a747f3efd6d3356ab1fad19af2b71b604289adee6589bec600933d01a0e"
@@ -35,7 +36,7 @@ func (digestRunner) Run(_ context.Context, argv []string, stdout io.Writer) erro
 
 func TestCorpusPin(t *testing.T) {
 	runner = digestRunner{}
-	defer func() { runner = nil }()
+	defer func() { runner = generate.ExecRunner{} }()
 	data, err := os.ReadFile("../../corpus.json")
 	if err != nil {
 		t.Fatal(err)
