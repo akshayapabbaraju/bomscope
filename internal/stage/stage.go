@@ -43,7 +43,10 @@ type Manifest struct {
 	Duplicates []Duplicate `json:"duplicates,omitempty"`
 }
 
-// Stage copies <src>/<image>/<condition>.json into root. The root is emptied first.
+// Stage copies <src>/<image>/<condition>.json into root. The root's contents
+// are removed first, but the root directory itself is kept: running BOMHort
+// containers bind-mount it, and on Docker Desktop a deleted and re-created
+// directory is no longer the one they see.
 func Stage(src, root string) (*Manifest, error) {
 	inputs, err := filepath.Glob(filepath.Join(src, "*", "*.json"))
 	if err != nil {
@@ -61,7 +64,7 @@ func Stage(src, root string) (*Manifest, error) {
 		}
 		return rj
 	})
-	if err := os.RemoveAll(root); err != nil {
+	if err := emptyDir(root); err != nil {
 		return nil, err
 	}
 	m := &Manifest{Layout: Layout}
@@ -101,6 +104,23 @@ func Stage(src, root string) (*Manifest, error) {
 		m.Files = append(m.Files, File{Image: image, Condition: cond, Project: project, Path: rel, SHA256: hash})
 	}
 	return m, nil
+}
+
+// emptyDir removes everything inside dir, creating dir if it is missing.
+func emptyDir(dir string) error {
+	if err := os.MkdirAll(dir, 0o755); err != nil {
+		return err
+	}
+	entries, err := os.ReadDir(dir)
+	if err != nil {
+		return err
+	}
+	for _, e := range entries {
+		if err := os.RemoveAll(filepath.Join(dir, e.Name())); err != nil {
+			return err
+		}
+	}
+	return nil
 }
 
 // checkName rejects names BOMHort would skip or treat as VEX.

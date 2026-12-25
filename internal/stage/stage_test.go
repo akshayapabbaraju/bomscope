@@ -23,6 +23,10 @@ func TestStage(t *testing.T) {
 	write(t, filepath.Join(src, "kyverno", "syft-spdx-r2.json"), `{"a":1}`) // identical bytes
 	write(t, filepath.Join(src, "kyverno", "trivy-cdx.json"), `{"b":2}`)
 	write(t, filepath.Join(root, "stale", "old.json"), `{}`) // removed by Stage
+	before, err := os.Stat(root)
+	if err != nil {
+		t.Fatal(err)
+	}
 
 	m, err := Stage(src, root)
 	if err != nil {
@@ -40,6 +44,11 @@ func TestStage(t *testing.T) {
 	}
 	if _, err := os.Stat(filepath.Join(root, "stale")); !os.IsNotExist(err) {
 		t.Fatal("stale files must be removed")
+	}
+	// The root itself must survive: BOMHort containers bind-mount it.
+	after, err := os.Stat(root)
+	if err != nil || !os.SameFile(before, after) {
+		t.Fatal("the staging root was replaced instead of emptied")
 	}
 	if m.Files[0].Project != "kyverno.syft-spdx" || m.Layout != "parent/tag/project" {
 		t.Fatalf("manifest = %+v", m)
