@@ -1,6 +1,7 @@
 package analyze
 
 import (
+	"strings"
 	"testing"
 
 	"github.com/akshayapabbaraju/bomscope/internal/collect"
@@ -31,5 +32,27 @@ func TestCheckability(t *testing.T) {
 	}
 	if (CheckRow{}).NotCheckedShare() != 0 {
 		t.Error("empty row share must be 0")
+	}
+}
+
+func TestBinaryNameOnly(t *testing.T) {
+	syft := rec("img", "syft-spdx", []string{
+		"pkg:apk/alpine/libssl3@3.1.2-r0?distro=alpine-3.18.3&upstream=openssl",
+		"pkg:apk/alpine/musl@1.2.4-r1?distro=alpine-3.18.3&upstream=musl",
+	}, nil)
+	trivy := rec("img", "trivy-cdx", []string{
+		"pkg:apk/alpine/libssl3@3.1.2-r0?distro=3.18.3", // source is openssl: queried under the wrong name
+		"pkg:apk/alpine/musl@1.2.4-r1?distro=3.18.3",    // binary and source names match
+	}, nil)
+	tb := Build([]collect.Record{syft, trivy})
+	tb.Checkability()
+	for _, p := range tb.Packages {
+		want := Clean
+		if p.Condition == "trivy-cdx" && strings.Contains(p.PURL, "/libssl3@") {
+			want = BinaryName
+		}
+		if p.Checkability != want {
+			t.Errorf("%s %s: %s, want %s", p.Condition, p.PURL, p.Checkability, want)
+		}
 	}
 }
