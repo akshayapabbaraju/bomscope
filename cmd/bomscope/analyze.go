@@ -35,7 +35,7 @@ func runAnalyze(args []string, stdout io.Writer) error {
 	}
 	fmt.Fprintf(stdout, "\n%d findings reported by one condition and missed by another:\n", s.Misses)
 	for _, cause := range analyze.Causes {
-		fmt.Fprintf(stdout, "  %-16s %d\n", cause, s.Causes[cause])
+		fmt.Fprintf(stdout, "  %-20s %d\n", cause, s.Causes[cause])
 	}
 	fmt.Fprintf(stdout, "\nwrote CSV tables and summary.json to %s\n", dir)
 	return nil

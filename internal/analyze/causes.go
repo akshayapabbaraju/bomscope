@@ -12,16 +12,18 @@ import (
 // All but the last are differences in the SBOM (generator effects); the last
 // is a difference in how the same package was matched (platform behaviour).
 const (
-	CausePackageMissing = "package-missing" // B has no such package at all
-	CausePURLMissing    = "purl-missing"    // B lists the package by name, without a PURL
-	CausePURLDiffers    = "purl-differs"    // B's PURL for it has another type or namespace
-	CauseVersionMissing = "version-missing" // B's PURL has no version
-	CauseVersionDiffers = "version-differs" // B reports another version
-	CauseSamePackage    = "same-package"    // B has the same package and version, but not this finding
+	CausePackageMissing = "package-missing"     // B has no such package at all
+	CausePURLMissing    = "purl-missing"        // B lists the package by name, without a PURL
+	CausePURLDiffers    = "purl-differs"        // B's PURL for it has another type or namespace
+	CauseVersionMissing = "version-missing"     // B's PURL has no version
+	CauseVersionDiffers = "version-differs"     // B reports another version
+	CauseSourceMissing  = "source-name-missing" // B's PURL lacks the upstream (source package) qualifier OS advisories are keyed by
+	CauseQualifierDiff  = "qualifier-differs"   // B's PURL names another distro release
+	CauseSamePackage    = "same-package"        // B has the same package and version, but not this finding
 )
 
 // Causes in report order.
-var Causes = []string{CausePackageMissing, CausePURLMissing, CausePURLDiffers, CauseVersionMissing, CauseVersionDiffers, CauseSamePackage}
+var Causes = []string{CausePackageMissing, CausePURLMissing, CausePURLDiffers, CauseVersionMissing, CauseVersionDiffers, CauseSourceMissing, CauseQualifierDiff, CauseSamePackage}
 
 // Miss is one finding present in condition A and absent in condition B.
 type Miss struct {
@@ -38,11 +40,12 @@ func MainConditions(cond string) bool { return !strings.HasSuffix(cond, "-r2") }
 // of main conditions of the same image.
 func (t *Tables) Misses() []Miss {
 	type set = map[string]bool
-	findKeys := map[string]set{}                 // image|cond -> finding keys
-	pkgByKey := map[string]set{}                 // image|cond -> package keys
-	pkgByPkg := map[string]map[string][]string{} // image|cond -> package key without version -> versions
-	pkgNames := map[string]set{}                 // image|cond -> lower-cased names of packages without a PURL
-	allNames := map[string]set{}                 // image|cond -> lower-cased names of all packages
+	findKeys := map[string]set{}                         // image|cond -> finding keys
+	pkgByKey := map[string]set{}                         // image|cond -> package keys
+	purlsByKey := map[string]map[string][]purlkey.PURL{} // image|cond -> key -> parsed PURLs
+	pkgByPkg := map[string]map[string][]string{}         // image|cond -> package key without version -> versions
+	pkgNames := map[string]set{}                         // image|cond -> lower-cased names of packages without a PURL
+	allNames := map[string]set{}                         // image|cond -> lower-cased names of all packages
 	conds := map[string][]string{}
 	for _, r := range t.Records {
 		if MainConditions(r.Condition) {
@@ -66,6 +69,10 @@ func (t *Tables) Misses() []Miss {
 			continue
 		}
 		pkgByKey[ic][p.Key] = true
+		if purlsByKey[ic] == nil {
+			purlsByKey[ic] = map[string][]purlkey.PURL{}
+		}
+		purlsByKey[ic][p.Key] = append(purlsByKey[ic][p.Key], pu)
 		if pkgByPkg[ic] == nil {
 			pkgByPkg[ic] = map[string][]string{}
 		}
@@ -90,7 +97,7 @@ func (t *Tables) Misses() []Miss {
 				continue
 			}
 			out = append(out, Miss{Image: f.Image, A: f.Condition, B: b, Group: f.Group, PURL: f.PURL, Severity: f.Severity,
-				Cause: cause(f, pkgByKey[bc], pkgByPkg[bc], pkgNames[bc], allNames[bc])})
+				Cause: cause(f, pkgByKey[bc], purlsByKey[bc], pkgByPkg[bc], pkgNames[bc], allNames[bc])})
 		}
 	}
 	sort.Slice(out, func(i, j int) bool {
@@ -105,13 +112,13 @@ func (t *Tables) Misses() []Miss {
 	return out
 }
 
-func cause(f Finding, keys map[string]bool, byPkg map[string][]string, noPURLNames, allNames map[string]bool) string {
+func cause(f Finding, keys map[string]bool, purls map[string][]purlkey.PURL, byPkg map[string][]string, noPURLNames, allNames map[string]bool) string {
 	pu, ok := purlkey.Parse(f.PURL)
 	if !ok {
 		return CausePackageMissing
 	}
 	if keys[f.Key] {
-		return CauseSamePackage
+		return sameKeyCause(pu, purls[f.Key])
 	}
 	if versions, ok := byPkg[purlkey.PackageKey(pu)]; ok {
 		for _, v := range versions {
@@ -175,4 +182,57 @@ func WriteCauses(dir string, misses []Miss) error {
 		out = append(out, []string{m.Image, m.A, m.B, m.Group, m.PURL, m.Severity, m.Cause})
 	}
 	return writeRows(filepath.Join(dir, "causes.csv"), out)
+}
+
+// matchQualifiers are the PURL qualifiers, besides upstream, that BOMHort uses
+// to build an OSV query. The epoch is part of the key already.
+var matchQualifiers = []string{"distro"}
+
+// sameKeyCause explains a miss where B lists the same package and version:
+// a matching qualifier is missing or different in B, or nothing is.
+func sameKeyCause(a purlkey.PURL, bs []purlkey.PURL) string {
+	if a.Qualifiers["upstream"] != "" {
+		for _, b := range bs {
+			if b.Qualifiers["upstream"] == "" {
+				return CauseSourceMissing
+			}
+		}
+	}
+	for _, b := range bs {
+		for _, q := range matchQualifiers {
+			if norm := qualNorm(a.Type, q); norm(a.Qualifiers[q]) != norm(b.Qualifiers[q]) {
+				return CauseQualifierDiff
+			}
+		}
+	}
+	return CauseSamePackage
+}
+
+// qualNorm returns how BOMHort reads a qualifier for a PURL type: a distro
+// is reduced to the release parts it queries OSV with ("alpine-3.16.5" and
+// "3.16.5" both mean Alpine v3.16; "debian-12.1" means Debian 12).
+func qualNorm(typ, q string) func(string) string {
+	if q != "distro" {
+		return strings.TrimSpace
+	}
+	parts := 0
+	switch typ {
+	case "deb":
+		parts = 1
+	case "apk":
+		parts = 2
+	}
+	return func(v string) string {
+		v = strings.ToLower(strings.TrimSpace(v))
+		if i := strings.LastIndexByte(v, '-'); i >= 0 {
+			v = v[i+1:]
+		}
+		v = strings.TrimPrefix(v, "v")
+		if parts > 0 {
+			if f := strings.Split(v, "."); len(f) > parts {
+				v = strings.Join(f[:parts], ".")
+			}
+		}
+		return v
+	}
 }
