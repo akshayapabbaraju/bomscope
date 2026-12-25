@@ -1,0 +1,78 @@
+# bomscope results: {{.Meta.RunDate}}
+
+Same image, different SBOM. {{.Summary.Images}} container images, each described by syft and trivy in SPDX and
+CycloneDX, plus a repeated syft run as a noise check: {{.Summary.SBOMs}} SBOMs, all ingested into one
+BOMHort (commit `{{short .Meta.BOMHortSHA}}`) and read back through its REST API.
+
+This is a small case study, not a benchmark of the tools. See *Limitations*.
+
+## Per condition, all images together
+
+| condition | packages | findings | not checkable | licence unknown | licence resolved by BOMHort | mean quality score |
+|---|---:|---:|---:|---:|---:|---:|
+{{- range .Summary.Conditions}}
+| {{.Condition}} | {{.Packages}} | {{.Findings}} | {{pct .NotCheckedShare}} | {{pct .LicenceUnknown}} | {{pct .LicenceResolved}} | {{printf "%.1f" .MeanQuality}} |
+{{- end}}
+
+## Per image: how far the answers spread
+
+| image | fewest findings | most findings | lowest finding overlap (Jaccard) between two conditions |
+|---|---:|---:|---:|
+{{- range .Summary.PerImage}}
+| {{.Image}} | {{.MinFindings}} | {{.MaxFindings}} | {{printf "%.2f" .MinFindJacc}} |
+{{- end}}
+
+## Why findings differ
+
+{{.Summary.Misses}} times, one condition reported a finding that another condition for the same image did not.
+Each case is attributed to one cause:
+
+| cause | what it means | cases | share |
+|---|---|---:|---:|
+{{- range .Causes}}
+| `{{.Cause}}` | {{.Meaning}} | {{.Findings}} | {{pct .Share}} |
+{{- end}}
+
+## Noise floor
+
+The repeated syft run should give the same answers:
+
+| image | package overlap | finding overlap |
+|---|---:|---:|
+{{- range .Summary.NoiseFloor}}
+| {{.Image}} | {{printf "%.3f" .PkgJaccard}} | {{printf "%.3f" .FindJaccard}} |
+{{- end}}
+
+## Figures
+{{range .Charts}}
+### {{.Title}}
+
+![{{.Title}}]({{.File}})
+
+{{.Caption}}
+{{end}}
+## Run
+
+- BOMHort: `{{.Meta.BOMHortSHA}}`, API {{.Meta.API}}
+- Ingested from {{.Meta.IngestFirst}} to {{.Meta.IngestLast}}
+{{- range .Meta.Corpus.Generators}}
+- {{.Name}} {{.Version}}: `{{.Image}}`
+{{- end}}
+- BOMHort settings:{{range $k, $v := .Meta.Env}} `{{$k}}={{$v}}`{{end}}
+{{- range .Meta.Notes}}
+- Note: {{.}}
+{{- end}}
+
+| image | reference | digest |
+|---|---|---|
+{{- range .Meta.Corpus.Images}}
+| {{.ID}} | `{{.Ref}}` | `{{.Digest}}` |
+{{- end}}
+
+## Limitations
+
+- Eight images chosen by hand: the numbers describe these images, not SBOMs in general.
+- One day's vulnerability and registry data; OSV and the registries change over time.
+- The GitHub licence resolver was switched off (no token), a fixed condition for every SBOM.
+- Causes are assigned by rules on PURLs; a sample should be checked by hand before quoting a number.
+- Findings depend on the BOMHort commit; some known matching issues affect OS packages.

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bomscope results {{.Meta.RunDate}}</title>
+<style>
+body{margin:0;background:#fff;color:#191919;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px}h2{font-size:21px;margin:40px 0 8px}
+p.lead{color:#444;max-width:70ch}figure{margin:24px 0;overflow-x:auto}figcaption{color:#555;font-size:14px;max-width:72ch}
+table{border-collapse:collapse;margin:12px 0;font-size:14px}th,td{padding:6px 10px;border-bottom:1px solid #e6e6e6;text-align:left}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}code{font:13px ui-monospace,Menlo,monospace;background:#f3f3f3;padding:1px 4px;border-radius:3px}
+.note{background:#f6f8fa;border-left:3px solid #257de0;padding:10px 14px;max-width:72ch}
+</style>
+</head>
+<body><main>
+<h1>Same image, different SBOM</h1>
+<p class="lead">{{.Summary.Images}} container images, each described by syft and trivy in SPDX and CycloneDX, plus a repeated
+syft run as a noise check: {{.Summary.SBOMs}} SBOMs, all ingested into one BOMHort (commit <code>{{short .Meta.BOMHortSHA}}</code>)
+and read back through its REST API on {{.Meta.RunDate}}.</p>
+<p class="note">A small case study, not a benchmark of the tools. The limitations are at the end of this page.</p>
+
+<h2>Per condition, all images together</h2>
+<table><tr><th>condition</th><th class="n">packages</th><th class="n">findings</th><th class="n">not checkable</th><th class="n">licence unknown</th><th class="n">licence resolved by BOMHort</th><th class="n">mean quality</th></tr>
+{{range .Summary.Conditions}}<tr><td>{{.Condition}}</td><td class="n">{{.Packages}}</td><td class="n">{{.Findings}}</td><td class="n">{{pct .NotCheckedShare}}</td><td class="n">{{pct .LicenceUnknown}}</td><td class="n">{{pct .LicenceResolved}}</td><td class="n">{{printf "%.1f" .MeanQuality}}</td></tr>
+{{end}}</table>
+
+{{range .Charts}}<figure>{{.SVG}}<figcaption>{{.Caption}}</figcaption></figure>
+{{end}}
+
+<h2>Why findings differ</h2>
+<p>{{.Summary.Misses}} times, one condition reported a finding that another condition for the same image did not.</p>
+<table><tr><th>cause</th><th>what it means</th><th class="n">cases</th><th class="n">share</th></tr>
+{{range .Causes}}<tr><td><code>{{.Cause}}</code></td><td>{{.Meaning}}</td><td class="n">{{.Findings}}</td><td class="n">{{pct .Share}}</td></tr>
+{{end}}</table>
+
+<h2>Per image</h2>
+<table><tr><th>image</th><th class="n">fewest findings</th><th class="n">most findings</th><th class="n">lowest finding overlap</th></tr>
+{{range .Summary.PerImage}}<tr><td>{{.Image}}</td><td class="n">{{.MinFindings}}</td><td class="n">{{.MaxFindings}}</td><td class="n">{{printf "%.2f" .MinFindJacc}}</td></tr>
+{{end}}</table>
+
+<h2>Noise floor</h2>
+<table><tr><th>image</th><th class="n">package overlap</th><th class="n">finding overlap</th></tr>
+{{range .Summary.NoiseFloor}}<tr><td>{{.Image}}</td><td class="n">{{printf "%.3f" .PkgJaccard}}</td><td class="n">{{printf "%.3f" .FindJaccard}}</td></tr>
+{{end}}</table>
+
+<h2>Run</h2>
+<ul><li>BOMHort <code>{{.Meta.BOMHortSHA}}</code>, ingested {{.Meta.IngestFirst}} to {{.Meta.IngestLast}}</li>
+{{range .Meta.Corpus.Generators}}<li>{{.Name}} {{.Version}}: <code>{{.Image}}</code></li>{{end}}
+{{range .Meta.Notes}}<li>Note: {{.}}</li>{{end}}</ul>
+<table><tr><th>image</th><th>reference</th><th>digest</th></tr>
+{{range .Meta.Corpus.Images}}<tr><td>{{.ID}}</td><td><code>{{.Ref}}</code></td><td><code>{{dig .Digest}}</code></td></tr>{{end}}</table>
+
+<h2>Limitations</h2>
+<ul><li>Eight images chosen by hand: the numbers describe these images, not SBOMs in general.</li>
+<li>One day's vulnerability and registry data; OSV and the registries change over time.</li>
+<li>The GitHub licence resolver was switched off (no token), a fixed condition for every SBOM.</li>
+<li>Causes are assigned by rules on PURLs; a sample should be checked by hand before quoting a number.</li>
+<li>Findings depend on the BOMHort commit; some known matching issues affect OS packages.</li></ul>
+</main></body></html>
